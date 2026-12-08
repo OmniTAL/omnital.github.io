@@ -122,6 +122,11 @@
   "lng": 4.8925,
   "label": "Amsterdam"
  },
+ "amsterdam, the netherlands": {
+  "lat": 52.3731,
+  "lng": 4.8925,
+  "label": "Amsterdam"
+ },
  "andijan state institute of foreign languages associate professor, phd": null,
  "andijan state institute of foreign languages english language and literature faculty": null,
  "andijon davlat chet tillari instituti 2-bosqich talabasi, filologiya va tillarni o'qitish, nemis tili": null,
@@ -147,6 +152,7 @@
   "lng": -87.9786,
   "label": "Argonne National Laboratory"
  },
+ "arizona state university; institute for advanced study": null,
  "arlington, va": {
   "lat": 38.8769,
   "lng": -77.0893,
@@ -360,6 +366,11 @@
   "lng": 77.7088,
   "label": "BLR Brewing Co"
  },
+ "boku university": {
+  "lat": 48.2373,
+  "lng": 16.3327,
+  "label": "BOKU Wien, Türkenschanze"
+ },
  "bolzano/bozen, italy": {
   "lat": 46.4964,
   "lng": 11.3588,
@@ -370,6 +381,11 @@
   "lat": 44.8412,
   "lng": -0.58,
   "label": "Bordeaux"
+ },
+ "bordeaux 3": {
+  "lat": 44.8499,
+  "lng": -0.6146,
+  "label": "Bordeaux-3"
  },
  "boston university": {
   "lat": 42.3504,
@@ -567,6 +583,7 @@
   "lng": 10.952,
   "label": "Hochschule für angewandte Wissenschaften Coburg"
  },
+ "college of biotechnology and bioengineering, zhejiang university of technology, hangzhou 310032, zhejiang, p. r. china": null,
  "college of civil aviation, nanjing university of aeronautics and astronautics": null,
  "college of civil engineering, fuzhou university": null,
  "college of computer engineering, university of technology-iraq, baghdad, iraq": null,
@@ -701,6 +718,11 @@
   "lng": 42.3528,
   "label": "Arabie saoudite"
  },
+ "country:se": {
+  "lat": 59.675,
+  "lng": 14.5209,
+  "label": "Suède"
+ },
  "country:si": {
   "lat": 46.1199,
   "lng": 14.8153,
@@ -765,6 +787,7 @@
  },
  "data science core, chiba university, chiba, japan": null,
  "data science core, chiba university, chiba, japan; soujoudata inc., tokyo, japan": null,
+ "data science lab, university of bern": null,
  "deggendorf institute of technology": null,
  "denver, co": {
   "lat": 39.7392,
@@ -781,6 +804,7 @@
  "department of chemistry and biochemistry, university of california san diego": null,
  "department of civil and environmental engineering, monash university": null,
  "department of civil and environmental engineering, universitat politècnica de catalunya (upc), barcelona, spain": null,
+ "department of computational linguistics, university of zurich": null,
  "department of computer science, khmelnytskyi national university, ukraine": null,
  "department of computing technologies, school of computing, faculty of engineering and technology, srm institute of science and technology, kattankulathur – 603203, tamil nadu, india": null,
  "department of critical care medicine, seventh people's hospital of shanghai university of traditional chinese medicine, shanghai, china": null,
@@ -1122,9 +1146,17 @@
   "location": "China",
   "name": "Andy Wang"
  },
+ "gh:aporiafox": {
+  "location": null,
+  "name": "Gaojiankun"
+ },
  "gh:arnepeine": {
   "location": "Aachen",
   "name": "Arne Peine"
+ },
+ "gh:artem-kornilov-pro": {
+  "location": null,
+  "name": "Артемий"
  },
  "gh:astralbeneathsilver": {
   "location": "Adelaide, Australia",
@@ -1206,6 +1238,10 @@
   "location": "China",
   "name": "cdc"
  },
+ "gh:chengqing198-lang": {
+  "location": null,
+  "name": "chengqing198-lang"
+ },
  "gh:chenxiachan": {
   "location": "Berlin",
   "name": "Xia Chen"
@@ -1225,6 +1261,10 @@
  "gh:cxcscmu": {
   "location": null,
   "name": "cxcscmu"
+ },
+ "gh:d3xvn": {
+  "location": "Amsterdam, The Netherlands",
+  "name": "Deven Joshi"
  },
  "gh:dagoste": {
   "location": null,
@@ -1566,6 +1606,10 @@
   "location": null,
   "name": "licincan"
  },
+ "gh:liebridunin1973": {
+  "location": null,
+  "name": "liebridunin1973"
+ },
  "gh:linjiang12": {
   "location": null,
   "name": "linjiang12"
@@ -1742,6 +1786,10 @@
   "location": "2788 San Tomas Expressway, Santa Clara, CA, 95051",
   "name": "NVIDIA Corporation"
  },
+ "gh:nvlabs": {
+  "location": null,
+  "name": "NVIDIA Research Projects"
+ },
  "gh:nyosegawa": {
   "location": null,
   "name": "nyosegawa"
@@ -1769,6 +1817,10 @@
  "gh:onehumanbeing": {
   "location": "New York",
   "name": "Henry Yuan"
+ },
+ "gh:openformosa": {
+  "location": "Taiwan",
+  "name": "OpenFormosa"
  },
  "gh:opennookorg": {
   "location": null,
@@ -2556,6 +2608,9 @@
  "hf:abraham42": null,
  "hf:abrahammg": null,
  "hf:abu-dju": null,
+ "hf:actava": {
+  "fullname": "ACTAVA"
+ },
  "hf:ad019el": null,
  "hf:adammabrouk25": null,
  "hf:adebimpe1": null,
@@ -2926,6 +2981,7 @@
   "fullname": "Cohere Labs Community"
  },
  "hf:cointegrated": null,
+ "hf:coleslaw2211": null,
  "hf:collectionstudio": null,
  "hf:collinear-ai": {
   "fullname": "Collinear AI"
@@ -3009,6 +3065,9 @@
  "hf:davlan": null,
  "hf:dawsonvosburg": null,
  "hf:dealignai": null,
+ "hf:decagon-ai": {
+  "fullname": "Decagon"
+ },
  "hf:decosaai": {
   "fullname": "decosa"
  },
@@ -3027,6 +3086,7 @@
  "hf:dex94": null,
  "hf:deymon3522": null,
  "hf:dgurgurov": null,
+ "hf:dhikraa": null,
  "hf:dhyeye": null,
  "hf:diablomike20": null,
  "hf:diarizeapp": null,
@@ -3693,6 +3753,7 @@
  "hf:meituan-longcat": {
   "fullname": "LongCat"
  },
+ "hf:melissapan": null,
  "hf:memtensor": {
   "fullname": "MemTensor"
  },
@@ -3739,6 +3800,9 @@
  "hf:mlnomad": null,
  "hf:mlrs": {
   "fullname": "Maltese Language Resource Server"
+ },
+ "hf:mlsftwrs": {
+  "fullname": "ml.sftwrs"
  },
  "hf:mlx-community": {
   "fullname": "MLX Community"
@@ -3924,6 +3988,7 @@
  "hf:openlanguagedata": {
   "fullname": "Open Language Data Initiative"
  },
+ "hf:openlimi": null,
  "hf:openmoss-team": {
   "fullname": "OpenMOSS"
  },
@@ -3998,6 +4063,9 @@
   "fullname": "PleIAs"
  },
  "hf:plutonupv": null,
+ "hf:polyai": {
+  "fullname": "PolyAI"
+ },
  "hf:polystation": null,
  "hf:poseljacob": null,
  "hf:prachi-munda": null,
@@ -4551,6 +4619,7 @@
   "fullname": "XingChen-AGI"
  },
  "hf:xtools-at": null,
+ "hf:xytpai": null,
  "hf:yama01tgt665": null,
  "hf:yiwen-song": null,
  "hf:yohannabelay": null,
@@ -4750,6 +4819,11 @@
   "label": "Istanbul"
  },
  "ivan kozhedub kharkiv national air force university": null,
+ "izmir institute of technology": {
+  "lat": 38.3227,
+  "lng": 26.6377,
+  "label": "İzmir Yüksek Teknoloji Enstitüsü"
+ },
  "i̇stanbul": {
   "lat": 41.0064,
   "lng": 28.9759,
@@ -5384,6 +5458,11 @@
   "label": "Olsztyn"
  },
  "on earch": null,
+ "onsite": {
+  "lat": -32.8913,
+  "lng": -68.8409,
+  "label": "OnSite"
+ },
  "onsite (5 days)": null,
  "onsite in san francisco or melbourne, australia": null,
  "ontario tech university": {
@@ -5649,6 +5728,7 @@
  },
  "samarkand state insitute of foreign languages department of second foreign languages  independent researcher": null,
  "samarkand state institute of foreign languages, faculty of english philology and translation studies": null,
+ "samarkand state institute of foreign languages, faculty of english, 2nd year student majoring in foreign language and literature": null,
  "samarkand state institute of foreign languages, samarkand, republic of uzbekistan": {
   "lat": 39.6522,
   "lng": 66.9634,
@@ -5924,6 +6004,7 @@
   "label": "Strasbourg"
  },
  "student of andijan state institute of foreign languages": null,
+ "student of samarkand state institute of foreign languages": null,
  "student of uzbekistan state university of world languages": null,
  "student, english language teaching  (philology and language teaching) program faculty of foreign philology termez state university, uzbekistan.": null,
  "student, faculty of english philology №3, uzbekistan state world languages university tashkent, uzbekistan orcid: 0009-0000-0507-5667": null,
@@ -5958,6 +6039,7 @@
   "lng": 91.9045,
   "label": "Sylhet Engineering College"
  },
+ "systems engineering laboratory (lages), hassania school of public works (ehtp), casablanca, morocco": null,
  "széchenyi istván university": {
   "lat": 47.6942,
   "lng": 17.6274,
@@ -5983,6 +6065,11 @@
   "lat": 25.0375,
   "lng": 121.5637,
   "label": "Taipei"
+ },
+ "taiwan": {
+  "lat": 23.5983,
+  "lng": 120.8354,
+  "label": "Taïwan"
  },
  "tampere university": {
   "lat": 61.4947,
@@ -7321,6 +7408,7 @@
  "wd:ziglobitha.org": null,
  "wdn:3dcodefactory": null,
  "wdn:3dcodeverse": null,
+ "wdn:actava": null,
  "wdn:adisyonist ai": null,
  "wdn:aeryx ai": null,
  "wdn:afrispeech": null,
@@ -7500,6 +7588,7 @@
  "wdn:datapoint ai": null,
  "wdn:datasets cnrs": null,
  "wdn:datoric": null,
+ "wdn:decagon": null,
  "wdn:decosa": null,
  "wdn:deepseek": {
   "lat": 30.25,
@@ -7697,6 +7786,7 @@
   "geo_source": "Wikidata · Mistral AI"
  },
  "wdn:ml foundations": null,
+ "wdn:ml sftwrs": null,
  "wdn:mlx community": null,
  "wdn:mmmu": null,
  "wdn:moonmath ai": null,
@@ -7782,6 +7872,7 @@
   "region": "Grèce",
   "geo_source": "Wikidata · Pleias"
  },
+ "wdn:polyai": null,
  "wdn:prism ml": null,
  "wdn:projecte aina": null,
  "wdn:prometheus eval": null,
