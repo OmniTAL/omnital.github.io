@@ -6,806 +6,806 @@
     <atom:link href="https://omnital.github.io/data/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Nouvelles ressources en traitement automatique des langues (arXiv, HAL, Hugging Face, GitHub, WikiCFP).</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 19:07:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:23:05 +0000</lastBuildDate>
     <item>
-      <title>[Event] IberLEF 2027 : [IberLEF 2027] Second Call for Task Proposals</title>
-      <link>http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204804</link>
-      <guid isPermaLink="false">wikicfp:204804</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Tool] LEAD model: rank the genes of a QTL interval by LOD x Evidence x Ancestral/Derived</title>
+      <link>https://zenodo.org/records/25031075</link>
+      <guid isPermaLink="false">zenodo:25031074</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>zenodo</category>
+      <description>LEAD ( L OD × E vidence × A ncestral/ D erived) ranks the genes of a QTL or trait-mapping interval between two parents. It keeps the LOD profile of the interval and adds the evidence of the DNA differences between the parents. L :…</description>
+    </item>
+    <item>
+      <title>[Event] GAI 2027 : The Second International Summer School on Generative AI</title>
+      <link>http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204813</link>
+      <guid isPermaLink="false">wikicfp:204813</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>wikicfp</category>
-      <description>[IberLEF 2027] Second Call for Task Proposals</description>
+      <description>The Second International Summer School on Generative AI</description>
     </item>
     <item>
-      <title>[Paper] EvoSCM: Scientific Belief Revision Through Causal Model Evolution and Experimentation</title>
-      <link>https://arxiv.org/abs/2609.01526</link>
-      <guid isPermaLink="false">arxiv:2609.01526</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval</title>
+      <link>https://arxiv.org/abs/2612.13750</link>
+      <guid isPermaLink="false">arxiv:2612.13750</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Scientific discovery depends on the ability to form hypotheses, test them through experiments, and revise them when evidence disagrees. Existing LLM agents support this process by improving their reasoning or actions, but their scientific…</description>
+      <description>Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals. We propose FineSum, a compact 8B-parameter LLM trained via…</description>
     </item>
     <item>
-      <title>[Paper] Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings</title>
-      <link>https://arxiv.org/abs/2612.11742</link>
-      <guid isPermaLink="false">arxiv:2612.11742</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Large language models' biased associations towards people with HIV</title>
+      <link>https://arxiv.org/abs/2612.13754</link>
+      <guid isPermaLink="false">arxiv:2612.13754</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Large Language Models (LLMs) deployed in real-world applications face prompts crafted to bypass their safety controls. Generative guardrails, such as LLM-based moderators and cloud moderation APIs, detect adversarial content but add…</description>
+      <description>As large language models (LLMs) are being explored for various health applications, it is important to know whether their responses contain bias toward people with HIV. We examined four LLMs in two evaluations. First, we evaluated their…</description>
     </item>
     <item>
-      <title>[Paper] Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation</title>
-      <link>https://arxiv.org/abs/2612.11743</link>
-      <guid isPermaLink="false">arxiv:2612.11743</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs</title>
+      <link>https://arxiv.org/abs/2612.13755</link>
+      <guid isPermaLink="false">arxiv:2612.13755</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>An agent's natural-language interface does not establish that natural language is the working medium of computation within its neural-network layers. Building on our lesion-theoretic and multilingual concept papers, we consider what adult…</description>
+      <description>Enabling agents to develop and share emergent language is a key challenge for scalable multi-agent systems, particularly in the context of large language models (LLMs). Existing approaches either require predefined symbolic language…</description>
     </item>
     <item>
-      <title>[Paper] Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents</title>
-      <link>https://arxiv.org/abs/2612.11744</link>
-      <guid isPermaLink="false">arxiv:2612.11744</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] SeaMem: Structured Evidence Access for Long-Term Agent Memory</title>
+      <link>https://arxiv.org/abs/2612.13756</link>
+      <guid isPermaLink="false">arxiv:2612.13756</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Agents built on large language models (LLMs) handle almost every intermediate step by generating text, even when the step only requires a choice among a few options, such as which tool to call, whether the evidence suffices, or whether a…</description>
+      <description>Memory systems for long-horizon agents expose more of the history to the model through richer stores or longer contexts. Yet every memory system we reproduce scores below long-context reading, the backbone LLM reading the raw history in…</description>
     </item>
     <item>
-      <title>[Paper] Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization</title>
-      <link>https://arxiv.org/abs/2612.11745</link>
-      <guid isPermaLink="false">arxiv:2612.11745</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Reflections of Human Mathematical Cognition in NLP Corpora and Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.13889</link>
+      <guid isPermaLink="false">arxiv:2612.13889</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Decision models answer a typed question in one forward pass and return a probability for every option. I tested one hosted decision model, Jev, ten open decision models and one general-purpose language model on five Bengali tasks,…</description>
+      <description>We investigate the proposal that mathematical concepts are largely learned through experience in the symbolic environment. This proposal has previously been investigated using relatively small corpora. Here we use the Pile, an NLP corpus…</description>
     </item>
     <item>
-      <title>[Paper] PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing</title>
-      <link>https://arxiv.org/abs/2612.11746</link>
-      <guid isPermaLink="false">arxiv:2612.11746</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling</title>
+      <link>https://arxiv.org/abs/2612.13892</link>
+      <guid isPermaLink="false">arxiv:2612.13892</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Before any reviewer is assigned, a journal editor decides whether a manuscript merits external review. Yet this routine desk screening has no benchmark. We present PreReviewBench, the first controlled benchmark for journal desk screening.…</description>
+      <description>We revisit iterative refinement for sequence labeling, where a model progressively revises its predictions. Our architecture conditions self-attention on embedded intermediate predictions (drift states), without directly adding them to…</description>
     </item>
     <item>
-      <title>[Paper] IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents</title>
-      <link>https://arxiv.org/abs/2612.11747</link>
-      <guid isPermaLink="false">arxiv:2612.11747</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] High-Fertility Languages Reason in Compressed, Load-Bearing Chains</title>
+      <link>https://arxiv.org/abs/2612.13913</link>
+      <guid isPermaLink="false">arxiv:2612.13913</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Selectively replacing individual language-model invocations with smaller models can reduce inference cost in LLM agents. Yet an agent call is not an independent request: its output can alter subsequent actions, state transitions,…</description>
+      <description>Tokenizer fertility, or the average number of tokens needed to encode a fixed amount of content for a tokenizer, can be an order of magnitude higher in some languages than it is for English, so reasoning traces in high-fertility languages…</description>
     </item>
     <item>
-      <title>[Paper] Let the Reranker Read the Judgment: Long Query-Focused Evidence and a Query-Adaptive Mixture of Experts for Legal Retrieval</title>
-      <link>https://arxiv.org/abs/2612.11751</link>
-      <guid isPermaLink="false">arxiv:2612.11751</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Who Said That? Identity and Intent in Coding-Agent Handoffs</title>
+      <link>https://arxiv.org/abs/2612.13980</link>
+      <guid isPermaLink="false">arxiv:2612.13980</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Legal retrieval systems rerank the candidates of a dense retriever with a cross-encoder, but they usually show the reranker only the opening of each document or a single matching passage. Legal documents are long, and the text that…</description>
+      <description>The critical moment in a coding-agent handoff comes after delivery: when the receiving agent decides what a message means and acts on it. Two background agents in our traces shared the name Alice. The second tried to message the first,…</description>
     </item>
     <item>
-      <title>[Paper] NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language</title>
-      <link>https://arxiv.org/abs/2612.11756</link>
-      <guid isPermaLink="false">arxiv:2612.11756</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?</title>
+      <link>https://arxiv.org/abs/2612.14010</link>
+      <guid isPermaLink="false">arxiv:2612.14010</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Coding agents can now build database-backed applications from written specifications. Existing benchmarks, however, grade either user-visible workflows or schema resemblance to a reference, leaving business logic and data integrity…</description>
+      <description>Recent advances in automatic harness optimization have enabled agents to improve not only their task-solving harnesses but also the mechanisms that improve them. However, whether autonomous evolution can achieve Recursive Harness…</description>
     </item>
     <item>
-      <title>[Paper] Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy</title>
-      <link>https://arxiv.org/abs/2612.11759</link>
-      <guid isPermaLink="false">arxiv:2612.11759</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Mapping Retailer Assortments onto Aid Categories: Multilingual Product Categorisation on the CPU for Cash and Voucher Assistance</title>
+      <link>https://arxiv.org/abs/2612.14018</link>
+      <guid isPermaLink="false">arxiv:2612.14018</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic, patient-centred communi- cation. However, traditional language metrics fail to assess…</description>
+      <description>Restricted cash and voucher assistance delivered through retailers requires every item of each retailer's assortment to be mapped onto the programme's goods categories, repeatedly, at tens of thousands of items per retailer. Titles are…</description>
     </item>
     <item>
-      <title>[Paper] Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?</title>
-      <link>https://arxiv.org/abs/2612.11774</link>
-      <guid isPermaLink="false">arxiv:2612.11774</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Instruction Distillation for Startup Pitch Ranking: LLMs as a Scalable First-Pass Filter</title>
+      <link>https://arxiv.org/abs/2612.14092</link>
+      <guid isPermaLink="false">arxiv:2612.14092</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>When digitizing historical sources with Large Language Models, researchers usually let the model process a page in one request. But does performance improve if the model checks its output against the page? I introduce Mabillon, an…</description>
+      <description>Expert committees are the bottleneck of early-stage venture screening, and a large language model (LLM) can relieve them as a first-pass filter only if it judges pitches as the committee does. Nobody can tell it how. Even where a rubric…</description>
     </item>
     <item>
-      <title>[Paper] Interpretable Specifications for Sequential Refinement of LLM Output</title>
-      <link>https://arxiv.org/abs/2612.11784</link>
-      <guid isPermaLink="false">arxiv:2612.11784</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Preserving Task Principles in Recursive Self-Play</title>
+      <link>https://arxiv.org/abs/2612.14114</link>
+      <guid isPermaLink="false">arxiv:2612.14114</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Cross-lingual deployment of large language models requires adapting task instructions across languages, potentially inducing instruction interpretation drift: the loss of constraints, required elements, and prohibitions despite high…</description>
+      <description>Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective primarily focuses on performance over evolving curricula, without explicitly accounting…</description>
     </item>
     <item>
-      <title>[Paper] fihrIA-ASR: State-of-the-Art Speech Recognition and Semantic Evaluation for Moroccan Darija</title>
-      <link>https://arxiv.org/abs/2612.11785</link>
-      <guid isPermaLink="false">arxiv:2612.11785</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] From Coupling to Adaptation: Proxy Guided Test-Time Decoding for Masked Diffusion Language Models</title>
+      <link>https://arxiv.org/abs/2612.14222</link>
+      <guid isPermaLink="false">arxiv:2612.14222</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Speech-language models now rival human transcription accuracy on standardized, high-resource languages, yet they remain brittle on the unstandardized, code-switched vernaculars spoken by billions of people daily. Moroccan Darija -- spoken…</description>
+      <description>Masked Diffusion Language Models (MDLMs) generate text by unmasking several tokens per step, so their output quality depends on the unmasking scheduler, which decides which positions to reveal at each step. Schedulers are usually…</description>
     </item>
     <item>
-      <title>[Paper] Breadth or Depth? Toward Adaptive Search in Reflective Prompt Optimization</title>
-      <link>https://arxiv.org/abs/2612.11786</link>
-      <guid isPermaLink="false">arxiv:2612.11786</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection</title>
+      <link>https://arxiv.org/abs/2612.14246</link>
+      <guid isPermaLink="false">arxiv:2612.14246</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Reflective prompt optimizers combine three potential sources of improvement: generating many feedback-guided prompt candidates, carrying feedback information across rounds, and allowing later candidates to inherit earlier edits. To…</description>
+      <description>Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance. Prior attacks on conventional RAG target passage retrieval or answer generation, while attacks on GraphRAG typically…</description>
     </item>
     <item>
-      <title>[Paper] Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models</title>
-      <link>https://arxiv.org/abs/2612.11792</link>
-      <guid isPermaLink="false">arxiv:2612.11792</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference</title>
+      <link>https://arxiv.org/abs/2612.14279</link>
+      <guid isPermaLink="false">arxiv:2612.14279</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Visually grounded reasoning writes the coordinates of the image regions it refers to into the reasoning chain, with the expectation that reasoning tied to explicit regions is more accurate. Existing evidence for this expectation is…</description>
+      <description>Long-context large language models (LLMs) are increasingly used to interact with large document collections, including reports, research papers, and retrieved documents. Yet before generating the first token, a decoder-only LLM must…</description>
     </item>
     <item>
-      <title>[Paper] Coreference Signals in Pretrained Language Model Attention</title>
-      <link>https://arxiv.org/abs/2612.11810</link>
-      <guid isPermaLink="false">arxiv:2612.11810</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Larynx segmentation in mid-sagittal speech production real-time MRI</title>
+      <link>https://arxiv.org/abs/2612.14291</link>
+      <guid isPermaLink="false">arxiv:2612.14291</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Coreference can be read from frozen language models through pooled span representations or through attention between mentions. We ask whether attention adds to span representations, in models with up to 7B parameters. We train…</description>
+      <description>The spatiotemporal dynamics and coordination of laryngeal movements remain incompletely characterized. This study introduces a larynx segmentation and analysis pipeline for mid-sagittal speech production real-time MRI using Mask2Former,…</description>
     </item>
     <item>
-      <title>[Paper] Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails</title>
-      <link>https://arxiv.org/abs/2612.11826</link>
-      <guid isPermaLink="false">arxiv:2612.11826</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Easy to Reconstruct, Hard to Generate: Measuring the Writability of Speech Generation Targets</title>
+      <link>https://arxiv.org/abs/2612.14317</link>
+      <guid isPermaLink="false">arxiv:2612.14317</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves…</description>
+      <description>Speech generators are usually built on representations chosen for how faithfully they reconstruct audio: acoustic codec tokens or semantic speech tokens. We argue for a second criterion: how close a generator trained under a fixed budget…</description>
     </item>
     <item>
-      <title>[Paper] Coding2Anything</title>
-      <link>https://arxiv.org/abs/2612.11844</link>
-      <guid isPermaLink="false">arxiv:2612.11844</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Emotion Activation Steering Across Languages: Shared Geometry, Coherence, Transfer and Side Effects</title>
+      <link>https://arxiv.org/abs/2612.14333</link>
+      <guid isPermaLink="false">arxiv:2612.14333</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which…</description>
+      <description>Large language models represent emotions as linear directions that identify emotions in text and steer generation. Steering activations along these directions controls the emotional tone of model responses, but has been tested mainly in…</description>
     </item>
     <item>
-      <title>[Paper] Errors Cascade but Answers Survive: Self-Exciting Error Dynamics in Mathematical Chain-of-Thought Reasoning</title>
-      <link>https://arxiv.org/abs/2612.11852</link>
-      <guid isPermaLink="false">arxiv:2612.11852</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] AuthorityKV: Preventing Authority Reversals in KV-Cache Compression</title>
+      <link>https://arxiv.org/abs/2612.14376</link>
+      <guid isPermaLink="false">arxiv:2612.14376</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Chain-of-thought (CoT) prompting treats each reasoning step as causally building on the last, yet the statistical structure of step-level errors remains uncharacterized. We adopt an AR(1) autoregressive framework to quantify step-level…</description>
+      <description>KV-cache compression keeps the prompt tokens a scorer finds most recent or most salient and evicts the rest. But a prompt is not a flat list of tokens: system and developer instructions must override conflicting text from users, tools,…</description>
     </item>
     <item>
-      <title>[Paper] When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents</title>
-      <link>https://arxiv.org/abs/2612.11854</link>
-      <guid isPermaLink="false">arxiv:2612.11854</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Can Language Models Learn When to Draw Scalar Implicatures?</title>
+      <link>https://arxiv.org/abs/2612.14399</link>
+      <guid isPermaLink="false">arxiv:2612.14399</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Single-turn reinforcement learning with verifiable rewards (RLVR) is the default recipe for post-training small tool-use agents after supervised fine-tuning (SFT) on distilled trajectories. We report a controlled null result: across seven…</description>
+      <description>Recent work trains language models to draw pragmatic inferences, such as reading "some" as "not all", and reports that they draw them more often. We test whether training also teaches models when such an inference is not warranted. We…</description>
     </item>
     <item>
-      <title>[Paper] Task Vector Reuse Along Pre-Training Trajectories: Predicting and Accelerating Post-Training Evaluation</title>
-      <link>https://arxiv.org/abs/2612.11879</link>
-      <guid isPermaLink="false">arxiv:2612.11879</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Depiction Is Not Understanding: Diagnostic Evaluation of Idiom Image Generation with the IRIS Framework</title>
+      <link>https://arxiv.org/abs/2612.14410</link>
+      <guid isPermaLink="false">arxiv:2612.14410</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Evaluating the post-training potential of checkpoints along a pre-training trajectory can require a separate supervised fine-tuning (SFT) run for every checkpoint, followed by downstream evaluation. We call this procedure SFT-then-Eval,…</description>
+      <description>Images generated for unfamiliar idioms may depict their literal content while providing little evidence for recovering the intended figurative meaning. This creates a measurement-target mismatch: generic image--text metrics may reward…</description>
     </item>
     <item>
-      <title>[Paper] Remember, but Drop the Clocks: Training-Free Denoising Residuals for Multimodal Diffusion Language Models</title>
-      <link>https://arxiv.org/abs/2612.11920</link>
-      <guid isPermaLink="false">arxiv:2612.11920</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA</title>
+      <link>https://arxiv.org/abs/2612.14415</link>
+      <guid isPermaLink="false">arxiv:2612.14415</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Diffusion language models are emerging as a compelling alternative to autoregressive models, and their multimodal variants now address visual understanding and image generation. At inference time, however, each denoising step works in…</description>
+      <description>KV-cache eviction and prompt compression decide what a long-context model keeps by scoring tokens, chunks, or heads one at a time. Multi-hop questions break that assumption: the answer needs every link of an evidence chain. On MuSiQue,…</description>
     </item>
     <item>
-      <title>[Paper] AI Agents Are Not Agents: A Research Agenda for Fiduciary Duties and Accountability in AI Delegation</title>
-      <link>https://arxiv.org/abs/2612.11930</link>
-      <guid isPermaLink="false">arxiv:2612.11930</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation</title>
+      <link>https://arxiv.org/abs/2612.14442</link>
+      <guid isPermaLink="false">arxiv:2612.14442</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>From lawyers to real estate brokers, delegation from principals to agents is ubiquitous in human society. Fiduciary principles have long governed entrusted discretion in human relationships, protecting those vulnerable to their agents'…</description>
+      <description>End-to-End Speech Translation (ST) relies on speech encoders to capture semantic information for target-language generation. Although pre-trained speech encoders provide strong acoustic representations, they often contain less semantic…</description>
     </item>
     <item>
-      <title>[Paper] Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents</title>
-      <link>https://arxiv.org/abs/2612.11965</link>
-      <guid isPermaLink="false">arxiv:2612.11965</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL</title>
+      <link>https://arxiv.org/abs/2612.14463</link>
+      <guid isPermaLink="false">arxiv:2612.14463</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Mortgage processing agents must gather evidence from many documents, resolve conflicts, apply program rules, and justify a credit decision. Existing evaluations test isolated extraction or question answering, not this workflow.…</description>
+      <description>Large language models perform well on single-turn text-to-SQL but degrade on multi-turn, ambiguous, or analytically complex questions. Existing benchmarks test these capabilities separately, and none combines a per-turn decision to…</description>
     </item>
     <item>
-      <title>[Paper] Beyond Reduction: Formalizing Undecidability Via Effective Inseparability</title>
-      <link>https://arxiv.org/abs/2612.11972</link>
-      <guid isPermaLink="false">arxiv:2612.11972</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] AfricanHealth Lingual: A 546-Hour Parallel Scripted Maternal and Child Health Speech Corpus for Four Nigerian Languages</title>
+      <link>https://arxiv.org/abs/2612.14539</link>
+      <guid isPermaLink="false">arxiv:2612.14539</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Proving the undecidability of a problem is often most easily accomplished by the method of reduction: provide a computable translation from a known undecidable problem into the one of interest. Some problems resist proof by this…</description>
+      <description>We introduce AfricanHealth Lingual, a parallel scripted speech corpus for maternal health, child health, and vaccination communication in four Nigerian languages: Yoruba, Hausa, Igbo, and Nigerian Pidgin. The corpus comprises 200,000…</description>
     </item>
     <item>
-      <title>[Paper] FlashMEM: Bridging Agent Memory and Efficient LLM Inference</title>
-      <link>https://arxiv.org/abs/2612.11982</link>
-      <guid isPermaLink="false">arxiv:2612.11982</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization</title>
+      <link>https://arxiv.org/abs/2612.14550</link>
+      <guid isPermaLink="false">arxiv:2612.14550</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>LLM agents increasingly face long-horizon tasks requiring sustained reasoning over extended interaction histories. What agents need to remember depends on what they will be asked, yet memory must be constructed well in advance. To…</description>
+      <description>Legal retrieval-augmented generation (RAG) has become an effective paradigm for answering domain-grounded legal questions. However, existing legal RAG systems remain limited in two aspects: (i) reasoning follows a query-agnostic workflow,…</description>
     </item>
     <item>
-      <title>[Paper] Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs</title>
-      <link>https://arxiv.org/abs/2612.11983</link>
-      <guid isPermaLink="false">arxiv:2612.11983</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] ReDefiNER: Rule-Defined Named Entity Recognition</title>
+      <link>https://arxiv.org/abs/2612.14592</link>
+      <guid isPermaLink="false">arxiv:2612.14592</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Large language models (LLMs) can produce fluent answers that are factually unsupported, creating safety and reliability risks in scientific, educational, and decision-support settings. Existing hallucination detectors often depend on…</description>
+      <description>In real-world entity extraction, the entity types, the span boundaries and the way overlapping types are resolved differ from one application to another, and they keep changing as the requirements change. In this work, we present…</description>
     </item>
     <item>
-      <title>[Paper] How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination</title>
-      <link>https://arxiv.org/abs/2612.11997</link>
-      <guid isPermaLink="false">arxiv:2612.11997</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Exact Request Reuse for Regression Testing in Retrieval-Augmented Generation</title>
+      <link>https://arxiv.org/abs/2612.14597</link>
+      <guid isPermaLink="false">arxiv:2612.14597</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Compressed reasoning models are usually validated by one accuracy value at one generation budget, which hides how long chain-of-thought breaks. We study 84 compressed variant-task combinations of six reasoning models from three families,…</description>
+      <description>A document update can make a previously correct answer obsolete even when a retrieval-augmented generation (RAG) system sends the generator exactly the same request. We evaluate a retesting procedure that rebuilds the post-update request,…</description>
     </item>
     <item>
-      <title>[Paper] DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs</title>
-      <link>https://arxiv.org/abs/2612.12067</link>
-      <guid isPermaLink="false">arxiv:2612.12067</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Content-Stratified Evaluation of Adapted Neural-Codec TTS for Health Communication in Low Resource Languages</title>
+      <link>https://arxiv.org/abs/2612.14602</link>
+      <guid isPermaLink="false">arxiv:2612.14602</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Many enterprise workflows apply the same procedure at scale, and at each juncture within a procedure, decisions are made about which path to follow. Large language model (LLM) agents generate text at every step, which can be costly, and…</description>
+      <description>We evaluate adapted OuteTTS and Qwen3-TTS for health communication in Hausa, Yoruba, Igbo, and Nigerian Pidgin. The study combines 525 blinded four-outcome pair judgments with 327 individual reviews of 200 content-stratified outputs.…</description>
     </item>
     <item>
-      <title>[Paper] BRIDGE: A Bias Register-Integrated Dataset for Generalized Evaluation of LLM Bias Detection</title>
-      <link>https://arxiv.org/abs/2612.12091</link>
-      <guid isPermaLink="false">arxiv:2612.12091</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents</title>
+      <link>https://arxiv.org/abs/2612.14626</link>
+      <guid isPermaLink="false">arxiv:2612.14626</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Large Language Models (LLMs) are increasingly being used to identify discriminatory or harmful language in institutional settings, where text is often formal, legalistic, and policy-oriented. However, existing bias evaluation frameworks…</description>
+      <description>Long-term memory is essential for agents operating across extended interactions. Recent systems increasingly implement this capability through elaborate architectures, including graphs, hierarchies, operating-system abstractions, and…</description>
     </item>
     <item>
-      <title>[Paper] How robust are MedGemma 2's medical gains? An independent, contamination-aware audit against its own base model</title>
-      <link>https://arxiv.org/abs/2612.12130</link>
-      <guid isPermaLink="false">arxiv:2612.12130</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Scaling Trajectory Evolution for Long-Horizon Search Agents</title>
+      <link>https://arxiv.org/abs/2612.14636</link>
+      <guid isPermaLink="false">arxiv:2612.14636</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>MedGemma 2 is a medically post-trained version of Gemma 4 with an unchanged architecture. Its developer reports an 8.3-point MedQA gain over Gemma 4, and its model card names MedQA, MedMCQA and PubMedQA among its training data. We audited…</description>
+      <description>Large language models increasingly act as long-horizon search agents that gather evidence and coordinate tool use over many interaction turns. Training these agents relies on high-quality interaction trajectories, commonly synthesized…</description>
     </item>
     <item>
-      <title>[Paper] Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations</title>
-      <link>https://arxiv.org/abs/2612.12131</link>
-      <guid isPermaLink="false">arxiv:2612.12131</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Vectaix C1: Compact Bilingual Chemistry Reasoning, Calibrated Verification, and Budget-Optimal Multi-Model Fusion</title>
+      <link>https://arxiv.org/abs/2612.14710</link>
+      <guid isPermaLink="false">arxiv:2612.14710</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Voice-agent benchmarks now repeat trials and check tool calls, but few combine repeated live calls, exact checks of the values an agent writes, and perturbations placed consistently across systems. On a production phone line a model that…</description>
+      <description>We introduce Vectaix C1, an open-weight family of compact English and Chinese chemistry reasoning models and calibrated verifiers spanning 0.75B to 8.95B parameters: Vectaix C1 Pro (8.95B), Vectaix C1 (4.21B), Vectaix C1 Lite (0.75B), the…</description>
     </item>
     <item>
-      <title>[Paper] LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior with Path Consistency and Sampling Fingerprints</title>
-      <link>https://arxiv.org/abs/2612.12138</link>
-      <guid isPermaLink="false">arxiv:2612.12138</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model</title>
+      <link>https://arxiv.org/abs/2612.14712</link>
+      <guid isPermaLink="false">arxiv:2612.14712</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Reasoning models are compared almost entirely by a single accuracy number, typically Pass@1 on a benchmark. But this number is a lossy projection: it collapses how a model produces an answer down to whether its first attempt is correct,…</description>
+      <description>Looped language models offer a natural way to allocate computation across tokens: one token can exit after a few recurrent steps while another continues looping. A learned exit head implicitly defines a distribution over depths, and each…</description>
     </item>
     <item>
-      <title>[Paper] When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents</title>
-      <link>https://arxiv.org/abs/2612.12163</link>
-      <guid isPermaLink="false">arxiv:2612.12163</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Towards Training Compact Encoders on Large Language Model Annotated Labels to Check Disclosures in Financial Reports</title>
+      <link>https://arxiv.org/abs/2612.14819</link>
+      <guid isPermaLink="false">arxiv:2612.14819</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Computer-use agents (CUAs) often execute one GUI operation per model call, repeatedly processing a new screenshot and a growing interaction history. However, a single observation can suffice to plan several consecutive operations. For…</description>
+      <description>When auditors review the notes to a German annual financial statement, they check each statutory disclosure duty of the Commercial Code (HGB) against the text of the report. We describe a pipeline that uses large language models (LLMs)…</description>
     </item>
     <item>
-      <title>[Paper] Towards Scalable Speech Quality Assessment with Natural Language Reasoning and Descriptions</title>
-      <link>https://arxiv.org/abs/2612.12166</link>
-      <guid isPermaLink="false">arxiv:2612.12166</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Linguistic Competence as Knowledge of Paradigms: Pattern-Structured Evaluation of LLMs</title>
+      <link>https://arxiv.org/abs/2612.14835</link>
+      <guid isPermaLink="false">arxiv:2612.14835</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Descriptive speech quality assessment (SQA) bridges numerical ratings with natural-language reasoning but is severely constrained by the cost of human annotation. To overcome this scalability limit, we introduce an automated dataset…</description>
+      <description>Evaluation of linguistic competence in large language models often relies on binary acceptability judgments over minimal pairs, a single-bit piece of information that compresses behaviour and hides structure. We extend intrinsic…</description>
     </item>
     <item>
-      <title>[Paper] Discourse Boundaries Shape Context Retrieval in Language Models</title>
-      <link>https://arxiv.org/abs/2612.12193</link>
-      <guid isPermaLink="false">arxiv:2612.12193</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Beyond the Cookie Theft: Topic Modelling for Stimulus-Agnostic CIU Derivation in Picture Description Tasks</title>
+      <link>https://arxiv.org/abs/2612.14867</link>
+      <guid isPermaLink="false">arxiv:2612.14867</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>How do discourse boundaries influence which information language models retrieve from context? We study punctuation and chat-template delimiters using controlled random-token sequences and natural-language prompts. Across tasks, boundary…</description>
+      <description>Early detection of dementia is constrained by limited healthcare resources. Speech analysis from picture description tasks offers a non-invasive, scalable tool for detecting cognitive decline. However, the widely used Cookie Theft…</description>
     </item>
     <item>
-      <title>[Paper] Label-Free Crosslingual Alignment for Visual Question Answering</title>
-      <link>https://arxiv.org/abs/2612.12195</link>
-      <guid isPermaLink="false">arxiv:2612.12195</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] What and How: A Content-Style Dual-View Framework for Machine-Revised Text Detection</title>
+      <link>https://arxiv.org/abs/2612.14875</link>
+      <guid isPermaLink="false">arxiv:2612.14875</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Vision-language models show crosslingual disparities on visual question answering (VQA) tasks, even when the model is allowed to reason in a high-resource language like English. We find that these disparities are largely predicted by…</description>
+      <description>The widespread adoption of large language models (LLM) has led to a proliferation of machine-revised text-such as polished, expanded, or rewritten text-across diverse domains, posing serious threats to information integrity and…</description>
     </item>
     <item>
-      <title>[Paper] Constraining Autoregressive Language Models to Attested Token Transitions with a Corpus-Built Graph</title>
-      <link>https://arxiv.org/abs/2612.12206</link>
-      <guid isPermaLink="false">arxiv:2612.12206</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model</title>
+      <link>https://arxiv.org/abs/2612.14880</link>
+      <guid isPermaLink="false">arxiv:2612.14880</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Finite-corpus language modeling offers an opportunity to make local generation constraints explicit rather than learn them entirely through model parameters. We integrate Token-Merged Graphs (TMGs), deterministic transition memories that…</description>
+      <description>We present Alfa 1, a ~520M-parameter language model trained from scratch (own tokenizer, corpus and recipe, no pre-existing weights) with Spanish as the main language of the corpus and a Llama/Qwen-style architecture (RoPE, RMSNorm,…</description>
     </item>
     <item>
-      <title>[Paper] DepMem: Reusable Dependency Memory for Syntax-Conditioned Lexical Reconstruction</title>
-      <link>https://arxiv.org/abs/2612.12212</link>
-      <guid isPermaLink="false">arxiv:2612.12212</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Sparse Vocabulary-Grounded Representations for Lexical Semantics</title>
+      <link>https://arxiv.org/abs/2612.14889</link>
+      <guid isPermaLink="false">arxiv:2612.14889</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Explicit graph memory turns recurring dependency relationships into a reusable resource for lexical prediction. We introduce DepMem, a persistent directed graph over training-corpus lemma--part-of-speech types, and DepMem-MLM, which…</description>
+      <description>Contextualized encoders are the standard tool for deciding whether two usages of a word share a sense, but they answer in a latent space: we learn \emph{that} two usages differ, never \emph{in what terms}. We present \textbf{LexSPLADE}, a…</description>
     </item>
     <item>
-      <title>[Paper] Coding Agents (Don't) Adhere to Process Requirements</title>
-      <link>https://arxiv.org/abs/2612.12229</link>
-      <guid isPermaLink="false">arxiv:2612.12229</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Leaving a Trait With TraitMark: Semantic Post-Hoc Text Watermarking</title>
+      <link>https://arxiv.org/abs/2612.14891</link>
+      <guid isPermaLink="false">arxiv:2612.14891</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Software development builds on shared processes that turn past experience into guidance for everyday work. For example, reproducing a bug before editing and checking it again after a repair helps developers establish what failed and…</description>
+      <description>Large language models have increased the need to mark AI-generated text to combat disinformation and other abuses. Watermarking generated text, however, solves only part of the problem, since not all language models are watermarked and…</description>
     </item>
     <item>
-      <title>[Paper] From Hating Owls to Hating People: Preference Labels Pass On a Judge's Persona but Not Its Target</title>
-      <link>https://arxiv.org/abs/2612.12235</link>
-      <guid isPermaLink="false">arxiv:2612.12235</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches</title>
+      <link>https://arxiv.org/abs/2612.14920</link>
+      <guid isPermaLink="false">arxiv:2612.14920</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Preference labels are the narrowest form of supervision: the judge writes nothing, only choosing between two student answers. Yet when a likelihood-based judge sharing the student's base model labels pairs, narrowing supervision does not…</description>
+      <description>Many organizations lack affordable legal expertise to review employment contracts for compliance, and manual review is slow and error-prone. To our knowledge, no prior work has addressed automated compliance checking of Arabic employment…</description>
     </item>
     <item>
-      <title>[Paper] DGTune: Dynamic Hierarchical Gradient Aggregation for Multi-Dimensional Tutor Model Optimization</title>
-      <link>https://arxiv.org/abs/2612.12287</link>
-      <guid isPermaLink="false">arxiv:2612.12287</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Steering by Osmosis: Implicit LLM Behavior Steering through Context</title>
+      <link>https://arxiv.org/abs/2612.14954</link>
+      <guid isPermaLink="false">arxiv:2612.14954</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Large language models are increasingly adapted to serve as tutor models that provide guidance to students. Existing tutor model training methods often optimize a single pedagogical objective or provide optimization signals for only a…</description>
+      <description>Recent work shows that training data can affect the behavior of a large language model (LLM) beyond their explicit content. We study whether seemingly unrelated in-context examples from general-purpose data can similarly steer an LLM…</description>
     </item>
     <item>
-      <title>[Paper] textGrain: Entropy-Calibrated Watermarking for Language Model Text</title>
-      <link>https://arxiv.org/abs/2612.12290</link>
-      <guid isPermaLink="false">arxiv:2612.12290</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] When Does Joint Training Help Arabic Sarcasm, Sentiment, and Stance Detection?</title>
+      <link>https://arxiv.org/abs/2612.14974</link>
+      <guid isPermaLink="false">arxiv:2612.14974</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Text watermarking enables the detection of model-generated text by embedding a statistical signal during generation. A central challenge is to achieve reliable detection while preserving generation quality and diversity. We introduce…</description>
+      <description>Arabic sarcasm, sentiment, and stance detection draw on the same dialects and data sources and have strongly correlated labels, making them natural candidates for joint training. We compare joint training with single-task controls with…</description>
     </item>
     <item>
-      <title>[Paper] Seeing the Conflict, Choosing Wrong: Diagnosing Explicit Reasoning Under Multimodal Knowledge Conflict</title>
-      <link>https://arxiv.org/abs/2612.12306</link>
-      <guid isPermaLink="false">arxiv:2612.12306</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval</title>
+      <link>https://arxiv.org/abs/2612.14996</link>
+      <guid isPermaLink="false">arxiv:2612.14996</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Explicit reasoning improves performance on complex tasks by allocating additional computation before answering. Whether these gains extend to multimodal knowledge conflict remains unclear, because visual evidence, textual context, and…</description>
+      <description>Graph Retrieval-Augmented Generation (GraphRAG) facilitates multi-hop reasoning by exploiting relational structures among entities and passages. Recent advances in agentic RAG highlight the benefits of iterative retrieval and reasoning,…</description>
     </item>
     <item>
-      <title>[Paper] Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning</title>
-      <link>https://arxiv.org/abs/2612.12340</link>
-      <guid isPermaLink="false">arxiv:2612.12340</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] ROPE: Relational Orchestration of Parallel Evidence for Multi-Hop RAG</title>
+      <link>https://arxiv.org/abs/2612.15038</link>
+      <guid isPermaLink="false">arxiv:2612.15038</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Linear layers account for much of the parameter count and memory traffic in large language models (LLMs). Pruning and activation sparsity methods reduce these costs, but channel-level masks can disrupt dominant singular directions of the…</description>
+      <description>Knowledge-graph-augmented RAG (KG-RAG) connects information across documents through entity--relation graphs, providing a natural mechanism for recovering evidence chains in multi-hop QA. However, existing KG-RAG methods tend to use…</description>
     </item>
     <item>
-      <title>[Paper] LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models</title>
-      <link>https://arxiv.org/abs/2612.12385</link>
-      <guid isPermaLink="false">arxiv:2612.12385</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Graph-Based Evidence Retrieval and System 1 Decisions for Insurance Question Answering in Persian and English</title>
+      <link>https://arxiv.org/abs/2612.15075</link>
+      <guid isPermaLink="false">arxiv:2612.15075</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Looped language models (LoopLMs) increase effective depth by repeatedly applying shared Transformer blocks, offering a parameter-efficient approach to reasoning. While knowledge distillation provides a promising way for further enhancing…</description>
+      <description>Insurance question answering often requires combining coverage clauses, exclusions, and benefit tables. Building on prior work on cross-references in legal retrieval, we construct two evidence graphs for Iranian regulations and…</description>
     </item>
     <item>
-      <title>[Paper] Constraint Lifecycle Tracking for Multi-Turn Instruction Following in Large Language Models</title>
-      <link>https://arxiv.org/abs/2612.12404</link>
-      <guid isPermaLink="false">arxiv:2612.12404</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] A Survey on Representing Linguistic Style: Challenges and Opportunities</title>
+      <link>https://arxiv.org/abs/2612.15124</link>
+      <guid isPermaLink="false">arxiv:2612.15124</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Multi-turn instruction following is essential for reliable LLM-based assistants. However, when user requirements persist, change, or cease to apply across dialogue turns and topics, an assistant must determine which historical constraints…</description>
+      <description>Although representation learning has transformed semantic modeling in NLP, representations of linguistic style remain underexplored--partly due to conflicting definitions of style within and beyond NLP or unclear immediate advantages of…</description>
     </item>
     <item>
-      <title>[Paper] Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models</title>
-      <link>https://arxiv.org/abs/2612.12407</link>
-      <guid isPermaLink="false">arxiv:2612.12407</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms</title>
+      <link>https://arxiv.org/abs/2612.15175</link>
+      <guid isPermaLink="false">arxiv:2612.15175</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Given an input $X$, a large language model (LLM) outputs the probability $P(Y \mid X)$ that an output $Y$ will follow. An LLM uses such probabilities to generate text, and a user may interpret a high probability as confidence that the…</description>
+      <description>Contrastive Language-Image Pre-training (CLIP) compares L2-normalized features, discarding their pre-normalized norms from cross-modal matching. These discarded norms, however, may still be informative; we observe that retrieval failures…</description>
     </item>
     <item>
-      <title>[Paper] Does Bias Jump at the Modality Boundary in LLM-based ASR?</title>
-      <link>https://arxiv.org/abs/2612.12426</link>
-      <guid isPermaLink="false">arxiv:2612.12426</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] CoSTA: Conversation State-Aware Routing for Multi-Turn Assistants</title>
+      <link>https://arxiv.org/abs/2612.15189</link>
+      <guid isPermaLink="false">arxiv:2612.15189</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Speech recognition performs unevenly across speaker groups, but it is unclear how these disparities change when speech representations enter a language model. We study this transition in LLM-based ASR, where a trainable projector connects…</description>
+      <description>Language-model routing must match model capabilities to task demands that may be unclear from the latest user message in multi-turn conversations. We introduce CoSTA (Conversation State-aware Tier Assignment), which uses a fine-tuned…</description>
     </item>
     <item>
-      <title>[Paper] SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents</title>
-      <link>https://arxiv.org/abs/2612.12436</link>
-      <guid isPermaLink="false">arxiv:2612.12436</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Pac{\`i}MT: Advancing Machine Translation for Underserved Eastern Lombard</title>
+      <link>https://arxiv.org/abs/2612.15190</link>
+      <guid isPermaLink="false">arxiv:2612.15190</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most…</description>
+      <description>Eastern Lombard has almost no parallel data and no translation system of its own, and current LLMs do not write it reliably. We build Pac{\`i}MT, the first Italian-to-Eastern Lombard machine translation models, from few, readily available…</description>
     </item>
     <item>
-      <title>[Paper] GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents</title>
-      <link>https://arxiv.org/abs/2612.12439</link>
-      <guid isPermaLink="false">arxiv:2612.12439</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?</title>
+      <link>https://arxiv.org/abs/2612.15303</link>
+      <guid isPermaLink="false">arxiv:2612.15303</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Constrained by memory, Internet of Things (IoT) edge hubs and smart home gateways typically host a single 2B-4B small language model (SLM) process for both interactive queries and background memory maintenance. This setting faces three…</description>
+      <description>Recent research revealed signs of a global workspace within Claude. Global workspace theory says this is where information enters consciousness. In humans, it judges consciousness from brain activity, and experiments test these judgments…</description>
     </item>
     <item>
-      <title>[Paper] ReCAT: Recalibrating LLM Confidence on African-Language Tasks</title>
-      <link>https://arxiv.org/abs/2612.12449</link>
-      <guid isPermaLink="false">arxiv:2612.12449</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs</title>
+      <link>https://arxiv.org/abs/2612.15368</link>
+      <guid isPermaLink="false">arxiv:2612.15368</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Large language models (LLMs) often exhibit high confidence in incorrect answers, highlighting the need for reliable confidence estimation, particularly across diverse tasks and underrepresented languages. We introduce \textsc{ReCAT}…</description>
+      <description>Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially…</description>
     </item>
     <item>
-      <title>[Paper] Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations</title>
-      <link>https://arxiv.org/abs/2612.12468</link>
-      <guid isPermaLink="false">arxiv:2612.12468</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups</title>
+      <link>https://arxiv.org/abs/2612.15369</link>
+      <guid isPermaLink="false">arxiv:2612.15369</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Components of large language model (LLM) systems that should compute the same function do not: a training engine that rescores reinforcement learning (RL) rollouts gets different log-probabilities than the inference engine that generated…</description>
+      <description>Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on…</description>
     </item>
     <item>
-      <title>[Paper] Recoverable Context Compression for Long-Horizon LLM Agents</title>
-      <link>https://arxiv.org/abs/2612.12493</link>
-      <guid isPermaLink="false">arxiv:2612.12493</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing</title>
+      <link>https://arxiv.org/abs/2612.15402</link>
+      <guid isPermaLink="false">arxiv:2612.15402</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Long-horizon LLM agents accumulate message histories that repeatedly exceed context windows. Compression-based methods manage this growth by shrinking the working context. These methods are fast and low-overhead, but the original messages…</description>
+      <description>Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by the observed…</description>
     </item>
     <item>
-      <title>[Paper] VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces</title>
-      <link>https://arxiv.org/abs/2612.12509</link>
-      <guid isPermaLink="false">arxiv:2612.12509</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] When English Says Only "You": Script and Social Register in LLM Generation</title>
+      <link>https://arxiv.org/abs/2612.15419</link>
+      <guid isPermaLink="false">arxiv:2612.15419</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Long-form video understanding remains challenging for multimodal large language models. Videos often exceed practical context windows, while question-relevant evidence is sparse, temporally dispersed, and may depend on fine-grained visual…</description>
+      <description>Does requesting Latin-script romanization change the address register an LLM chooses when translating English "you"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Under the…</description>
     </item>
     <item>
-      <title>[Paper] Stockmark-OCR: Failure-Driven Render-as-Annotation Synthesis with Verifiable Preference and Policy Optimization for Complex Japanese Documents</title>
-      <link>https://arxiv.org/abs/2612.12515</link>
-      <guid isPermaLink="false">arxiv:2612.12515</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Effective Dimension of Natural Language Representations</title>
+      <link>https://arxiv.org/abs/2612.05597</link>
+      <guid isPermaLink="false">arxiv:2612.05597</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>We present Stockmark-OCR, a 0.8B-parameter end-to-end structured OCR model for complex Japanese documents. Mixed vertical and horizontal writing, non-local reading orders induced by multi-column layouts and two-page spreads, a very large…</description>
+      <description>Word embeddings represent the rich structure of human language in high-dimensional vector spaces, although not all dimensions may contribute independent information. Here, we develop an embedding-based probabilistic context-free grammar…</description>
     </item>
     <item>
-      <title>[Paper] Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model</title>
-      <link>https://arxiv.org/abs/2612.12517</link>
-      <guid isPermaLink="false">arxiv:2612.12517</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] EdgeEnergyBench Technical Report: Power-Trace Alignment and Energy-Efficiency Analysis for Heterogeneous Mobile SoCs</title>
+      <link>https://arxiv.org/abs/2612.13725</link>
+      <guid isPermaLink="false">arxiv:2612.13725</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>A voice assistant must start replying within a second, but a hard question needs seconds of reasoning. A live news anchor faces the same constraint: the anchor keeps the programme flowing without dead air, while an executive producer (EP)…</description>
+      <description>On-device AI is increasingly deployed on battery and thermal-constrained mobile systems, making energy efficiency a first order concern. Existing benchmarks report latency, throughput, or aggregate energy, but they offer limited support…</description>
     </item>
     <item>
-      <title>[Paper] Do Mixture-of-Experts Transformers Repair Routing Errors?</title>
-      <link>https://arxiv.org/abs/2612.12529</link>
-      <guid isPermaLink="false">arxiv:2612.12529</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] DBCooker: A Database Kernel-Specialized Coding Agent Harness</title>
+      <link>https://arxiv.org/abs/2612.13739</link>
+      <guid isPermaLink="false">arxiv:2612.13739</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Mixture-of-Experts (MoE) models can send tokens to the wrong expert: router quantization, expert pruning, model merging, and routing attacks cause this. Most of the resulting damage is gone by the final layer, which could be read as…</description>
+      <description>Database kernels continuously incorporate new built-in functions to support diverse applications. Synthesizing these native functions is highly complex, as it requires identifying multiple internal units, placing them in the correct…</description>
     </item>
     <item>
-      <title>[Paper] SELAS: Self-Evolving Legal Agent System</title>
-      <link>https://arxiv.org/abs/2612.12551</link>
-      <guid isPermaLink="false">arxiv:2612.12551</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Async Attention</title>
+      <link>https://arxiv.org/abs/2612.13771</link>
+      <guid isPermaLink="false">arxiv:2612.13771</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Legal agents with lawyer-authored skills, typically is static, requiring substantial manual effort to design and update, limiting their ability to adapt to new queries. To address this limitation, we propose SELAS (Self-Evolving Legal…</description>
+      <description>Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention…</description>
     </item>
     <item>
-      <title>[Paper] Influence Is Not Support: Detect Disagreement, Verify Support in Retrieval-Gated Medical QA</title>
-      <link>https://arxiv.org/abs/2612.12552</link>
-      <guid isPermaLink="false">arxiv:2612.12552</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] The Kate Chopin experiment: comparing generative AI and human creative writing fictional narrative processes</title>
+      <link>https://arxiv.org/abs/2612.13802</link>
+      <guid isPermaLink="false">arxiv:2612.13802</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Counterfactual retrieval gates admit evidence when it changes a model's answer. We show that this signal measures influence, not support. We asked 500 PubMedQA questions (150 exploratory, 350 held out) with a 17-passage retrieval pool…</description>
+      <description>This project aims to understand the underlying process by which humans and Large Language Models (LLMs) undertake complex creative writing tasks. Using a series of semi-structured interviews with ten human writers who write a specific…</description>
     </item>
     <item>
-      <title>[Paper] LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG</title>
-      <link>https://arxiv.org/abs/2612.12564</link>
-      <guid isPermaLink="false">arxiv:2612.12564</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] A Systematic Study of Dysarthric Speech Recognition across Etiologies and Severity Levels</title>
+      <link>https://arxiv.org/abs/2612.13859</link>
+      <guid isPermaLink="false">arxiv:2612.13859</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>In retrieval-augmented generation, cached answers and model-written notes can serve queries after source withdrawal. Large language model (LLM) memory writing changes which retrieved claims survive this withdrawal and what recovery must…</description>
+      <description>Automatic speech recognition (ASR) has achieved remarkable accuracy on typical speech. However, performance degrades substantially for speakers with motor speech disorders. This performance gap directly limits the assistive and downstream…</description>
     </item>
     <item>
-      <title>[Paper] E-CONAN for Textual Generative Models Evaluation, SAMER as a Case Study</title>
-      <link>https://arxiv.org/abs/2612.12570</link>
-      <guid isPermaLink="false">arxiv:2612.12570</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models</title>
+      <link>https://arxiv.org/abs/2612.13983</link>
+      <guid isPermaLink="false">arxiv:2612.13983</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Text simplification is a generative AI task for rewriting a text into easier to understand text while keeping its overall meaning. On the other hand, Textual Entailment (TE) is the task that determine if two input texts have the same…</description>
+      <description>Serial residual vector quantization (RVQ) decoding takes 65% of static-KV CUDA graph latency in Qwen3-Omni-30B-A3B, 82% in Sesame CSM-1B, and up to 89% under fused vLLM-Omni Talker decoding. Naive truncation breaks closed-loop generation;…</description>
     </item>
     <item>
-      <title>[Paper] LiTe: A Linear Probe Is Enough to Stop Latent Reasoning</title>
-      <link>https://arxiv.org/abs/2612.12575</link>
-      <guid isPermaLink="false">arxiv:2612.12575</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression</title>
+      <link>https://arxiv.org/abs/2612.14019</link>
+      <guid isPermaLink="false">arxiv:2612.14019</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Latent chain-of-thought (CoT) models reason through a fixed number K of continuous latent steps and spend the same computation on easy and hard questions. Their answers usually settle before step K, at a step that varies across questions.…</description>
+      <description>Multi-turn AI agent loops repeatedly send large static system instructions, tool schemas, and conversation prefixes across turns. Minor serialization changes -- such as jsonb key reordering, per-request timestamps or UUIDs at byte zero,…</description>
     </item>
     <item>
-      <title>[Paper] HarnessNet: From Engineered Harnesses to Unified Neural Feedback Control</title>
-      <link>https://arxiv.org/abs/2612.12582</link>
-      <guid isPermaLink="false">arxiv:2612.12582</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] What Does a Frozen Encoder Cost? A Paired, In-Domain Test of Language Adaptation on Child Head-Camera Video</title>
+      <link>https://arxiv.org/abs/2612.14144</link>
+      <guid isPermaLink="false">arxiv:2612.14144</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>An LLM agent is shaped not only by its language model, but also by the harness that runs it: the control logic that decides what context the model sees, which proposed commands are executed, when to call the model again, and when to stop.…</description>
+      <description>Comparisons that place child-trained vision encoders far behind web-trained ones at word learning keep the encoder frozen. We measure what freezing costs. On BabyView head-camera video, we adapt a child-trained encoder with LoRA on the…</description>
     </item>
     <item>
-      <title>[Paper] PatientLM: Controllable Patient Simulation for Interactive Medical Evaluation and Training</title>
-      <link>https://arxiv.org/abs/2612.12583</link>
-      <guid isPermaLink="false">arxiv:2612.12583</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] How Many Failures Make a Problem Hard? Sampling-Aware Filter-by-Failure Benchmark Construction</title>
+      <link>https://arxiv.org/abs/2612.14233</link>
+      <guid isPermaLink="false">arxiv:2612.14233</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Medical assistants are increasingly used in multi-turn consultations, where patients progressively disclose information and adapt their follow-up to assistant responses. However, existing multi-turn evaluation protocols typically rely on…</description>
+      <description>A common way to build a hard benchmark is to keep only problems a reference model fails. When the model samples its answers, one failure is weak evidence: on four open-weight models and up to 2,400 integer-key math problems, at 4k-8k…</description>
     </item>
     <item>
-      <title>[Paper] Same Text, Different Bindings: Relational Memory in Contextualized KV States</title>
-      <link>https://arxiv.org/abs/2612.12618</link>
-      <guid isPermaLink="false">arxiv:2612.12618</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Variance-Aware Sequence Policy Optimization</title>
+      <link>https://arxiv.org/abs/2612.14253</link>
+      <guid isPermaLink="false">arxiv:2612.14253</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Two conversations can yield the same summary even when they assign a project to different teams. Can a language model still tell which team is responsible once the original conversation is gone? We show that the key-value(KV) states of…</description>
+      <description>Eliciting complex visual reasoning capabilities in VLMs via Reinforcement Learning is uniquely challenging due to the extreme heterogeneity of multimodal prompts. Existing policy optimization algorithms such as DAPO and GSPO fundamentally…</description>
     </item>
     <item>
-      <title>[Paper] Quantized Models That Think Too Long: A Think-Budget Remedy for Speedup Dilution</title>
-      <link>https://arxiv.org/abs/2612.12635</link>
-      <guid isPermaLink="false">arxiv:2612.12635</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] FreeGround: Unifying 3D Free-Space and Object Grounding with Gaussian Mixture Models</title>
+      <link>https://arxiv.org/abs/2612.14271</link>
+      <guid isPermaLink="false">arxiv:2612.14271</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Aggressive quantization (e.g., 4-bit weight-plus-activation) promises faster inference through reduced compute and memory access. In reasoning models, however, part of that gain is offset. Quantized models reason longer on hard problems,…</description>
+      <description>Grounding natural language in 3D space is a key enabler for embodied intelligence, augmented reality, and other computer vision applications. Yet 3D grounding methods mostly focus on objects, and fail to ground free space and surfaces…</description>
     </item>
     <item>
-      <title>[Paper] Multimodal Keyword Spotting: The UZH-CL Submission to the MISP 2026 Challenge</title>
-      <link>https://arxiv.org/abs/2612.12641</link>
-      <guid isPermaLink="false">arxiv:2612.12641</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Layout Complexity Does Not Predict Extraction Loss: A Pre-Registered Test of a Routing Signal for Small and Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.14284</link>
+      <guid isPermaLink="false">arxiv:2612.14284</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>We present the UZH-CL system for the MISP 2026 Challenge on open-vocabulary, tri-modal (text, audio, and visual) query-by-example keyword spotting (QEKS). To overcome the fragility of audio-only systems in noisy environments, we replace…</description>
+      <description>A document pipeline can save on inference by routing each PDF. If its text extracts cleanly, plain text extraction and a small language model (SLM) can handle it; if not, it goes to OCR, a vision-language model (VLM) or a larger model.…</description>
     </item>
     <item>
-      <title>[Paper] RADI: Reasoning Anchor Guided Implicit Chain-of-Thought Distillation for Conversational Stance Detection</title>
-      <link>https://arxiv.org/abs/2612.12649</link>
-      <guid isPermaLink="false">arxiv:2612.12649</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Price, Don't Erase: An Amplitude Budget That Generalizes Per-Token Normalization</title>
+      <link>https://arxiv.org/abs/2612.14305</link>
+      <guid isPermaLink="false">arxiv:2612.14305</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Conversational stance detection (CSD) remains challenging as targets are often referenced indirectly, while stances are implicitly conveyed through contextual and pragmatic cues across multiple conversational turns. Although the…</description>
+      <description>Standard transformers normalize each token independently at the block input, discarding amplitude information by projecting tokens onto a fixed-radius hypersphere. We demonstrate that this de facto industry standard is a degenerate,…</description>
     </item>
     <item>
-      <title>[Paper] cbias: A Unified Toolkit for Benchmarking Contextual Biasing in ASR</title>
-      <link>https://arxiv.org/abs/2612.12661</link>
-      <guid isPermaLink="false">arxiv:2612.12661</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Bridging the Gap between Theory of Mind and Action in LLMs</title>
+      <link>https://arxiv.org/abs/2612.14374</link>
+      <guid isPermaLink="false">arxiv:2612.14374</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>In this paper, we propose cbias, an open-source toolkit for reproducible comparison of contextual biasing (CB) methods in automatic speech recognition (ASR). CB improves the recognition of context-specific words using a keyword list.…</description>
+      <description>While Large Language Models (LLMs) demonstrate impressive capabilities in Theory of Mind (ToM) tasks, translating this social understanding into strategic action remains a critical challenge. In this paper, we study the ToM Knowing-Doing…</description>
     </item>
     <item>
-      <title>[Paper] Who Translated the Buddha's Word? TripitakaBench: Attributing, Dating, and Classifying a Millennium of Chinese Sutras</title>
-      <link>https://arxiv.org/abs/2612.12664</link>
-      <guid isPermaLink="false">arxiv:2612.12664</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Same Checkpoint, Different Verdict: An Audit of How Forgetting Is Evaluated</title>
+      <link>https://arxiv.org/abs/2612.14433</link>
+      <guid isPermaLink="false">arxiv:2612.14433</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Chinese Buddhist scriptures preserve centuries of cross-cultural translation, but digitization alone does not provide a controlled basis for natural language processing (NLP) evaluation. We introduce TripitakaBench, a unified benchmark of…</description>
+      <description>Unlearning benchmarks such as TOFU declare that a model has forgotten some data when a statistical test fails to tell it apart from a model that never saw the data. Such a verdict should not depend on how much of the model's output the…</description>
     </item>
     <item>
-      <title>[Paper] Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning</title>
-      <link>https://arxiv.org/abs/2612.12704</link>
-      <guid isPermaLink="false">arxiv:2612.12704</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2612.14464</link>
+      <guid isPermaLink="false">arxiv:2612.14464</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>The emergence of In-Context Learning (ICL) has enabled Large Language Models (LLMs) to fully exploit their few-shot reasoning capabilities. However, ICL remains highly sensitive to contextual variations, resulting in biased and unstable…</description>
+      <description>High-resolution vision-language models process numerous visual tokens, making inference computationally expensive. Visual token pruning reduces this cost, but many methods focus on single-turn inference. In multi-turn interactions, users…</description>
     </item>
     <item>
-      <title>[Paper] LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space In-Context Learning</title>
-      <link>https://arxiv.org/abs/2612.12709</link>
-      <guid isPermaLink="false">arxiv:2612.12709</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] GazeMem: Gaze-Guided Object Memory for Long Egocentric Video Question Answering</title>
+      <link>https://arxiv.org/abs/2612.14510</link>
+      <guid isPermaLink="false">arxiv:2612.14510</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Large language models (LLMs) have shown strong in-context learning (ICL) abilities, but their performance remains limited in annotation-scarce classification tasks with large and fine-grained label spaces. Existing ICL methods mainly…</description>
+      <description>A wearable assistant could help users recall details from past activities, such as where they left a water bottle, which requires locating relevant object observations within hours or days of video. Existing long-video question answering…</description>
     </item>
     <item>
-      <title>[Paper] Beyond Hard Transcripts: A Continuous Interface to Pre-trained TTS for Dysarthric Speech Reconstruction</title>
-      <link>https://arxiv.org/abs/2612.12745</link>
-      <guid isPermaLink="false">arxiv:2612.12745</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation</title>
+      <link>https://arxiv.org/abs/2612.14519</link>
+      <guid isPermaLink="false">arxiv:2612.14519</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Dysarthria is a motor speech disorder that impairs speech intelligibility through imprecise articulation and atypical timing. Dysarthric speech reconstruction (DSR) aims to restore intelligibility so that listeners can recover the…</description>
+      <description>Weight-tied recursive (looped) transformers offer strong parameter efficiency for sequential modeling by reusing a single shared block across recurrent passes, yet applying them to molecular string generation (SMILES) often causes…</description>
     </item>
     <item>
-      <title>[Paper] AI-Moderated Patient Interviews at Scale: A New Methodology for Real-World Evidence</title>
-      <link>https://arxiv.org/abs/2612.12747</link>
-      <guid isPermaLink="false">arxiv:2612.12747</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification</title>
+      <link>https://arxiv.org/abs/2612.14537</link>
+      <guid isPermaLink="false">arxiv:2612.14537</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Evidence from patients' own words shows how a disease and its treatment affect daily life in ways that clinical records rarely capture. Recruited-panel interviews reach few patients, social media listening does not allow researchers to…</description>
+      <description>As AI-assisted writing becomes common, checking whether cited sources truly support scientific claims is increasingly important. Existing tools can detect non-existent references, but they do not address claim-source mismatch when…</description>
     </item>
     <item>
-      <title>[Paper] Can LLM Interviewers Hear What Is Not Said: A Benchmark and Human Interview Corpus for Deep Listening</title>
-      <link>https://arxiv.org/abs/2612.12757</link>
-      <guid isPermaLink="false">arxiv:2612.12757</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement</title>
+      <link>https://arxiv.org/abs/2612.14564</link>
+      <guid isPermaLink="false">arxiv:2612.14564</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>In interview scenarios, sensitive or guarded information is rarely elicited by a single question. Instead, it requires tracking the respondent's perspective, following implications, noticing contradictions, and deciding when to probe,…</description>
+      <description>Autoregressive decoding collapses the soft next-token distribution into a single hard token at every step, irreversibly discarding the model's uncertainty about alternative continuations. Recent training-free methods such as Soft Thinking…</description>
     </item>
     <item>
-      <title>[Paper] Do Empathy Rewards Reflect Real Users?</title>
-      <link>https://arxiv.org/abs/2612.12758</link>
-      <guid isPermaLink="false">arxiv:2612.12758</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification</title>
+      <link>https://arxiv.org/abs/2612.14731</link>
+      <guid isPermaLink="false">arxiv:2612.14731</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Emotional-support language models are post-trained against counseling reward models, rubric judges, simulated users, and user-feedback rewards. Checks against user logs mostly credit telling situations apart, but group-relative training…</description>
+      <description>Verifying the factual accuracy of LLM-generated answers, particularly for complex questions involving multistep reasoning over structured data with implicit assumptions, remains challenging. Existing methods often rely on ground truth…</description>
     </item>
     <item>
-      <title>[Paper] Self-Guided Unsupervised Contrastive Learning for Extreme Zero-Shot Text Classification</title>
-      <link>https://arxiv.org/abs/2612.12803</link>
-      <guid isPermaLink="false">arxiv:2612.12803</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] The Shelf Life of LLM Findings</title>
+      <link>https://arxiv.org/abs/2612.14811</link>
+      <guid isPermaLink="false">arxiv:2612.14811</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Extreme zero-shot multi-label text classification (ZXMTC) is the task of retrieving relevant labels from extremely large label spaces without any annotated document-label pairs. Prior work mainly relies on lexical matching or…</description>
+      <description>Published findings about large language models (LLMs) shape research, deployment decisions, and public perception about LLM capabilities. Empirical LLM research has often focused on characterizing specific failure modes to track…</description>
     </item>
     <item>
-      <title>[Paper] LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know</title>
-      <link>https://arxiv.org/abs/2612.12830</link>
-      <guid isPermaLink="false">arxiv:2612.12830</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents</title>
+      <link>https://arxiv.org/abs/2612.14829</link>
+      <guid isPermaLink="false">arxiv:2612.14829</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Language models are often sycophantic, abandoning correct answers when the user asserts different ones. Accounts attribute this to failing to judge who is credible or to weighing users by credibility like a rational listener. Both rest on…</description>
+      <description>Real-time voice agents are evolving from pure conversation to performing tasks for users during interaction, making it essential to sustain natural dialogue while long-running tasks execute. Recent frontend-backend dual-agent…</description>
     </item>
     <item>
-      <title>[Paper] TopoLearner: Topological Continual Learning for Large Language Models</title>
-      <link>https://arxiv.org/abs/2612.12846</link>
-      <guid isPermaLink="false">arxiv:2612.12846</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Information-Extraction Enhanced Retrieval-Augmented Generation for Input-Query Determination of Surgical Risk Calculation Tools</title>
+      <link>https://arxiv.org/abs/2612.14857</link>
+      <guid isPermaLink="false">arxiv:2612.14857</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Continual fine-tuning requires large language models to acquire new tasks while limiting catastrophic forgetting and training cost. Existing parameter-efficient methods reduce the number of trainable parameters but do not identify which…</description>
+      <description>It is inefficient and expensive to have clinicians manually pull information from electronic medical records (EMRs) and decide the inputs for systems like surgical risk calculators, such as extracting relevant information from multiple…</description>
     </item>
     <item>
-      <title>[Paper] Ermis Voice: Listening and Turn-Boundary Control for CPU-Based Telephone Voice Agents</title>
-      <link>https://arxiv.org/abs/2612.12906</link>
-      <guid isPermaLink="false">arxiv:2612.12906</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] UNTRACE: Visual Analytics of Uncertainty Dynamics in LLM Reasoning Traces</title>
+      <link>https://arxiv.org/abs/2612.14917</link>
+      <guid isPermaLink="false">arxiv:2612.14917</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Running telephone voice agents on commodity CPUs requires resolving most turns locally without a cloud LLM. Because Ermis Voice handles 99.3% of caller turns in its local voice and decision layers -- cutting voice-layer compute cost to…</description>
+      <description>Large language models (LLMs) increasingly support decision-making in domains where transparency and reliability are critical. Existing approaches primarily characterise uncertainty at the output level or within individual traces, offering…</description>
     </item>
     <item>
-      <title>[Paper] Do AI Reviewers Converge? Diversity Collapse in Model-Generated Peer Review</title>
-      <link>https://arxiv.org/abs/2612.12922</link>
-      <guid isPermaLink="false">arxiv:2612.12922</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] A Scheme-based Formalism for Explainable Argumentation in Decision Support Systems</title>
+      <link>https://arxiv.org/abs/2612.14968</link>
+      <guid isPermaLink="false">arxiv:2612.14968</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Large language models (LLMs) are increasingly used to generate or assist reviews. This raises the risk of generative monoculture, where models converge on homogeneous judgments and language patterns, limiting the novelty of scientific…</description>
+      <description>AI-enabled decision support systems (DSSs) increasingly shape how we make decisions, yet their reasoning often remains opaque to the people who rely on them. This paper introduces a novel formalism within computational argumentation…</description>
     </item>
     <item>
-      <title>[Paper] Poisson-Kernel Attention Initialization for Sparse MoE Pretraining</title>
-      <link>https://arxiv.org/abs/2612.12933</link>
-      <guid isPermaLink="false">arxiv:2612.12933</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents</title>
+      <link>https://arxiv.org/abs/2612.14970</link>
+      <guid isPermaLink="false">arxiv:2612.14970</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Sparse Mixture-of-Experts (MoE) architectures substantially improve language model scaling, but routed experts in shallow layers are observed to stop updating and shrink early in pretraining as expert sparsity grows under AdamW. We…</description>
+      <description>Most Speech-LLMs inject audio features into the language model's input embeddings (layer L=0) and train over thousands of hours of speech. We show that injecting just 3 to 8 layers deeper inside a frozen LLM is dramatically easier--both…</description>
     </item>
     <item>
-      <title>[Paper] Syllable-based Tokenization Improves Robustness for Atypical Speech</title>
-      <link>https://arxiv.org/abs/2612.12935</link>
-      <guid isPermaLink="false">arxiv:2612.12935</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Latent Geometry Compression for Spatially Intelligent Multimodal LLMs</title>
+      <link>https://arxiv.org/abs/2612.15037</link>
+      <guid isPermaLink="false">arxiv:2612.15037</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Subword tokenizers for end-to-end speech recognition are commonly orthographic (i.e., byte-pair- or character-based) and reused across encoder/decoder sizes, while the use of phonologically-grounded (e.g., syllable-based) units and…</description>
+      <description>Spatial intelligence remains a key weakness of Multimodal Large Language Models (MLLMs). Current solutions either couple the MLLM with a heavy 3D foundation model at inference, or supervise its visual tokens with frame-level geometric…</description>
     </item>
     <item>
-      <title>[Paper] SORU: Decoupled-Subtraction Unlearning for Text Sequences in Post-Activation Space</title>
-      <link>https://arxiv.org/abs/2612.12945</link>
-      <guid isPermaLink="false">arxiv:2612.12945</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales</title>
+      <link>https://arxiv.org/abs/2612.15097</link>
+      <guid isPermaLink="false">arxiv:2612.15097</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Machine unlearning aims to reduce the influence of specified training data on a trained model without retraining it from scratch. In text-sequence unlearning, directly optimizing the forget objective can degrade performance on general…</description>
+      <description>In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the WeMM-Embedding series across modalities, tasks, and scales. The family spans model sizes from 0.9B to 35B-A3B with flexible…</description>
     </item>
     <item>
-      <title>[Paper] A Rank-Level Attribution Analysis for Log-Prob-Based Hallucination Detection</title>
-      <link>https://arxiv.org/abs/2612.12950</link>
-      <guid isPermaLink="false">arxiv:2612.12950</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] How Native Are Native Vision-Language Models?</title>
+      <link>https://arxiv.org/abs/2612.15118</link>
+      <guid isPermaLink="false">arxiv:2612.15118</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Many log-probability hallucination detectors take the top-k token log-probabilities as input, but which of these values they rely on is unknown. We study a recurrent detector whose input encodes the top-20 distribution twice: as…</description>
+      <description>Native vision-language models (VLMs) feed image patches directly into a language model instead of using a separate vision encoder, but they still trail encoder-based VLMs. Efforts to close this gap mostly aim to make the language model a…</description>
     </item>
     <item>
-      <title>[Paper] Explainable Hallucination Detection for Critical Token Identification Based on Log-probs</title>
-      <link>https://arxiv.org/abs/2612.12952</link>
-      <guid isPermaLink="false">arxiv:2612.12952</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Knowledge Access Control for Large Language Models: Foundations, Frameworks, and Techniques</title>
+      <link>https://arxiv.org/abs/2612.15133</link>
+      <guid isPermaLink="false">arxiv:2612.15133</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Hallucination scores for Large Language Model (LLM) outputs indicate whether a response is likely hallucinated, but do not explain why, i.e., a scalar score provides no insight into which tokens in the response drove that judgement. Prior…</description>
+      <description>Large language models (LLMs) encode knowledge in shared parameters and may access external resources at inference time, complicating the identification and delineation of protected objects. Knowledge access control (KAC) governs access to…</description>
     </item>
     <item>
-      <title>[Paper] Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving</title>
-      <link>https://arxiv.org/abs/2612.12957</link>
-      <guid isPermaLink="false">arxiv:2612.12957</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice</title>
+      <link>https://arxiv.org/abs/2612.15137</link>
+      <guid isPermaLink="false">arxiv:2612.15137</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate…</description>
+      <description>We introduce Atlas-Patent, a high-fidelity agentic search system that we developed and deployed to support complex, constraint-driven searches in patent practice. Here, fidelity goes beyond conventional retrieval precision: it refers to…</description>
     </item>
     <item>
-      <title>[Paper] GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search</title>
-      <link>https://arxiv.org/abs/2612.12974</link>
-      <guid isPermaLink="false">arxiv:2612.12974</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs</title>
+      <link>https://arxiv.org/abs/2612.15217</link>
+      <guid isPermaLink="false">arxiv:2612.15217</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>E-commerce search commonly uses multi-stage cascades that optimize query understanding, retrieval, relevance, and ranking with stage-specific objectives, creating objective mismatches and information loss across stages. Generative…</description>
+      <description>Before LLM-based agents can safely operate and configure operational technology (OT) devices, we need to measure their baseline knowledge about those devices from their training data alone. Existing benchmarks use closely related…</description>
     </item>
     <item>
-      <title>[Paper] MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data</title>
-      <link>https://arxiv.org/abs/2612.12986</link>
-      <guid isPermaLink="false">arxiv:2612.12986</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses</title>
+      <link>https://arxiv.org/abs/2612.15249</link>
+      <guid isPermaLink="false">arxiv:2612.15249</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions. In maritime monitoring, operators make that judgment, screening the Automatic Identification System (AIS),…</description>
+      <description>Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model…</description>
     </item>
     <item>
-      <title>[Paper] ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching</title>
-      <link>https://arxiv.org/abs/2612.12987</link>
-      <guid isPermaLink="false">arxiv:2612.12987</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Cooperation Bench: Tools Are Easy, People Are Hard</title>
+      <link>https://arxiv.org/abs/2612.15271</link>
+      <guid isPermaLink="false">arxiv:2612.15271</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Autoregressive LLM agents decode one action at a time, yet their next-token objective never asks the representation to encode whether future actions remain feasible. The result is action myopia: agents walk into irreversible dead ends on…</description>
+      <description>An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks…</description>
     </item>
     <item>
-      <title>[Paper] Sense-Based Annotation of Geographical Nouns in Ancient Greek and Latin: A Diachronic Study with LLMs</title>
-      <link>https://arxiv.org/abs/2612.13026</link>
-      <guid isPermaLink="false">arxiv:2612.13026</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation</title>
+      <link>https://arxiv.org/abs/2612.15280</link>
+      <guid isPermaLink="false">arxiv:2612.15280</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>This paper investigates the lexicalisation of geographical nouns in Latin and Ancient Greek using a diachronic, multi-genre corpus (8th cent. BCE - 2nd cent. CE) and Large Language Models for Word Sense Disambiguation. We focus on two…</description>
+      <description>Token-based Sign Language Generation (SLG) translates text into discrete codes of 3D sign motion with a language model, so the tokens bound what it can sign. Detailed tokens keep the handshapes and facial expressions that carry meaning…</description>
     </item>
     <item>
-      <title>[Paper] OpticsLab: Can LLM Agents Run Laboratory Experiments?</title>
-      <link>https://arxiv.org/abs/2612.13082</link>
-      <guid isPermaLink="false">arxiv:2612.13082</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] How blind is blind review? Evaluating techniques for deanonymizing reviews</title>
+      <link>https://arxiv.org/abs/2612.15282</link>
+      <guid isPermaLink="false">arxiv:2612.15282</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the…</description>
+      <description>In this work, we perform authorship attribution on a dataset of paper reviews to reveal reviewer identities. We use a combination of analyzing citations in the review, review embeddings, and LLM queries in order to identify the true…</description>
     </item>
     <item>
-      <title>[Paper] Bridging Local and Global Knowledge Gap: An LLM Augmented Dual-Scale Graph Learning Framework for Joint Information Extraction</title>
-      <link>https://arxiv.org/abs/2612.13115</link>
-      <guid isPermaLink="false">arxiv:2612.13115</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity</title>
+      <link>https://arxiv.org/abs/2612.15336</link>
+      <guid isPermaLink="false">arxiv:2612.15336</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Joint Information Extraction (IE) serves as a pivotal step in automated Knowledge Graph construction. Current joint IE methods focus on constructing dependency graphs with identified entities and triggers to capture cross-instance or…</description>
+      <description>Weight pruning provides an effective means of deploying vision-language models (VLMs) under resource constraints. However, existing methods typically rely on a fixed calibration dataset and a shared multimodal forward stream across…</description>
     </item>
     <item>
-      <title>[Paper] The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines</title>
-      <link>https://arxiv.org/abs/2612.13127</link>
-      <guid isPermaLink="false">arxiv:2612.13127</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Can Language Models Learn from Failures Alone at Test Time?</title>
+      <link>https://arxiv.org/abs/2612.15433</link>
+      <guid isPermaLink="false">arxiv:2612.15433</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>A language model that summarizes evidence for a decision-maker can mislead without fabricating evidence: it can retain true component facts while omitting the relationship that makes them actionable. We call this attack relational…</description>
+      <description>Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in…</description>
     </item>
     <item>
-      <title>[Paper] JyutFit: Measuring Tone-Melody Fit in Cantopop Beyond the 0243 Ladder</title>
-      <link>https://arxiv.org/abs/2612.13132</link>
-      <guid isPermaLink="false">arxiv:2612.13132</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Training LLMs to Guide Research by Studying AI Research Papers</title>
+      <link>https://arxiv.org/abs/2612.15445</link>
+      <guid isPermaLink="false">arxiv:2612.15445</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Cantonese lyricists must align lexical tones with melodic pitch to prevent misheard words. The 0243 ladder is a rule that groups the six Cantonese tones onto four pitch levels, and it is used by lyricists and AI lyric tools. We test…</description>
+      <description>Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing…</description>
     </item>
     <item>
-      <title>[Paper] Agentic-Grep: Grep-Centric Context Management with Feedback-Trained Reranking for Software Issue Localization</title>
-      <link>https://arxiv.org/abs/2612.13150</link>
-      <guid isPermaLink="false">arxiv:2612.13150</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Paper] Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers</title>
+      <link>https://arxiv.org/abs/2612.15491</link>
+      <guid isPermaLink="false">arxiv:2612.15491</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
       <category>arxiv</category>
-      <description>Software issue localization is essential to bug repair, and coding agents are increasingly capable of performing it through iterative repository search and code inspection. Traditional code retrieval-augmented generation (RAG) must build…</description>
+      <description>Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches…</description>
     </item>
     <item>
-      <title>[Paper] From Supervision Scarcity to Scalable Practice: Structured LLM Feedback for Resistance-Aware Counselor Training</title>
-      <link>https://arxiv.org/abs/2612.13159</link>
-      <guid isPermaLink="false">arxiv:2612.13159</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arxiv</category>
-      <description>Skillfully responding to client resistance is essential for psychotherapy, yet counselors rarely receive timely structured feedback because traditional supervision is scarce and costly. We present an end-to-end pipeline that distills…</description>
-    </item>
-    <item>
-      <title>[Paper] Micro-Perturb: An Automated Perturbation-Based Framework for Evaluating LLMs on Table-Text Weakness Detection</title>
-      <link>https://arxiv.org/abs/2612.13188</link>
-      <guid isPermaLink="false">arxiv:2612.13188</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arxiv</category>
-      <description>Scholarly peer-reviewing is a critical but time-consuming task. Existing work has studied how language models can assist in the review process, with scientific errors and weaknesses detection emerging as a key application. Motivated by…</description>
+      <title>[Paper] Regulatory Spectrum: EU AI governance corpus and replication notebook Version 1.3</title>
+      <link>https://hal.science/hal-05897810v1</link>
+      <guid isPermaLink="false">hal:hal-05897810</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>hal</category>
+      <description>This repository contains the reproducible material accompanying a text-mining-supported analysis of European Union artificial intelligence governance: a Google Colab notebook implementing the Regulatory Spectrum v1.3 pipeline and the…</description>
     </item>
   </channel>
 </rss>
