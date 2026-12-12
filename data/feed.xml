@@ -6,7 +6,15 @@
     <atom:link href="https://omnital.github.io/data/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Nouvelles ressources en traitement automatique des langues (arXiv, HAL, Hugging Face, GitHub, WikiCFP).</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 12 Dec 2026 17:34:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 20:52:55 +0000</lastBuildDate>
+    <item>
+      <title>[Tool] salahbekkari/smartcitygate</title>
+      <link>https://github.com/salahbekkari/smartcitygate</link>
+      <guid isPermaLink="false">gh:salahbekkari/smartcitygate</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>github</category>
+      <description>"Portail Smart City officiel de Tanger (tanger.ma) accessible en 5 langues (AR, Tifinagh, FR, EN, ES) et conforme WCAG 2.1 AAA. Il centralise les e-Services citoyens, le signalement urbain géolocalisé, les indicateurs IoT en temps réel,</description>
+    </item>
     <item>
       <title>[Corpus] abosif/marianta-syrian-turkish-sample</title>
       <link>https://huggingface.co/datasets/abosif/marianta-syrian-turkish-sample</link>
@@ -24,17 +32,33 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] nounou567/lingua-rag-e5-ar-ft</title>
-      <link>https://huggingface.co/nounou567/lingua-rag-e5-ar-ft</link>
-      <guid isPermaLink="false">hf:models:nounou567/lingua-rag-e5-ar-ft</guid>
+      <title>[Model] ChaouiKhalil/darija-arat5v2-summarizer</title>
+      <link>https://huggingface.co/ChaouiKhalil/darija-arat5v2-summarizer</link>
+      <guid isPermaLink="false">hf:models:ChaouiKhalil/darija-arat5v2-summarizer</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
     </item>
     <item>
-      <title>[Model] nounou567/lingua-rag-e5-fr-ft</title>
-      <link>https://huggingface.co/nounou567/lingua-rag-e5-fr-ft</link>
-      <guid isPermaLink="false">hf:models:nounou567/lingua-rag-e5-fr-ft</guid>
+      <title>[Model] andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-4bit</title>
+      <link>https://huggingface.co/andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-4bit</link>
+      <guid isPermaLink="false">hf:models:andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-4bit</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-6bit</title>
+      <link>https://huggingface.co/andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-6bit</link>
+      <guid isPermaLink="false">hf:models:andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-6bit</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-8bit</title>
+      <link>https://huggingface.co/andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-8bit</link>
+      <guid isPermaLink="false">hf:models:andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-8bit</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -64,41 +88,25 @@
       <description></description>
     </item>
     <item>
+      <title>[Model] nounou567/lingua-rag-e5-ar-ft</title>
+      <link>https://huggingface.co/nounou567/lingua-rag-e5-ar-ft</link>
+      <guid isPermaLink="false">hf:models:nounou567/lingua-rag-e5-ar-ft</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] nounou567/lingua-rag-e5-fr-ft</title>
+      <link>https://huggingface.co/nounou567/lingua-rag-e5-fr-ft</link>
+      <guid isPermaLink="false">hf:models:nounou567/lingua-rag-e5-fr-ft</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
       <title>[Model] sairaph-official/whisper-tiny-9d0bc31</title>
       <link>https://huggingface.co/sairaph-official/whisper-tiny-9d0bc31</link>
       <guid isPermaLink="false">hf:models:sairaph-official/whisper-tiny-9d0bc31</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-8bit</title>
-      <link>https://huggingface.co/andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-8bit</link>
-      <guid isPermaLink="false">hf:models:andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-8bit</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-6bit</title>
-      <link>https://huggingface.co/andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-6bit</link>
-      <guid isPermaLink="false">hf:models:andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-6bit</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-4bit</title>
-      <link>https://huggingface.co/andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-4bit</link>
-      <guid isPermaLink="false">hf:models:andrzejmontano/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-mlx-4bit</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] ChaouiKhalil/darija-arat5v2-summarizer</title>
-      <link>https://huggingface.co/ChaouiKhalil/darija-arat5v2-summarizer</link>
-      <guid isPermaLink="false">hf:models:ChaouiKhalil/darija-arat5v2-summarizer</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -112,76 +120,100 @@
       <description></description>
     </item>
     <item>
-      <title>[Tool] salahbekkari/smartcitygate</title>
-      <link>https://github.com/salahbekkari/smartcitygate</link>
-      <guid isPermaLink="false">gh:salahbekkari/smartcitygate</guid>
+      <title>[Opportunity] AI/LLM Engineer (Model Fine-Tuning &amp; Conversational AI)</title>
+      <link>https://himalayas.app/companies/salve-inno-consulting/jobs/ai-llm-engineer-model-fine-tuning-conversational-ai-9885943757</link>
+      <guid isPermaLink="false">himalayas:jobs:ai-llm-engineer-model-fine-tuning-conversational-ai-9885943757</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>"Portail Smart City officiel de Tanger (tanger.ma) accessible en 5 langues (AR, Tifinagh, FR, EN, ES) et conforme WCAG 2.1 AAA. Il centralise les e-Services citoyens, le signalement urbain géolocalisé, les indicateurs IoT en temps réel,</description>
+      <category>himalayas</category>
+      <description>About the Role We are looking for an experienced AI/LLM Engineer (Model Fine-Tuning &amp; Conversational AI) to join a fast-growing international technology company developing AI-powered conversational products.</description>
     </item>
     <item>
-      <title>[Corpus] SLM Telemetry Benchmark: Multi-Architecture Longitudinal 1-Second OS Telemetry for Disentangling Local Small Language Model Inference from Hardware Faults and Cyber-Abuse</title>
-      <link>https://zenodo.org/records/25131045</link>
-      <guid isPermaLink="false">zenodo:25120494</guid>
+      <title>[Opportunity] Desenvolvedor Full Stack – Agentes LLM / AI</title>
+      <link>https://himalayas.app/companies/ecomit/jobs/desenvolvedor-full-stack-agentes-llm-ai</link>
+      <guid isPermaLink="false">himalayas:jobs:desenvolvedor-full-stack-agentes-llm-ai</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>This dataset and reproducibility package (v1.1.0) accompanies the manuscript "Disentangling Local Small Language Model Inference from Hardware Faults and Cyber-Abuse via 1-Second OS Telemetry: A Cross-Architecture and Explainable…</description>
+      <category>himalayas</category>
+      <description>Desenvolvedor Full Stack – Agentes LLM / AI | PJ | Remoto A ecomm|it está em busca de Desenvolvedores Full Stack – Agentes LLM / AI, em nível Sênior ou Especialista, para atuar em um projeto estratégico voltado ao desenvolvimento de…</description>
     </item>
     <item>
-      <title>[Corpus] GLaDiGAtor: trained models and data for leakage-controlled gene–disease association prediction</title>
-      <link>https://zenodo.org/records/25097015</link>
-      <guid isPermaLink="false">zenodo:25097014</guid>
+      <title>[Opportunity] Founding Engineer, Speech Model Training</title>
+      <link>https://himalayas.app/companies/clera/jobs/founding-engineer-speech-model-training-3817789479</link>
+      <guid isPermaLink="false">himalayas:jobs:founding-engineer-speech-model-training-3817789479</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Trained models and input data for GLaDiGAtor, a graph learning framework for gene–disease association prediction with four exchangeable message functions (GCN, GATv2, SRMA, SRGA) and an ensemble of the four. Contents Model weights…</description>
+      <category>himalayas</category>
+      <description>About the Role Join an early-stage AI company as one of its first engineers, owning the development of speech and audio models from research through production.</description>
     </item>
     <item>
-      <title>[Corpus] THE ROLE OF THE IMMUNE SYSTEM IN ENDOMETRIAL CANCER: IMMUNE MICROENVIRONMENT, TUMOR IMMUNE EVASION, AND IMMUNOTHERAPEUTIC APPROACHES</title>
-      <link>https://zenodo.org/records/25127339</link>
-      <guid isPermaLink="false">zenodo:25127338</guid>
+      <title>[Opportunity] Strategic Project Lead - Speech &amp; Audio AI (United States)</title>
+      <link>https://himalayas.app/companies/appen/jobs/strategic-project-lead-speech-audio-ai-united-states-8225866788</link>
+      <guid isPermaLink="false">himalayas:jobs:strategic-project-lead-speech-audio-ai-united-states-8225866788</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Endometrial cancer (EC), also known as cancer of the uterine corpus, is a major gynecological malignancy whose development and progression are influenced by interactions between tumor cells and the immune system. The immune system plays a…</description>
+      <category>himalayas</category>
+      <description>About the Role The Strategic Project Lead – Speech &amp; Audio will sit in Appen's Operations organization and support the development of frontier AI through high-quality data programs for leading AI companies.</description>
     </item>
     <item>
-      <title>[Tool] SOLARE: Semantic–Collaborative Alignment with Attention Steering and Latent Reasoning — Code and Per-Seed Evaluation Records</title>
-      <link>https://zenodo.org/records/25124907</link>
-      <guid isPermaLink="false">zenodo:25124906</guid>
+      <title>[Opportunity] Lead Solutions Architect - Generative AI (EMEA Emerging DNB)</title>
+      <link>https://jobicy.com/jobs/168585-lead-solutions-architect-generative-ai-emea-emerging-dnb-3</link>
+      <guid isPermaLink="false">jobicy:168585</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Recommender systems draw on two kinds of knowledge held separately: collaborative knowledge of which items co-occur, and semantic knowledge of what they are. A-LLMRec unites them by injecting collaborative-filtering vectors into a frozen…</description>
+      <category>jobicy</category>
+      <description>REQ ID: FEQ227R147 Location: Sweden (Remote/Hybrid) - will require travel across Europe Recruiter: Dina Hussain About the Role We are looking for a Lead Solution Architect focused on Generative AI to support our EMEA Emerging Digital…</description>
     </item>
     <item>
-      <title>[Tool] GenReq-AutoSpec: Replication Package</title>
-      <link>https://zenodo.org/records/25118287</link>
-      <guid isPermaLink="false">zenodo:25118286</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Replication package for the article "GenReq-AutoSpec: Human-in-the-Loop Large Language Model Classification and Grounded Refinement of Software Requirements—An Empirical Evaluation on PROMISE NFR" (submitted to Computers, MDPI). It…</description>
-    </item>
-    <item>
-      <title>[Tool] Hallucinating Heuristics: A Branching-Process Theory of Oracle-Guided Search (code and data)</title>
-      <link>https://zenodo.org/records/25111964</link>
-      <guid isPermaLink="false">zenodo:25111194</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Code and data for the paper Hallucinating Heuristics: A Branching-Process Theory of Oracle-Guided Search by Huynh Xuan Phung. The paper models a machine-learned proposer, such as a large language model inside an evolutionary search, as an…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior AI Engineer</title>
-      <link>https://nlppeople.com/jobs/senior-ai-engineer-san-francisco-2</link>
-      <guid isPermaLink="false">nlppeople:senior-ai-engineer-san-francisco-2</guid>
+      <title>[Opportunity] Advisor, Machine Learning Engineer</title>
+      <link>https://nlppeople.com/jobs/advisor-machine-learning-engineer-bengaluru</link>
+      <guid isPermaLink="false">nlppeople:advisor-machine-learning-engineer-bengaluru</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>nlppeople</category>
-      <description>Summary: Develops, trains, and deploys machine learning models for commerce applications, running experiments and turning complex data into scalable, production-ready solutions. Come build what's next with Topsort! About Topsort Topsort…</description>
+      <description>Summary: Builds, trains, and deploys machine learning models as scalable services while owning their reliability and risk in production. Guides others in turning ambiguous business problems into working AI products. Advisor, Machine…</description>
     </item>
     <item>
-      <title>[Opportunity] AI &amp; Machine Learning Engineering Intern</title>
-      <link>https://nlppeople.com/jobs/ai-machine-learning-engineering-intern-west-whiteland-township</link>
-      <guid isPermaLink="false">nlppeople:ai-machine-learning-engineering-intern-west-whiteland-township</guid>
+      <title>[Opportunity] Advisor, Machine Learning Engineer</title>
+      <link>https://nlppeople.com/jobs/advisor-machine-learning-engineer-bengaluru-2</link>
+      <guid isPermaLink="false">nlppeople:advisor-machine-learning-engineer-bengaluru-2</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>nlppeople</category>
-      <description>Summary: Supports the design, development, and testing of AI, machine learning, and agentic AI initiatives while completing a capstone project on an active AI/ML priority. Overview EEO Statement ACR is an Equal Opportunity Employer that…</description>
+      <description>Summary: Builds, trains, and deploys machine learning models as scalable services while owning their reliability and risk in production. Turns ambiguous business problems into production-ready ML, LLM, and generative AI solutions.…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Agentic AI Engineer</title>
+      <link>https://nlppeople.com/jobs/agentic-ai-engineer-reston</link>
+      <guid isPermaLink="false">nlppeople:agentic-ai-engineer-reston</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, builds, and deploys autonomous AI agent systems powered by large language models and orchestration frameworks. Integrates agents into enterprise workflows and monitors their performance, safety, and reliability. Agentic…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Agentic AI Engineer</title>
+      <link>https://nlppeople.com/jobs/agentic-ai-engineer-us</link>
+      <guid isPermaLink="false">nlppeople:agentic-ai-engineer-us</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, builds, and scales production-grade agentic AI solutions for large enterprise programs using Python and Java. Works across complex cloud environments and distributed teams while mentoring engineers. ### Summary: Seeking…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI / Agentic AI Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-agentic-ai-engineer-jersey-city</link>
+      <guid isPermaLink="false">nlppeople:ai-agentic-ai-engineer-jersey-city</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs and builds enterprise-grade AI applications and platform capabilities using LLMs, generative AI, RAG, and agents. Deploys scalable AI services to production environments in collaboration with cross-functional teams.…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer, Agentic AI (m/w/d)</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-agentic-ai-m-w-d-berlin</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-agentic-ai-m-w-d-berlin</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs and builds a unified Harness that lets a team work with agents without losing context or tokens, and measures its efficiency. Later packages a customer-facing version and hands it over. Über uns Die Weiler Consult GmbH…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer / AI Scientist (m/w/d)</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-ai-scientist-m-w-d-germany</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-ai-scientist-m-w-d-germany</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Supports the development of AI solutions from first idea through prototyping to production deployment. Identifies AI use cases, builds scalable AI applications and prepares data for AI systems. Ort : Freising | Bereich : IT |…</description>
     </item>
     <item>
       <title>[Opportunity] AI Engineer - AIT</title>
@@ -192,6 +224,182 @@
       <description>Summary: Designs, develops, and supports AI-driven solutions for anesthesia and perioperative medicine using large language models, agentic AI, and machine learning. Builds predictive and generative models and AI agents that improve…</description>
     </item>
     <item>
+      <title>[Opportunity] AI Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-barcelona-3</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-barcelona-3</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, builds and operates AI solutions from first prototype to production, integrating them securely into enterprise systems and governing their use. #### MISSION The AI Engineer turns business needs into secure, reliable AI…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-belgium</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-belgium</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Develops and operates AI systems, including an AI assistant with agents and intelligent search, so that field service tools remain reliable and scalable. Builds test methods to monitor AI answer accuracy and reliability. Your…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-bengaluru-24</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-bengaluru-24</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Leads the design and engineering of AI sub-agents and multi-agent workflows, owning the AI Foundation layer and shipping features to production. Mentors engineers and sets technical direction for how AI is built. TechGrove is the…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-chantilly-2</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-chantilly-2</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, builds, and deploys scalable machine learning and AI solutions for a government customer, embedding models into production systems and monitoring their performance. Description &amp; Requirements Elevate your career with…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-dallas-7</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-dallas-7</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds and maintains AI models and decision support tools that help business teams make data-driven choices. Works with product and data science teams to define requirements and scale production solutions. WHO WE ARE We’re not in…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer – Digital Workplace</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-digital-workplace-new-york-united-states-of-america</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-digital-workplace-new-york-united-states-of-america</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Leads the engineering and architecture of enterprise AI integrations across Microsoft Copilot, Copilot Studio, and third-party platforms. Defines secure, scalable AI orchestration while mentoring engineering teams. AI Engineer –…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-hyderabad-8</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-hyderabad-8</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, builds, and deploys enterprise AI products and generative AI solutions on AWS to deliver insights and decision support to distributors. Partners with business and engineering teams to translate AI opportunities into…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer II</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-ii-tempe</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-ii-tempe</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Leads the technical execution of AI initiatives by designing, developing, and deploying machine learning, deep learning, and NLP models. Builds data pipelines and scales deployments while partnering with stakeholders to align AI…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer (m/w/d)*</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-m-w-d-wolfurt</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-m-w-d-wolfurt</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, develops and operates AI solutions, including LLM endpoints and agentic workflows, for business processes and document handling. Builds data pipelines and selects models and architectures for scalable, secure deployment.…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-milan-3</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-milan-3</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds agentic workflows, RAG solutions and LLM integrations on the company's AI platform, turning priority use cases into prototypes, MVPs and production solutions. In iliad, abbiamo rivoluzionato il mercato delle…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-op-den-bosch</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-op-den-bosch</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds reliable AI applications and tools for internal departments, from the AI itself through backend systems to a simple user interface. Works with the teams that will use the tools and protects sensitive data. A drone battery…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-pennington</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-pennington</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, builds, and scales production-grade Generative AI systems built on Model Context Protocol and Retrieval-Augmented Generation. Architects context-aware AI agents and low-latency retrieval pipelines that connect enterprise…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-s-hertogenbosch-3</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-s-hertogenbosch-3</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, tests and optimizes prompts and builds prompt libraries while translating business challenges into scalable AI workflows and automation within the Conversie &amp; Revenue Growth team. Bij Prijsvrij Vakanties en D-reizen zijn…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer - Senior Associate Consultant</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-senior-associate-consultant-poland</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-senior-associate-consultant-poland</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, implements, and optimizes end-to-end AI pipelines, deploying and monitoring AI models while mentoring junior AI engineers. ZS is a place where passion changes lives. As a management consulting and technology firm focused…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Engineer - USA REMOTE</title>
+      <link>https://nlppeople.com/jobs/ai-engineer-usa-remote-chicago</link>
+      <guid isPermaLink="false">nlppeople:ai-engineer-usa-remote-chicago</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds, configures, and deploys conversational AI and automation solutions for enterprise clients, integrating LLM-powered capabilities with contact center and enterprise systems. Senior AI Implementation Engineer Location:…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Lead – Databricks</title>
+      <link>https://nlppeople.com/jobs/ai-lead-databricks-remote-us</link>
+      <guid isPermaLink="false">nlppeople:ai-lead-databricks-remote-us</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Leads end-to-end AI solution development, designing GenAI and ML solutions and driving AI architecture and technical strategy. Leads and mentors AI/ML teams. Job Title: AI Lead – Databricks Location: 100% Remote Type : Contract…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Lead Developer / Tech Lead /Architect</title>
+      <link>https://nlppeople.com/jobs/ai-lead-developer-tech-lead-architect-ukraine</link>
+      <guid isPermaLink="false">nlppeople:ai-lead-developer-tech-lead-architect-ukraine</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Leads implementation of the solution architecture and technical quality for an AI evidence assistant, building core services and mentoring the team. Works with the client's development team on integration and with AI/ML and…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Lead</title>
+      <link>https://nlppeople.com/jobs/ai-lead-op-den-bosch</link>
+      <guid isPermaLink="false">nlppeople:ai-lead-op-den-bosch</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Leads the adoption of AI across Tulip's departments by identifying use cases, designing and testing AI skills, and tracking their business impact. A drone battery has to work on every flight. In series production, one defect that…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI &amp; Machine Learning Engineering Intern</title>
+      <link>https://nlppeople.com/jobs/ai-machine-learning-engineering-intern-west-whiteland-township</link>
+      <guid isPermaLink="false">nlppeople:ai-machine-learning-engineering-intern-west-whiteland-township</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Supports the design, development, and testing of AI, machine learning, and agentic AI initiatives while completing a capstone project on an active AI/ML priority. Overview EEO Statement ACR is an Equal Opportunity Employer that…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI/ML Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-ml-engineer-san-jose-3</link>
+      <guid isPermaLink="false">nlppeople:ai-ml-engineer-san-jose-3</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Leads AI-driven products and large-scale machine learning projects, covering software delivery, quality, customer experience and MIS reporting. Wipro Limited (NYSE: WIT, BSE: 507685, NSE: WIPRO) is a leading technology services…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI/ML Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-ml-engineer-us-5</link>
+      <guid isPermaLink="false">nlppeople:ai-ml-engineer-us-5</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, develops, trains, and deploys machine learning models for predictive analytics, anomaly detection, and decision-support. Integrates AI/ML solutions into operational workflows while collaborating with data, product, and…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI/ML Engineering, Retail &amp; Marcom Engineering</title>
+      <link>https://nlppeople.com/jobs/ai-ml-engineering-retail-marcom-engineering-sunnyvale</link>
+      <guid isPermaLink="false">nlppeople:ai-ml-engineering-retail-marcom-engineering-sunnyvale</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds, integrates, and optimizes AI/ML solutions using GenAI, LLMs, and RAG for Apple's marketing team systems. Develops and deploys generative AI experiences from prototyping through production. Do you want to help build…</description>
+    </item>
+    <item>
       <title>[Opportunity] AI Numerical Methods Professional</title>
       <link>https://nlppeople.com/jobs/ai-numerical-methods-professional-princeton</link>
       <guid isPermaLink="false">nlppeople:ai-numerical-methods-professional-princeton</guid>
@@ -200,12 +408,36 @@
       <description>Summary: Develops AI and machine learning methods that learn, accelerate, and control models of physical systems such as ODEs and PDEs. Turns these methods into reliable, reproducible software for engineering simulation. AI Numerical…</description>
     </item>
     <item>
-      <title>[Opportunity] AI Researcher - New Grad (BS/MS)</title>
-      <link>https://nlppeople.com/jobs/ai-researcher-new-grad-bs-ms-san-francisco-3</link>
-      <guid isPermaLink="false">nlppeople:ai-researcher-new-grad-bs-ms-san-francisco-3</guid>
+      <title>[Opportunity] AI Ops Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-ops-engineer-ankara</link>
+      <guid isPermaLink="false">nlppeople:ai-ops-engineer-ankara</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>nlppeople</category>
-      <description>Summary: Trains, evaluates, and fine-tunes multimodal and reinforcement learning models that connect sensor inputs to vehicle actuation for autonomous transport platforms. Benchmarks models in simulation and deploys them on physical…</description>
+      <description>Summary: Operates, monitors and optimizes enterprise AI, GenAI, big data and lakehouse platforms. Focuses on LLMOps, automation and continuous improvement to keep services available and reliable. Join Us At Vodafone, we’re not just…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Ops Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-ops-engineer-turkiye</link>
+      <guid isPermaLink="false">nlppeople:ai-ops-engineer-turkiye</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Operates, monitors and optimizes enterprise AI, GenAI, big data and lakehouse platforms. Ensures availability, reliability and security while automating operational tasks. Join Us At Vodafone, we’re not just shaping the future of…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Platform Engineer F/M</title>
+      <link>https://nlppeople.com/jobs/ai-platform-engineer-f-m-bordeaux</link>
+      <guid isPermaLink="false">nlppeople:ai-platform-engineer-f-m-bordeaux</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds and operates a self-service AI platform on cloud infrastructure, enabling non-technical teams to deploy and maintain AI-generated applications. Owns architecture, security, and reliability of the platform. WE ARE BETCLIC 🎯…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Product Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-product-engineer-indianapolis</link>
+      <guid isPermaLink="false">nlppeople:ai-product-engineer-indianapolis</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Develops, tests, and maintains AI product features and supporting systems, troubleshooting issues and partnering with vendors to prepare products for deployment and commercialization. AI Product Engineer Location: Office…</description>
     </item>
     <item>
       <title>[Opportunity] AI Research Intern (BS/MS)</title>
@@ -224,236 +456,12 @@
       <description>Summary: Contributes to AI research on perception, world models, and action models for autonomous transport platforms. Translates theoretical breakthroughs into scalable, real-world deployment on physical robots. Who we are Atoms is…</description>
     </item>
     <item>
-      <title>[Opportunity] AI Researcher - New Grad (PhD)</title>
-      <link>https://nlppeople.com/jobs/ai-researcher-new-grad-phd-san-francisco-3</link>
-      <guid isPermaLink="false">nlppeople:ai-researcher-new-grad-phd-san-francisco-3</guid>
+      <title>[Opportunity] AI Researcher ($100M Startup)</title>
+      <link>https://nlppeople.com/jobs/ai-researcher-100m-startup-san-francisco</link>
+      <guid isPermaLink="false">nlppeople:ai-researcher-100m-startup-san-francisco</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>nlppeople</category>
-      <description>Summary: Leads and executes AI research on perception, world models, and action models for autonomous transport platforms. Translates theoretical breakthroughs into scalable, deployable models that control physical vehicles. Who we are…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Applied AI Product Engineer (Remote Opportunity)</title>
-      <link>https://nlppeople.com/jobs/senior-applied-ai-product-engineer-remote-opportunity-dallas</link>
-      <guid isPermaLink="false">nlppeople:senior-applied-ai-product-engineer-remote-opportunity-dallas</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, develops, and maintains secure, scalable enterprise applications and AI-enabled capabilities for a federal healthcare modernization project. Uses AI-assisted development tools to accelerate delivery and validate code. We…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Staff AI Engineer</title>
-      <link>https://nlppeople.com/jobs/staff-ai-engineer-bengaluru-2</link>
-      <guid isPermaLink="false">nlppeople:staff-ai-engineer-bengaluru-2</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and launches new AI-focused engineering capabilities as a hands-on individual contributor. Takes end-to-end technical ownership from early-stage solutioning through design, development, and launch. ### Build…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Machine Learning Engineer</title>
-      <link>https://nlppeople.com/jobs/machine-learning-engineer-united-states-2</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-engineer-united-states-2</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds and ships production machine learning models and pipelines that turn large volumes of raw events into location-level threat intelligence. Owns models end to end, from framing the problem through deployment and…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Engineer II</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-ii-tempe</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-ii-tempe</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads the technical execution of AI initiatives by designing, developing, and deploying machine learning, deep learning, and NLP models. Builds data pipelines and scales deployments while partnering with stakeholders to align AI…</description>
-    </item>
-    <item>
-      <title>[Opportunity] GenAI Evaluation Engineer</title>
-      <link>https://nlppeople.com/jobs/genai-evaluation-engineer-fully-remote-us</link>
-      <guid isPermaLink="false">nlppeople:genai-evaluation-engineer-fully-remote-us</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and maintains datasets, automated checks and regression suites to evaluate generative AI applications. Partners with developers and subject-matter experts to find, reproduce and verify quality failures across releases.…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Machine Learning Engineer</title>
-      <link>https://nlppeople.com/jobs/machine-learning-engineer-san-francisco-12</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-engineer-san-francisco-12</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Owns the end-to-end MLOps pipeline for voice AI models, from training and evaluation through production serving. Builds reliable pipelines and monitors models that run on live calls at scale. Vapi (/ˈVɑːpi/): Voice AI that…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Engineer</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-pennington</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-pennington</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and scales production-grade Generative AI systems built on Model Context Protocol and Retrieval-Augmented Generation. Architects context-aware AI agents and low-latency retrieval pipelines that connect enterprise…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Sr. MLOps Engineer – Azure Databricks</title>
-      <link>https://nlppeople.com/jobs/sr-mlops-engineer-azure-databricks-hartford</link>
-      <guid isPermaLink="false">nlppeople:sr-mlops-engineer-azure-databricks-hartford</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and implements an enterprise MLOps framework on Azure Databricks, operationalizing existing ML models and automating their training, deployment, serving, and monitoring. Our Client, an IT Services and Consultant company,…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Engineer, Agentic AI (m/w/d)</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-agentic-ai-m-w-d-berlin</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-agentic-ai-m-w-d-berlin</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and builds a unified Harness that lets a team work with agents without losing context or tokens, and measures its efficiency. Later packages a customer-facing version and hands it over. Über uns Die Weiler Consult GmbH…</description>
-    </item>
-    <item>
-      <title>[Opportunity] ML PhD Intern - LLMs &amp; Generative AI</title>
-      <link>https://nlppeople.com/jobs/ml-phd-intern-llms-generative-ai-seattle</link>
-      <guid isPermaLink="false">nlppeople:ml-phd-intern-llms-generative-ai-seattle</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the AI research team in designing, training, and fine-tuning large language and generative models for healthcare applications. Works alongside researchers and engineers on novel algorithms and model improvements. ML PhD…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Engineer</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-chantilly-2</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-chantilly-2</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and deploys scalable machine learning and AI solutions for a government customer, embedding models into production systems and monitoring their performance. Description &amp; Requirements Elevate your career with…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior AI/ML Engineer</title>
-      <link>https://nlppeople.com/jobs/senior-ai-ml-engineer-ottawa</link>
-      <guid isPermaLink="false">nlppeople:senior-ai-ml-engineer-ottawa</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and deploys end-to-end machine learning solutions across cloud and edge environments. Owns ML-driven features from proof of concept through integration, deployment, and ongoing improvement. Senior AI/ML Engineer…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Software Engineer</title>
-      <link>https://nlppeople.com/jobs/ai-software-engineer-cupertino</link>
-      <guid isPermaLink="false">nlppeople:ai-software-engineer-cupertino</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and builds scalable data pipelines, web applications and AI agents that support chip design teams. Integrates AI agents into internal tools and builds evaluations that measure their quality. Do you love building elegant…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Artificial Intelligence Engineer</title>
-      <link>https://nlppeople.com/jobs/artificial-intelligence-engineer-cary</link>
-      <guid isPermaLink="false">nlppeople:artificial-intelligence-engineer-cary</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and ships AI and agent features from business problems to production, designing retrieval, prompts, tools, and evaluation suites to guide releases. Job Title: Artificial Intelligence Engineer Location: Cary, NC (Onsite)…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Machine Learning Engineer, Robotics</title>
-      <link>https://nlppeople.com/jobs/senior-machine-learning-engineer-robotics-santa-clara</link>
-      <guid isPermaLink="false">nlppeople:senior-machine-learning-engineer-robotics-santa-clara</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops robotics technology for humanoid robots, covering embodied AI research, data and evaluation pipelines, and hands-on integration and validation on physical robots. XPENG is a leading smart technology company at the…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Engineer</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-dallas-7</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-dallas-7</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and maintains AI models and decision support tools that help business teams make data-driven choices. Works with product and data science teams to define requirements and scale production solutions. WHO WE ARE We’re not in…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Machine Learning/Computer Vision Engineer</title>
-      <link>https://nlppeople.com/jobs/senior-machine-learning-computer-vision-engineer-los-angeles</link>
-      <guid isPermaLink="false">nlppeople:senior-machine-learning-computer-vision-engineer-los-angeles</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, develops, and deploys deep learning models for perception systems in autonomous rail vehicles, covering the full ML lifecycle. Works with large sensor datasets and collaborates with cross-functional teams to integrate ML…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI/ML Engineering, Retail &amp; Marcom Engineering</title>
-      <link>https://nlppeople.com/jobs/ai-ml-engineering-retail-marcom-engineering-sunnyvale</link>
-      <guid isPermaLink="false">nlppeople:ai-ml-engineering-retail-marcom-engineering-sunnyvale</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds, integrates, and optimizes AI/ML solutions using GenAI, LLMs, and RAG for Apple's marketing team systems. Develops and deploys generative AI experiences from prototyping through production. Do you want to help build…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Deep Learning Scientist</title>
-      <link>https://nlppeople.com/jobs/deep-learning-scientist-fijnaart</link>
-      <guid isPermaLink="false">nlppeople:deep-learning-scientist-fijnaart</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops, trains and evaluates deep learning models for plant breeding research, combining model architectures with biological data. Works within a multidisciplinary team to turn promising AI techniques into reliable research…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Research Scientist, DeepMind (Fixed-Term Contract)</title>
-      <link>https://nlppeople.com/jobs/research-scientist-deepmind-fixed-term-contract-london</link>
-      <guid isPermaLink="false">nlppeople:research-scientist-deepmind-fixed-term-contract-london</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and builds evaluation benchmarks and automated test suites that measure how frontier AI models align with intended behavioral guidelines and human values. This is a 12 month Fixed Term Contract (FTC) role.Note: By…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Associate, MLOps Engineer</title>
-      <link>https://nlppeople.com/jobs/senior-associate-mlops-engineer-tampa</link>
-      <guid isPermaLink="false">nlppeople:senior-associate-mlops-engineer-tampa</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Deploys and supports predictive models on Amazon SageMaker, onboarding models and modernizing R workflows to Python. Builds MLOps automation and owns model lifecycle management and production reliability. Location Designation:…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Postdoctoral Researcher in NLP and Human-Centered AI (m/w/d)</title>
-      <link>https://nlppeople.com/jobs/postdoctoral-researcher-in-nlp-and-human-centered-ai-m-w-d-st-gallen</link>
-      <guid isPermaLink="false">nlppeople:postdoctoral-researcher-in-nlp-and-human-centered-ai-m-w-d-st-gallen</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Conducts user modeling and NLP research on how people understand complex information, including LLM-based and neuro-symbolic approaches. Also supervises theses and student projects and publishes research. ### Kern- und…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Postdoctoral Researcher in Conversational AI and LLMs (m/w/d)</title>
-      <link>https://nlppeople.com/jobs/postdoctoral-researcher-in-conversational-ai-and-llms-m-w-d-st-gallen</link>
-      <guid isPermaLink="false">nlppeople:postdoctoral-researcher-in-conversational-ai-and-llms-m-w-d-st-gallen</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Conducts research on conversational AI and LLM-based dialogue systems within the CREST-AI project. Also supervises master's and bachelor's theses and contributes to publications and conference presentations. ### Kern- und…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Artificial Intelligence Developer</title>
-      <link>https://nlppeople.com/jobs/senior-artificial-intelligence-developer-boston-2</link>
-      <guid isPermaLink="false">nlppeople:senior-artificial-intelligence-developer-boston-2</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads hands-on design, development, integration, and deployment of secure enterprise AI solutions, including generative AI and machine learning. Takes technical ownership of initiatives from discovery through production and…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Machine Learning Platform Engineer</title>
-      <link>https://nlppeople.com/jobs/machine-learning-platform-engineer-san-francisco</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-platform-engineer-san-francisco</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and maintains the infrastructure, tooling, and monitoring needed to deploy and operate machine learning models at scale. Works with ML, operations, and analytics teams to improve CI/CD pipelines and observability. About…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Applied AI Intern</title>
-      <link>https://nlppeople.com/jobs/applied-ai-intern-broomfield</link>
-      <guid isPermaLink="false">nlppeople:applied-ai-intern-broomfield</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds practical AI solutions, especially AI agents, to automate workflows and improve employee experiences. Partners with business teams to design, test, and document these solutions. At Crocs, Inc., every career offers a chance…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Machine Learning Engineer</title>
-      <link>https://nlppeople.com/jobs/machine-learning-engineer-remote-3</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-engineer-remote-3</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and operates reliable machine learning systems and pipelines that support mental health care products. Sets technical direction and evaluates models while collaborating with clinical, data science, legal, and…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Member of Technical Staff - Machine Learning Software Engineer</title>
-      <link>https://nlppeople.com/jobs/member-of-technical-staff-machine-learning-software-engineer-san-francisco</link>
-      <guid isPermaLink="false">nlppeople:member-of-technical-staff-machine-learning-software-engineer-san-francisco</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds machine learning models that analyze sensor, audio and video data from industrial machines to detect anomalies and predict remaining useful life. Optimizes compact models for edge devices and turns predictions into…</description>
+      <description>Summary: Conducts AI research on self-improving multi-agent systems for macroeconomic forecasting, including reinforcement learning, post-training, and forecasting approaches. Works directly with the founding team and head of research.…</description>
     </item>
     <item>
       <title>[Opportunity] AI Researcher Intern</title>
@@ -464,12 +472,36 @@
       <description>Summary: Supports research scientists on AI projects by designing and running experiments, analyzing proprietary datasets, and helping develop algorithms for advanced reasoning and agentic models. Infragrid builds training and evaluation…</description>
     </item>
     <item>
-      <title>[Opportunity] Snowflake Cortex AI Engineer</title>
-      <link>https://nlppeople.com/jobs/snowflake-cortex-ai-engineer-toronto</link>
-      <guid isPermaLink="false">nlppeople:snowflake-cortex-ai-engineer-toronto</guid>
+      <title>[Opportunity] AI Researcher - New Grad (BS/MS)</title>
+      <link>https://nlppeople.com/jobs/ai-researcher-new-grad-bs-ms-san-francisco-3</link>
+      <guid isPermaLink="false">nlppeople:ai-researcher-new-grad-bs-ms-san-francisco-3</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>nlppeople</category>
-      <description>Summary: Designs and develops AI-powered solutions on Snowflake Cortex AI, combining data engineering, generative AI and RAG to deliver enterprise AI use cases for clients. Snowflake Cortex AI Engineer Location: Toronto | Practice Area:…</description>
+      <description>Summary: Trains, evaluates, and fine-tunes multimodal and reinforcement learning models that connect sensor inputs to vehicle actuation for autonomous transport platforms. Benchmarks models in simulation and deploys them on physical…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Researcher - New Grad (PhD)</title>
+      <link>https://nlppeople.com/jobs/ai-researcher-new-grad-phd-san-francisco-3</link>
+      <guid isPermaLink="false">nlppeople:ai-researcher-new-grad-phd-san-francisco-3</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Leads and executes AI research on perception, world models, and action models for autonomous transport platforms. Translates theoretical breakthroughs into scalable, deployable models that control physical vehicles. Who we are…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Software Engineer</title>
+      <link>https://nlppeople.com/jobs/ai-software-engineer-cupertino</link>
+      <guid isPermaLink="false">nlppeople:ai-software-engineer-cupertino</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs and builds scalable data pipelines, web applications and AI agents that support chip design teams. Integrates AI agents into internal tools and builds evaluations that measure their quality. Do you love building elegant…</description>
+    </item>
+    <item>
+      <title>[Opportunity] AI Software Engineer, Early Careers</title>
+      <link>https://nlppeople.com/jobs/ai-software-engineer-early-careers-san-jose</link>
+      <guid isPermaLink="false">nlppeople:ai-software-engineer-early-careers-san-jose</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds agentic systems and real-time telemetry and event processing for a streaming platform that runs on devices in people's homes. Owns features end-to-end, from the OS platform layer through to cloud integration. Teamwork…</description>
     </item>
     <item>
       <title>[Opportunity] AI Software Engineer</title>
@@ -480,20 +512,12 @@
       <description>Summary: Develops and operates production LLM applications, including prompt engineering, RAG, agents, and tool calling. Evaluates models and applies responsible AI practices such as PII handling and guardrails. At AGM Tech Solutions, we…</description>
     </item>
     <item>
-      <title>[Opportunity] AI Researcher ($100M Startup)</title>
-      <link>https://nlppeople.com/jobs/ai-researcher-100m-startup-san-francisco</link>
-      <guid isPermaLink="false">nlppeople:ai-researcher-100m-startup-san-francisco</guid>
+      <title>[Opportunity] AI Trainer (ML Engineering) | Remote</title>
+      <link>https://nlppeople.com/jobs/ai-trainer-ml-engineering-remote-namur</link>
+      <guid isPermaLink="false">nlppeople:ai-trainer-ml-engineering-remote-namur</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>nlppeople</category>
-      <description>Summary: Conducts AI research on self-improving multi-agent systems for macroeconomic forecasting, including reinforcement learning, post-training, and forecasting approaches. Works directly with the founding team and head of research.…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Sr AI Engineer II - GSGT Corporate Technology</title>
-      <link>https://nlppeople.com/jobs/sr-ai-engineer-ii-gsgt-corporate-technology-phoenix</link>
-      <guid isPermaLink="false">nlppeople:sr-ai-engineer-ii-gsgt-corporate-technology-phoenix</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and ships agentic AI systems and LLM-powered features that operate on real financial data and serve customers. Owns the production reliability, latency, and cost of the systems they build. At American Express, AI is…</description>
+      <description>Summary: Creates challenging technical AI training tasks and evaluates model-generated code, experiments, and deliverables against objective standards. Identifies failures such as data leakage, incorrect validation, and unstable training.…</description>
     </item>
     <item>
       <title>[Opportunity] ALML engineer with data science</title>
@@ -504,30 +528,6 @@
       <description>Summary: Designs, develops, deploys, and manages machine learning solutions across the full ML lifecycle, including MLOps practices such as automated pipelines, model versioning, and drift detection. ALML engineer with data science…</description>
     </item>
     <item>
-      <title>[Opportunity] VP, Applied AI</title>
-      <link>https://nlppeople.com/jobs/vp-applied-ai-simsbury</link>
-      <guid isPermaLink="false">nlppeople:vp-applied-ai-simsbury</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads a team of data scientists building AI and ML solutions that deliver quantifiable business benefits. Partners with stakeholders across lines of business to turn structured and unstructured data into production-grade models.…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Generative AI Engineer</title>
-      <link>https://nlppeople.com/jobs/generative-ai-engineer-sunrise</link>
-      <guid isPermaLink="false">nlppeople:generative-ai-engineer-sunrise</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and develops enterprise-grade Generative AI and LLM applications, taking use cases from prototype to production. Builds RAG solutions, AI agents, and backend services integrated with LLM APIs. Description We are looking…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Product Engineer (AI)</title>
-      <link>https://nlppeople.com/jobs/product-engineer-ai-reston</link>
-      <guid isPermaLink="false">nlppeople:product-engineer-ai-reston</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds AI-powered products from founder ideas, prototyping quickly and demoing progress to project leads. Decides with the founder which ideas continue or stop. Product Engineer (AI) Muller, Inc. · Reston, VA · Full time, hybrid…</description>
-    </item>
-    <item>
       <title>[Opportunity] Applied AI Engineer (Agentic AI)</title>
       <link>https://nlppeople.com/jobs/applied-ai-engineer-agentic-ai-cary</link>
       <guid isPermaLink="false">nlppeople:applied-ai-engineer-agentic-ai-cary</guid>
@@ -536,260 +536,12 @@
       <description>Summary: Designs and builds AI-powered agentic solutions that address business problems, from retrieving information and designing tools to maintaining evaluation suites and releasing features. Job ID: 118198-1 Job Title: Applied AI…</description>
     </item>
     <item>
-      <title>[Opportunity] Lead AI Engineer</title>
-      <link>https://nlppeople.com/jobs/lead-ai-engineer-chicago</link>
-      <guid isPermaLink="false">nlppeople:lead-ai-engineer-chicago</guid>
+      <title>[Opportunity] Applied AI Intern</title>
+      <link>https://nlppeople.com/jobs/applied-ai-intern-broomfield</link>
+      <guid isPermaLink="false">nlppeople:applied-ai-intern-broomfield</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>nlppeople</category>
-      <description>Summary: Designs, builds and runs AI agents and the harness that governs their behavior, connecting them to agency data. Owns production quality and leads a growing team of AI engineers. Walker Sands is one of the fastest-growing…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Lead – Databricks</title>
-      <link>https://nlppeople.com/jobs/ai-lead-databricks-remote-us</link>
-      <guid isPermaLink="false">nlppeople:ai-lead-databricks-remote-us</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads end-to-end AI solution development, designing GenAI and ML solutions and driving AI architecture and technical strategy. Leads and mentors AI/ML teams. Job Title: AI Lead – Databricks Location: 100% Remote Type : Contract…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Artificial Intelligence Engineer I</title>
-      <link>https://nlppeople.com/jobs/artificial-intelligence-engineer-i-houston</link>
-      <guid isPermaLink="false">nlppeople:artificial-intelligence-engineer-i-houston</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and deploys machine learning models that support clinical decision support and patient care workflows. Integrates multi-modal healthcare data into scalable AI/ML architectures used in clinical settings. Summary…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Staff Machine Learning Engineer, Ads Measurement</title>
-      <link>https://nlppeople.com/jobs/staff-machine-learning-engineer-ads-measurement-remote-united-states</link>
-      <guid isPermaLink="false">nlppeople:staff-machine-learning-engineer-ads-measurement-remote-united-states</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads the technical strategy and architecture for ads identity modeling and related measurement models. Designs and trains advanced ML models and oversees end-to-end ML workflows while mentoring engineers. Reddit is a community…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Applied AI Product Engineer (Remote Opportunity)</title>
-      <link>https://nlppeople.com/jobs/senior-applied-ai-product-engineer-remote-opportunity-philadelphia</link>
-      <guid isPermaLink="false">nlppeople:senior-applied-ai-product-engineer-remote-opportunity-philadelphia</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, develops, and maintains secure, scalable enterprise applications and AI-enabled capabilities for a federal healthcare modernization project. Uses AI-assisted development tools across the software development lifecycle.…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Telecom AI Engineering Academy</title>
-      <link>https://nlppeople.com/jobs/telecom-ai-engineering-academy-lisbon</link>
-      <guid isPermaLink="false">nlppeople:telecom-ai-engineering-academy-lisbon</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds and maintains data pipelines and AI/ML workflows on Google Cloud Platform for international telecom clients. Develops and deploys machine learning models for telco use cases and structures large telecom datasets.…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Life Sciences AI Engineering Academy</title>
-      <link>https://nlppeople.com/jobs/life-sciences-ai-engineering-academy-lisbon</link>
-      <guid isPermaLink="false">nlppeople:life-sciences-ai-engineering-academy-lisbon</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds ontologies, knowledge graphs and GenAI-powered solutions for biomedical and manufacturing use cases. Presents and defends the resulting AI design to technical and non-technical audiences. CAPGEMINI ENGINEERING At Capgemini…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Principal AI Engineer</title>
-      <link>https://nlppeople.com/jobs/principal-ai-engineer-dublin-2</link>
-      <guid isPermaLink="false">nlppeople:principal-ai-engineer-dublin-2</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds reusable AI agents, workflows and evaluation methods for consulting and delivery engagements while driving practical AI adoption across the business. Codec is developing its AI capability to support consulting, analysis,…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Engineer</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-hyderabad-8</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-hyderabad-8</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and deploys enterprise AI products and generative AI solutions on AWS to deliver insights and decision support to distributors. Partners with business and engineering teams to translate AI opportunities into…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI / Agentic AI Engineer</title>
-      <link>https://nlppeople.com/jobs/ai-agentic-ai-engineer-jersey-city</link>
-      <guid isPermaLink="false">nlppeople:ai-agentic-ai-engineer-jersey-city</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and builds enterprise-grade AI applications and platform capabilities using LLMs, generative AI, RAG, and agents. Deploys scalable AI services to production environments in collaboration with cross-functional teams.…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior AI Engineer</title>
-      <link>https://nlppeople.com/jobs/senior-ai-engineer-singapore-6</link>
-      <guid isPermaLink="false">nlppeople:senior-ai-engineer-singapore-6</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds and deploys generative AI solutions such as RAG-based applications and AI agents, owning key features and mentoring junior engineers. We are looking for a passionate and skilled AI engineer who is responsible for…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Machine Learning Engineer II</title>
-      <link>https://nlppeople.com/jobs/machine-learning-engineer-ii-milan</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-engineer-ii-milan</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops and ships custom machine learning models, mainly gradient boosted decision trees and anomaly detection methods, for financial crime detection. Takes models from first analysis through to production deployment and…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior AI/ML Engineer</title>
-      <link>https://nlppeople.com/jobs/senior-ai-ml-engineer-orlando</link>
-      <guid isPermaLink="false">nlppeople:senior-ai-ml-engineer-orlando</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads the technical design and development of generative AI capabilities that improve guest experiences and operational workflows. Partners with product and engineering teams to deliver projects from exploration through…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Engineer / AI Scientist (m/w/d)</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-ai-scientist-m-w-d-germany</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-ai-scientist-m-w-d-germany</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the development of AI solutions from first idea through prototyping to production deployment. Identifies AI use cases, builds scalable AI applications and prepares data for AI systems. Ort : Freising | Bereich : IT |…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Machine Learning Engineering Expert — Commerce Cloud</title>
-      <link>https://nlppeople.com/jobs/machine-learning-engineering-expert-commerce-cloud-montreal</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-engineering-expert-commerce-cloud-montreal</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and ships production-grade machine learning and AI solutions for SAP Commerce Cloud, from data preparation through deployment and monitoring. Establishes engineering standards and builds AI literacy across…</description>
-    </item>
-    <item>
-      <title>[Opportunity] (Senior) AI Engineer</title>
-      <link>https://nlppeople.com/jobs/senior-ai-engineer-brussels</link>
-      <guid isPermaLink="false">nlppeople:senior-ai-engineer-brussels</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds LLM-powered AI solutions that go from prototype to production, covering text classification, summarization, RAG pipelines and model deployment. Works with business stakeholders to turn data insights into clear…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Machine Learning Engineer</title>
-      <link>https://nlppeople.com/jobs/senior-machine-learning-engineer-singapore</link>
-      <guid isPermaLink="false">nlppeople:senior-machine-learning-engineer-singapore</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds, maintains and tests the architecture and infrastructure for managing machine learning applications. Owns core ML system capabilities and drives the functional stream of work toward timely delivery. Senior Machine Learning…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Artificial Intelligence Developer</title>
-      <link>https://nlppeople.com/jobs/senior-artificial-intelligence-developer-boston</link>
-      <guid isPermaLink="false">nlppeople:senior-artificial-intelligence-developer-boston</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads hands-on design, development, integration, and deployment of secure enterprise AI solutions, including generative AI and machine learning. Takes technical ownership of initiatives from discovery through production and…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Agentic AI Engineer</title>
-      <link>https://nlppeople.com/jobs/agentic-ai-engineer-us</link>
-      <guid isPermaLink="false">nlppeople:agentic-ai-engineer-us</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and scales production-grade agentic AI solutions for large enterprise programs using Python and Java. Works across complex cloud environments and distributed teams while mentoring engineers. ### Summary: Seeking…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Sr Applied Scientist I</title>
-      <link>https://nlppeople.com/jobs/sr-applied-scientist-i-saint-paul-2</link>
-      <guid isPermaLink="false">nlppeople:sr-applied-scientist-i-saint-paul-2</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops and applies advanced scientific and analytical models to solve complex renewable energy problems. Combines physical science expertise with statistics, AI, and software engineering to deliver production-ready solutions.…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Platform Engineer F/M</title>
-      <link>https://nlppeople.com/jobs/ai-platform-engineer-f-m-bordeaux</link>
-      <guid isPermaLink="false">nlppeople:ai-platform-engineer-f-m-bordeaux</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and operates a self-service AI platform on cloud infrastructure, enabling non-technical teams to deploy and maintain AI-generated applications. Owns architecture, security, and reliability of the platform. WE ARE BETCLIC 🎯…</description>
-    </item>
-    <item>
-      <title>[Opportunity] PhD Researcher – AI &amp; Platform Scalability F/M</title>
-      <link>https://nlppeople.com/jobs/phd-researcher-ai-platform-scalability-f-m-bordeaux</link>
-      <guid isPermaLink="false">nlppeople:phd-researcher-ai-platform-scalability-f-m-bordeaux</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Conducts PhD-level research on platform scalability, predictive traffic analysis, and AI-driven software development methodologies. Translates research findings into practical solutions with engineering teams. WE ARE BETCLIC 🎯…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Intern Engineer - ML Infrastructure</title>
-      <link>https://nlppeople.com/jobs/intern-engineer-ml-infrastructure-waterloo</link>
-      <guid isPermaLink="false">nlppeople:intern-engineer-ml-infrastructure-waterloo</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops lab agent tools and benchmark automation for machine learning inference experiments on target hardware. Records experiment runs and builds CI checks so failures and results are reproducible. Huawei Canada has an…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Intern Engineer - Inference Runtime</title>
-      <link>https://nlppeople.com/jobs/intern-engineer-inference-runtime-waterloo</link>
-      <guid isPermaLink="false">nlppeople:intern-engineer-inference-runtime-waterloo</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Modifies inference engine code to improve memory management, KV cache handling, and runtime performance. Documents changes with regression tests and acceptance evidence. Huawei Canada has an immediate 4-8 month internship opening…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Intern Engineer - AI Evaluation</title>
-      <link>https://nlppeople.com/jobs/intern-engineer-ai-evaluation-waterloo</link>
-      <guid isPermaLink="false">nlppeople:intern-engineer-ai-evaluation-waterloo</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Evaluates AI systems by building datasets, test harnesses, and controlled comparisons to measure false acceptance, false rejection, and regression. Turns requirements into measurable acceptance criteria and recommends fixes for…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Software Engineer – Python, NLP &amp; Agentic AI (d/m/w) (80–100%)</title>
-      <link>https://nlppeople.com/jobs/senior-software-engineer-python-nlp-agentic-ai-d-m-w-80-100-freiburg-im-breisgau</link>
-      <guid isPermaLink="false">nlppeople:senior-software-engineer-python-nlp-agentic-ai-d-m-w-80-100-freiburg-im-breisgau</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and deploys Python-based NLP and agentic AI features for an internal AI platform used by customer teams. Evaluates models and agents with data and ensures their quality in production. Unternehmensbeschreibung Im Bereich…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Engineer</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-barcelona-3</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-barcelona-3</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds and operates AI solutions from first prototype to production, integrating them securely into enterprise systems and governing their use. #### MISSION The AI Engineer turns business needs into secure, reliable AI…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Research Engineer, Machine Learning, GeminiApp Personalization</title>
-      <link>https://nlppeople.com/jobs/senior-research-engineer-machine-learning-geminiapp-personalization-mountain-view</link>
-      <guid isPermaLink="false">nlppeople:senior-research-engineer-machine-learning-geminiapp-personalization-mountain-view</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and evaluates personalization features for a next-generation AI assistant, using machine learning, data analysis, and evaluation techniques to improve quality. Applicants in San Francisco: Qualified applications with…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Staff Research Scientist, DeepMind</title>
-      <link>https://nlppeople.com/jobs/senior-staff-research-scientist-deepmind-mountain-view</link>
-      <guid isPermaLink="false">nlppeople:senior-staff-research-scientist-deepmind-mountain-view</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads applied machine learning research on LLM post-training, reinforcement learning, and recursive self-improvement, then deploys promising results into products. Also publishes findings and builds new algorithms. ### Minimum…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Team Lead Data Science &amp; ML Engineering (m/w/d) – Anomalieerkennung für Recyclinganlagen</title>
-      <link>https://nlppeople.com/jobs/team-lead-data-science-ml-engineering-m-w-d-anomalieerkennung-fur-recyclinganlagen-aachen</link>
-      <guid isPermaLink="false">nlppeople:team-lead-data-science-ml-engineering-m-w-d-anomalieerkennung-fur-recyclinganlagen-aachen</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads a small team of data scientists and interns while hands-on building anomaly detection models and ML pipelines on AWS for recycling plant monitoring. Über uns Digitalisierung ist deine Leidenschaft und du brennst für…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Praktikant KI &amp; AI Agents in der Antriebsentwicklung (w/m/x)</title>
-      <link>https://nlppeople.com/jobs/praktikant-ki-ai-agents-in-der-antriebsentwicklung-w-m-x-steyr</link>
-      <guid isPermaLink="false">nlppeople:praktikant-ki-ai-agents-in-der-antriebsentwicklung-w-m-x-steyr</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the automation of drive development processes by building AI applications and process agents. Analyzes existing workflows, identifies automation potential and translates it into practical solutions. Du möchtest KI nicht…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Generative AI Developer | Next.js, Python &amp; GCP</title>
-      <link>https://nlppeople.com/jobs/generative-ai-developer-next-js-python-gcp-madrid</link>
-      <guid isPermaLink="false">nlppeople:generative-ai-developer-next-js-python-gcp-madrid</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, develops and deploys full-stack applications and AI-driven solutions, including generative AI integrations, on cloud platforms. Supports the US team on extended hours and contributes to continuous improvement. We are…</description>
+      <description>Summary: Builds practical AI solutions, especially AI agents, to automate workflows and improve employee experiences. Partners with business teams to design, test, and document these solutions. At Crocs, Inc., every career offers a chance…</description>
     </item>
     <item>
       <title>[Opportunity] Applied Scientist</title>
@@ -800,12 +552,260 @@
       <description>Summary: Develops, evaluates, and deploys machine learning models that automate and augment complex clinical workflows. Works with structured and unstructured healthcare data to generate insights and support clinical decision-making.…</description>
     </item>
     <item>
-      <title>[Opportunity] Stage - Ingénieur logiciel en intelligence artificielle H/F</title>
-      <link>https://nlppeople.com/jobs/stage-ingenieur-logiciel-en-intelligence-artificielle-h-f-paris-2</link>
-      <guid isPermaLink="false">nlppeople:stage-ingenieur-logiciel-en-intelligence-artificielle-h-f-paris-2</guid>
+      <title>[Opportunity] Applied Scientist II</title>
+      <link>https://nlppeople.com/jobs/applied-scientist-ii-wilmington</link>
+      <guid isPermaLink="false">nlppeople:applied-scientist-ii-wilmington</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <category>nlppeople</category>
-      <description>Summary: Supports the design and development of an agentic AI platform that assists asset managers with research, analysis and reporting. Builds multi-agent systems, automated workflows and LLM-based document generation. ### Missions…</description>
+      <description>Summary: Develops and improves machine learning systems that let robots perceive, reason, and act in real-world environments. Fine-tunes and optimizes foundation models and builds benchmarks to assess their robustness and safety. Amazon…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Artificial Intelligence Engineer – Artificial Inteligence Solutions &amp; Automation</title>
+      <link>https://nlppeople.com/jobs/artificial-intelligence-engineer-artificial-inteligence-solutions-automation-mumbai</link>
+      <guid isPermaLink="false">nlppeople:artificial-intelligence-engineer-artificial-inteligence-solutions-automation-mumbai</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Identifies, develops and scales artificial intelligence solutions across the CIMS organisation, turning business use cases into production-ready capabilities. Works with stakeholders to assess technology approaches and measure…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Artificial Intelligence Engineer</title>
+      <link>https://nlppeople.com/jobs/artificial-intelligence-engineer-cary</link>
+      <guid isPermaLink="false">nlppeople:artificial-intelligence-engineer-cary</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds and ships AI and agent features from business problems to production, designing retrieval, prompts, tools, and evaluation suites to guide releases. Job Title: Artificial Intelligence Engineer Location: Cary, NC (Onsite)…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Artificial Intelligence Engineer I</title>
+      <link>https://nlppeople.com/jobs/artificial-intelligence-engineer-i-houston</link>
+      <guid isPermaLink="false">nlppeople:artificial-intelligence-engineer-i-houston</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, builds, and deploys machine learning models that support clinical decision support and patient care workflows. Integrates multi-modal healthcare data into scalable AI/ML architectures used in clinical settings. Summary…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Associate AI Application Engineer - SAP Globalization</title>
+      <link>https://nlppeople.com/jobs/associate-ai-application-engineer-sap-globalization-sofia</link>
+      <guid isPermaLink="false">nlppeople:associate-ai-application-engineer-sap-globalization-sofia</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds AI agents that support e-invoicing processes on SAP platforms, starting with hands-on customer issues and production monitoring. Works under guidance toward greater independence as skills grow. Job Description What you'll…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Associate GenAI Engineer</title>
+      <link>https://nlppeople.com/jobs/associate-genai-engineer-paris</link>
+      <guid isPermaLink="false">nlppeople:associate-genai-engineer-paris</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Develops GenAI applications and AI Agents deployed on Dataiku, including Python scripts, front-end web interfaces, and Agent Tools. Supports enterprise AI deployments and contributes to documentation and collaboration.…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Cloud Engineer GenAI</title>
+      <link>https://nlppeople.com/jobs/cloud-engineer-genai-mechelen</link>
+      <guid isPermaLink="false">nlppeople:cloud-engineer-genai-mechelen</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, builds and operates Generative AI products on AWS, covering application code, APIs, delivery pipelines and cloud services. Owns each product's reliability, security, performance and cost once it is live. Telenet is a…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Computer Vision Intern - Monocular Depth Estimation</title>
+      <link>https://nlppeople.com/jobs/computer-vision-intern-monocular-depth-estimation-paris</link>
+      <guid isPermaLink="false">nlppeople:computer-vision-intern-monocular-depth-estimation-paris</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Explore and build monocular depth estimation for obstacle avoidance on drones, from literature review through prototype to live field testing. Own a technical proof of concept and validate results in simulation and flight trials.…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Data Science ML/GenAI Engineer (FRE/ ENG)</title>
+      <link>https://nlppeople.com/jobs/data-science-ml-genai-engineer-fre-eng-canada</link>
+      <guid isPermaLink="false">nlppeople:data-science-ml-genai-engineer-fre-eng-canada</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Develops machine learning, NLP, and generative AI solutions and turns prototypes into production-ready software. Works with data engineering and application teams to integrate data platforms, models, and services. This position…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Deep Learning Scientist</title>
+      <link>https://nlppeople.com/jobs/deep-learning-scientist-fijnaart</link>
+      <guid isPermaLink="false">nlppeople:deep-learning-scientist-fijnaart</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Develops, trains and evaluates deep learning models for plant breeding research, combining model architectures with biological data. Works within a multidisciplinary team to turn promising AI techniques into reliable research…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Default Job Template</title>
+      <link>https://nlppeople.com/jobs/default-job-template-san-francisco</link>
+      <guid isPermaLink="false">nlppeople:default-job-template-san-francisco</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds and validates an automated cell-based assay on a Hamilton liquid handler, starting from an existing GPCR assay. Works with chemistry and biology teams to culture mammalian cells, run assays, and track compounds ready for…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Développeur Senior Data IA (H/F)</title>
+      <link>https://nlppeople.com/jobs/developpeur-senior-data-ia-h-f-montpellier</link>
+      <guid isPermaLink="false">nlppeople:developpeur-senior-data-ia-h-f-montpellier</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, develops and operates scalable data pipelines, platform services and generative AI integrations for a large internal platform. Works mainly on hands-on technical delivery with a focus on high availability and resilience.…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Devoteam Cyber Trust | AI Engineer</title>
+      <link>https://nlppeople.com/jobs/devoteam-cyber-trust-ai-engineer-lisbon</link>
+      <guid isPermaLink="false">nlppeople:devoteam-cyber-trust-ai-engineer-lisbon</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Develops and evolves an autonomous pentesting platform built on agentic systems, integrating LLMs and security tooling to automate the pentesting lifecycle. Company Description A Devoteam Cyber Trust é a unidade especializada em…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Director, AI Engineer</title>
+      <link>https://nlppeople.com/jobs/director-ai-engineer-sg-singapore</link>
+      <guid isPermaLink="false">nlppeople:director-ai-engineer-sg-singapore</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Leads the design, build and deployment of AI, machine-learning and agent-based capabilities within client environments. Also contributes reusable components and shared platforms across markets and engagements. About Us Visa is a…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Evergreen - AI Engineer, AI FDE</title>
+      <link>https://nlppeople.com/jobs/evergreen-ai-engineer-ai-fde-bengaluru</link>
+      <guid isPermaLink="false">nlppeople:evergreen-ai-engineer-ai-fde-bengaluru</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs and builds LLM-based solutions and production ML pipelines for customers, advising data teams on architecture and best practices. CSQ326R35 Mission The Machine Learning (ML) Practice team is a highly specialized…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Evergreen - AI Engineer, AI FDE</title>
+      <link>https://nlppeople.com/jobs/evergreen-ai-engineer-ai-fde-mumbai</link>
+      <guid isPermaLink="false">nlppeople:evergreen-ai-engineer-ai-fde-mumbai</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds and productionizes GenAI applications for customers, owning production rollouts and advising clients on technical matters. Works cross-functionally with product and engineering teams to shape priorities and the product…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Forward Deployed AI Engineering Expert</title>
+      <link>https://nlppeople.com/jobs/forward-deployed-ai-engineering-expert-london</link>
+      <guid isPermaLink="false">nlppeople:forward-deployed-ai-engineering-expert-london</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Owns end-to-end technical delivery of AI-native applications embedded in customer environments, from discovery through deployment. Defines engineering standards and serves as the technical interface to customers and stakeholders.…</description>
+    </item>
+    <item>
+      <title>[Opportunity] GenAI Engineer</title>
+      <link>https://nlppeople.com/jobs/genai-engineer-paris</link>
+      <guid isPermaLink="false">nlppeople:genai-engineer-paris</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, develops, and deploys enterprise AI applications on the Dataiku platform, including LLM integrations, AI agents, and web interfaces. Works with internal stakeholders to operationalize generative AI across the company.…</description>
+    </item>
+    <item>
+      <title>[Opportunity] GenAI Evaluation Engineer</title>
+      <link>https://nlppeople.com/jobs/genai-evaluation-engineer-fully-remote-us</link>
+      <guid isPermaLink="false">nlppeople:genai-evaluation-engineer-fully-remote-us</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds and maintains datasets, automated checks and regression suites to evaluate generative AI applications. Partners with developers and subject-matter experts to find, reproduce and verify quality failures across releases.…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Generative AI Developer | Next.js, Python &amp; GCP</title>
+      <link>https://nlppeople.com/jobs/generative-ai-developer-next-js-python-gcp-madrid</link>
+      <guid isPermaLink="false">nlppeople:generative-ai-developer-next-js-python-gcp-madrid</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, develops and deploys full-stack applications and AI-driven solutions, including generative AI integrations, on cloud platforms. Supports the US team on extended hours and contributes to continuous improvement. We are…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Generative AI Engineer</title>
+      <link>https://nlppeople.com/jobs/generative-ai-engineer-sunrise</link>
+      <guid isPermaLink="false">nlppeople:generative-ai-engineer-sunrise</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs and develops enterprise-grade Generative AI and LLM applications, taking use cases from prototype to production. Builds RAG solutions, AI agents, and backend services integrated with LLM APIs. Description We are looking…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Ingeniero/a IA Agentica (m/f/d)</title>
+      <link>https://nlppeople.com/jobs/ingeniero-a-ia-agentica-m-f-d-a-coruna-bilbao-gijon-granada-madrid-reus-sevilla-valencia-spain</link>
+      <guid isPermaLink="false">nlppeople:ingeniero-a-ia-agentica-m-f-d-a-coruna-bilbao-gijon-granada-madrid-reus-sevilla-valencia-spain</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs and builds backend systems and agentic AI solutions, including LLM-driven workflows and RAG pipelines, for corporate platforms. Works with architecture, data science and business teams to deliver production-ready…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Ingeniero/a IA y Agentica (m/f/d)</title>
+      <link>https://nlppeople.com/jobs/ingeniero-a-ia-y-agentica-m-f-d-a-coruna-bilbao-gijon-granada-madrid-reus-sevilla-valencia-an-spain</link>
+      <guid isPermaLink="false">nlppeople:ingeniero-a-ia-y-agentica-m-f-d-a-coruna-bilbao-gijon-granada-madrid-reus-sevilla-valencia-an-spain</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs and builds generative AI and agentic solutions, including backend components, agentic workflows and RAG pipelines for production use. Descripción de la empresa T-Systems es parte del grupo Deutsche Telekom, con unos…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Ingénieur MLOps - Industrie - Le Plessis Robinson</title>
+      <link>https://nlppeople.com/jobs/ingenieur-mlops-industrie-le-plessis-robinson-le-plessis-robinson</link>
+      <guid isPermaLink="false">nlppeople:ingenieur-mlops-industrie-le-plessis-robinson-le-plessis-robinson</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs and deploys secure, scalable MLOps platforms that industrialize AI and generative AI solutions, automating model training, deployment and inference on Kubernetes-based infrastructure. Description de l'entreprise *CS,…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Intern Conversion - Applied Scientist</title>
+      <link>https://nlppeople.com/jobs/intern-conversion-applied-scientist-united-states</link>
+      <guid isPermaLink="false">nlppeople:intern-conversion-applied-scientist-united-states</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Researches, designs, develops, and delivers AI and machine learning solutions while collaborating with science, engineering, and product teams. Translates research findings into products and services. \*\*This FTE conversion…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Intern Engineer - AI Evaluation</title>
+      <link>https://nlppeople.com/jobs/intern-engineer-ai-evaluation-waterloo</link>
+      <guid isPermaLink="false">nlppeople:intern-engineer-ai-evaluation-waterloo</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Evaluates AI systems by building datasets, test harnesses, and controlled comparisons to measure false acceptance, false rejection, and regression. Turns requirements into measurable acceptance criteria and recommends fixes for…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Intern Engineer - Inference Runtime</title>
+      <link>https://nlppeople.com/jobs/intern-engineer-inference-runtime-waterloo</link>
+      <guid isPermaLink="false">nlppeople:intern-engineer-inference-runtime-waterloo</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Modifies inference engine code to improve memory management, KV cache handling, and runtime performance. Documents changes with regression tests and acceptance evidence. Huawei Canada has an immediate 4-8 month internship opening…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Intern Engineer - ML Infrastructure</title>
+      <link>https://nlppeople.com/jobs/intern-engineer-ml-infrastructure-waterloo</link>
+      <guid isPermaLink="false">nlppeople:intern-engineer-ml-infrastructure-waterloo</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Develops lab agent tools and benchmark automation for machine learning inference experiments on target hardware. Records experiment runs and builds CI checks so failures and results are reproducible. Huawei Canada has an…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Junior AI Engineer (Fresher)</title>
+      <link>https://nlppeople.com/jobs/junior-ai-engineer-fresher-madurai</link>
+      <guid isPermaLink="false">nlppeople:junior-ai-engineer-fresher-madurai</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds and maintains AI-powered features such as chatbots and document summarization, writing prompts, connecting models to applications via APIs, and cleaning data for AI systems. Junior AI Engineer (Fresher) Company: 10decoders…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Lead AI Engineer</title>
+      <link>https://nlppeople.com/jobs/lead-ai-engineer-chicago</link>
+      <guid isPermaLink="false">nlppeople:lead-ai-engineer-chicago</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Designs, builds and runs AI agents and the harness that governs their behavior, connecting them to agency data. Owns production quality and leads a growing team of AI engineers. Walker Sands is one of the fastest-growing…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Lead AI Engineer — Senior Vice President</title>
+      <link>https://nlppeople.com/jobs/lead-ai-engineer-senior-vice-president-london-2</link>
+      <guid isPermaLink="false">nlppeople:lead-ai-engineer-senior-vice-president-london-2</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Sets the technical direction and architecture for Generative AI products in Markets while leading and developing the engineering team. Balances hands-on prototyping with strategic decision-making and risk control. Set the…</description>
+    </item>
+    <item>
+      <title>[Opportunity] Life Sciences AI Engineering Academy</title>
+      <link>https://nlppeople.com/jobs/life-sciences-ai-engineering-academy-lisbon</link>
+      <guid isPermaLink="false">nlppeople:life-sciences-ai-engineering-academy-lisbon</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>nlppeople</category>
+      <description>Summary: Builds ontologies, knowledge graphs and GenAI-powered solutions for biomedical and manufacturing use cases. Presents and defends the resulting AI design to technical and non-technical audiences. CAPGEMINI ENGINEERING At Capgemini…</description>
     </item>
   </channel>
 </rss>
