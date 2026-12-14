@@ -6,806 +6,806 @@
     <atom:link href="https://omnital.github.io/data/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Nouvelles ressources en traitement automatique des langues (arXiv, HAL, Hugging Face, GitHub, WikiCFP).</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 13 Dec 2026 20:04:08 +0000</lastBuildDate>
-    <item>
-      <title>[Corpus] OpenVoiceOS/tts_vc_MdMv_mwl_dii</title>
-      <link>https://huggingface.co/datasets/OpenVoiceOS/tts_vc_MdMv_mwl_dii</link>
-      <guid isPermaLink="false">hf:datasets:OpenVoiceOS/tts_vc_MdMv_mwl_dii</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>tts_vc_MdMv_mwl_dii: MdMV converted to the Dii voice This is a single-speaker speech dataset for Mirandese. It carries the Dii voice, a female voice. It holds only clips whose source is the own recordings of the native speaker MdMV,…</description>
+    <lastBuildDate>Mon, 14 Dec 2026 18:13:53 +0000</lastBuildDate>
+    <item>
+      <title>[Paper] The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2</title>
+      <link>https://arxiv.org/abs/2612.17348</link>
+      <guid isPermaLink="false">arxiv:2612.17348</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Tool selection asks a model to pick the tool that fits a user request, or to answer that none does. Every request passes through it before any work is done. MetaTool Task2 is a widely used benchmark for that decision. In every released…</description>
     </item>
-    <item>
-      <title>[Model] Helmcode/ALIA-40b-fc-2607-NVFP4</title>
-      <link>https://huggingface.co/Helmcode/ALIA-40b-fc-2607-NVFP4</link>
-      <guid isPermaLink="false">hf:models:Helmcode/ALIA-40b-fc-2607-NVFP4</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+    <item>
+      <title>[Paper] Not All Linguistic Capabilities Degrade Equally Under Quantization</title>
+      <link>https://arxiv.org/abs/2612.17349</link>
+      <guid isPermaLink="false">arxiv:2612.17349</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Low-precision quantization enables efficient LLM deployment, but its effect on distinct linguistic capabilities is poorly characterised: prior evaluations report aggregate metrics (perplexity, task accuracy), obscuring differential…</description>
     </item>
-    <item>
-      <title>[Model] Helmcode/salamandraTA-7b-instruct-NVFP4</title>
-      <link>https://huggingface.co/Helmcode/salamandraTA-7b-instruct-NVFP4</link>
-      <guid isPermaLink="false">hf:models:Helmcode/salamandraTA-7b-instruct-NVFP4</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+    <item>
+      <title>[Paper] DSALT: Sparse Attention with Adaptive Windows and Content-Selected Landmarks</title>
+      <link>https://arxiv.org/abs/2612.17467</link>
+      <guid isPermaLink="false">arxiv:2612.17467</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Softmax attention never assigns an exact zero, so every token mixes with every earlier one and each layer pulls representations toward a common average. We measure this pull with the Dobrushin coefficient $\rho$ of each attention matrix…</description>
     </item>
-    <item>
-      <title>[Model] IsumiAI/Hy-MT3-1.8B-oQ6e</title>
-      <link>https://huggingface.co/IsumiAI/Hy-MT3-1.8B-oQ6e</link>
-      <guid isPermaLink="false">hf:models:IsumiAI/Hy-MT3-1.8B-oQ6e</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+    <item>
+      <title>[Paper] Millrace: Efficient Pipelined Training for Speculative Decoding</title>
+      <link>https://arxiv.org/abs/2612.17468</link>
+      <guid isPermaLink="false">arxiv:2612.17468</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Speculative decoding accelerates large language model inference by using a smaller draft model to propose tokens for the larger model to verify in parallel. Modern drafts learn from the larger model's intermediate features, making their…</description>
     </item>
-    <item>
-      <title>[Model] SECT19N/whisper-small-kurdish</title>
-      <link>https://huggingface.co/SECT19N/whisper-small-kurdish</link>
-      <guid isPermaLink="false">hf:models:SECT19N/whisper-small-kurdish</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+    <item>
+      <title>[Paper] Text-Enhanced Mask Probability Optimization for Long-Horizon Span-to-Span Attribution</title>
+      <link>https://arxiv.org/abs/2612.17469</link>
+      <guid isPermaLink="false">arxiv:2612.17469</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Auditing language models that answer from text far earlier in the sequence requires tracing a generated span to the earlier text it depends on, which may lie in a long prompt or in the response itself, far from the span being explained.…</description>
     </item>
-    <item>
-      <title>[Model] SECT19N/whisper-small-kurdish-lora</title>
-      <link>https://huggingface.co/SECT19N/whisper-small-kurdish-lora</link>
-      <guid isPermaLink="false">hf:models:SECT19N/whisper-small-kurdish-lora</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+    <item>
+      <title>[Paper] FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference</title>
+      <link>https://arxiv.org/abs/2612.17470</link>
+      <guid isPermaLink="false">arxiv:2612.17470</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The key value (KV) cache of a large language model (LLM) dominates memory in long context inference. Eviction methods shrink it by keeping the same number of tokens for every input, although how much an input needs varies widely. We ask…</description>
     </item>
-    <item>
-      <title>[Model] aufklarer/Nemotron-3.5-Transcribe-30B-A4B-MLX-NVFP4</title>
-      <link>https://huggingface.co/aufklarer/Nemotron-3.5-Transcribe-30B-A4B-MLX-NVFP4</link>
-      <guid isPermaLink="false">hf:models:aufklarer/Nemotron-3.5-Transcribe-30B-A4B-MLX-NVFP4</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+    <item>
+      <title>[Paper] Reasoning and learning about injected concepts in language models</title>
+      <link>https://arxiv.org/abs/2612.17471</link>
+      <guid isPermaLink="false">arxiv:2612.17471</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Language models can, on occasion, correctly answer questions about "injected concepts", i.e., steering vectors added to their activations. This capability, however, remains fragile across models and prompts, leaving open how far it…</description>
     </item>
-    <item>
-      <title>[Model] nphearum/PsarAI-Whisper-Turbo-Asia</title>
-      <link>https://huggingface.co/nphearum/PsarAI-Whisper-Turbo-Asia</link>
-      <guid isPermaLink="false">hf:models:nphearum/PsarAI-Whisper-Turbo-Asia</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+    <item>
+      <title>[Paper] Language Models Demand New Computer Science</title>
+      <link>https://arxiv.org/abs/2612.17472</link>
+      <guid isPermaLink="false">arxiv:2612.17472</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The emergence of large language models (LMs) as versatile problem-solving systems marks a paradigm shift comparable to the advent of digital computers. Traditional computer science provides theoretical foundations for understanding…</description>
     </item>
-    <item>
-      <title>[Model] pipit-ai/parakeet-tdt-0.6b-v3-coreml</title>
-      <link>https://huggingface.co/pipit-ai/parakeet-tdt-0.6b-v3-coreml</link>
-      <guid isPermaLink="false">hf:models:pipit-ai/parakeet-tdt-0.6b-v3-coreml</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+    <item>
+      <title>[Paper] BIAS-LL: Understanding Bias in Legal Natural Language Processing</title>
+      <link>https://arxiv.org/abs/2612.17473</link>
+      <guid isPermaLink="false">arxiv:2612.17473</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Bias in legal natural language processing (NLP) can distort factual assessments and reinforce unfair treatment in decisions affecting fundamental rights. Existing reviews of NLP and legal applications have not systematically examined how…</description>
     </item>
-    <item>
-      <title>[Model] pitcany/VibeVoice-ASR</title>
-      <link>https://huggingface.co/pitcany/VibeVoice-ASR</link>
-      <guid isPermaLink="false">hf:models:pitcany/VibeVoice-ASR</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+    <item>
+      <title>[Paper] Selective Tool-Context Calibration for MCP Agents</title>
+      <link>https://arxiv.org/abs/2612.17474</link>
+      <guid isPermaLink="false">arxiv:2612.17474</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Zero-intervention Model Context Protocol deployments expose the full tool pool with original descriptions, but small open-weight LLMs struggle with large distracting pools, and full-pool prompting is costly or infeasible. We study…</description>
     </item>
-    <item>
-      <title>[Model] tuann2k5/job-bi-encoder</title>
-      <link>https://huggingface.co/tuann2k5/job-bi-encoder</link>
-      <guid isPermaLink="false">hf:models:tuann2k5/job-bi-encoder</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+    <item>
+      <title>[Paper] Language Reshapes Experiential Learning in Humans and Machines</title>
+      <link>https://arxiv.org/abs/2612.17475</link>
+      <guid isPermaLink="false">arxiv:2612.17475</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Humans acquire knowledge through two profoundly different routes: explicit instruction through language, and implicit experience accumulated through action. How these sources reconcile to guide decisions is poorly understood. To study…</description>
     </item>
-    <item>
-      <title>[Opportunity] Middle AI/ML Engineer — LLM and Evaluation</title>
-      <link>https://himalayas.app/companies/helpware/jobs/middle-ai-ml-engineer-llm-and-evaluation</link>
-      <guid isPermaLink="false">himalayas:jobs:middle-ai-ml-engineer-llm-and-evaluation</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>himalayas</category>
-      <description>We are building an AI evidence assistant for a US oncology evidence platform used by healthcare practitioners.</description>
+    <item>
+      <title>[Paper] SynthDocQA: Infinite Ground Truth for File-Grounded Enterprise LLM Evaluation</title>
+      <link>https://arxiv.org/abs/2612.17476</link>
+      <guid isPermaLink="false">arxiv:2612.17476</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Static PDF question-answering benchmarks that measure an LLM's capability to understand enterprise documents have a shelf life. Once released, they are memorized, leaked into training data, become stale, and over-fit within a release…</description>
     </item>
-    <item>
-      <title>[Opportunity] 【2026SWE】AIソフトウェアエンジニア</title>
-      <link>https://nlppeople.com/jobs/2026swe-aisohutoueaensinia-chuo</link>
-      <guid isPermaLink="false">nlppeople:2026swe-aisohutoueaensinia-chuo</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, develops, deploys and operates business applications and data solutions that support the group's AI and digital transformation. Integrates existing systems with APIs and data pipelines and implements AI automation across…</description>
+    <item>
+      <title>[Paper] When High Accuracy Misleads: Unequal False-Positive Risk and Bias in AI-Text Detection</title>
+      <link>https://arxiv.org/abs/2612.17477</link>
+      <guid isPermaLink="false">arxiv:2612.17477</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>AI-text detectors are increasingly studied for educational assessment. Of their two errors, one falls on the student: a false positive, where authentic work is marked as AI-generated. Detectors are judged by overall accuracy, which counts…</description>
     </item>
-    <item>
-      <title>[Opportunity] Agentic AI Engineer</title>
-      <link>https://nlppeople.com/jobs/agentic-ai-engineer-bengaluru-campus-31-bengaluru-india</link>
-      <guid isPermaLink="false">nlppeople:agentic-ai-engineer-bengaluru-campus-31-bengaluru-india</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and operates reusable AI-specific platform components such as deployment pipelines, configurations and runbooks. Helps product teams deploy and operate AI solutions consistently and safely. Welcome to Haleon. We’re a…</description>
+    <item>
+      <title>[Paper] A Biomedical Text Corpora Dataset for Interpreting Clinical Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2612.17478</link>
+      <guid isPermaLink="false">arxiv:2612.17478</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Vision-language models (VLMs) are increasingly applied in biomedical imaging. However, their opaque internal representations hinder transparency and interpretability in clinical contexts. Recent explainable AI techniques, such as TextSpan…</description>
     </item>
-    <item>
-      <title>[Opportunity] Agentic AI Engineer</title>
-      <link>https://nlppeople.com/jobs/agentic-ai-engineer-bengaluru-campus-31-india</link>
-      <guid isPermaLink="false">nlppeople:agentic-ai-engineer-bengaluru-campus-31-india</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and operates reusable AI-specific platform components such as deployment pipelines, configurations and runbooks. Helps product teams deploy and operate AI solutions consistently and safely. Welcome to Haleon. We’re a…</description>
+    <item>
+      <title>[Paper] On-Device Adaptation of Whisper to East African Accented English for an Offline Personal Assistant</title>
+      <link>https://arxiv.org/abs/2612.17480</link>
+      <guid isPermaLink="false">arxiv:2612.17480</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Speech recognisers trained mostly on Western English make many errors on East African accented English, and offline phone assistants cannot fix this with larger models. We adapt English-only Whisper tiny, base and small models in two…</description>
     </item>
-    <item>
-      <title>[Opportunity] AI Engineer</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-amersfoort</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-amersfoort</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and develops AI solutions, mainly in production, from experiment to product. Works closely with development teams and non-technical client stakeholders. Over de rol Ben jij technisch sterk, communicatief vaardig en…</description>
+    <item>
+      <title>[Paper] SEISMOS: A Statistical Signal Detection Framework for Semantic Chunking</title>
+      <link>https://arxiv.org/abs/2612.17483</link>
+      <guid isPermaLink="false">arxiv:2612.17483</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Chunking is a hidden bottleneck in dense retrieval and retrieval-augmented generation (RAG): it determines the units that can be indexed, retrieved, and used as evidence. Yet most systems still segment documents with fixed token windows…</description>
     </item>
-    <item>
-      <title>[Opportunity] AI Engineer Intern</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-intern-bellevue-2</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-intern-bellevue-2</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: The intern researches and develops AI algorithms for medical signal and image processing, building prototypes and evaluating models with the R&amp;D team. ### Description Who we are? United Imaging is a leading global medical device…</description>
+    <item>
+      <title>[Paper] What Is Language? An Algebraic Approach to Its Geometry</title>
+      <link>https://arxiv.org/abs/2612.17492</link>
+      <guid isPermaLink="false">arxiv:2612.17492</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>We introduce the foundations for a formal theory of language organized in two parts: a geometry of possible languages and the principles of optimization, within the constraints of that geometry, through which particular languages are…</description>
     </item>
-    <item>
-      <title>[Opportunity] AI Engineer</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-morrisville</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-morrisville</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds, releases, and operates AI solutions across the company, turning business needs into secure, reliable, and cost-effective systems. Also maintains shared tools, integrations, and data foundations so future AI solutions can…</description>
+    <item>
+      <title>[Paper] DAG-KBQA: Generating and Retrieving Logical Forms for Knowledge Base Question Answering via Directed Acyclic Graph Topology</title>
+      <link>https://arxiv.org/abs/2612.17493</link>
+      <guid isPermaLink="false">arxiv:2612.17493</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Knowledge Base Question Answering (KBQA) increasingly relies on Large Language Models (LLMs) to generate executable logical forms (LFs), yet existing semantic parsing pipelines still treat LFs largely as flat token sequences and retrieve…</description>
     </item>
-    <item>
-      <title>[Opportunity] AI Engineer</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-rotterdam-4</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-rotterdam-4</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds AI-powered features and proof of concepts for TreeHouse's rental and CRM products, translating new AI technologies into concrete opportunities. Works across engineering, product and business teams to drive AI adoption. Bij…</description>
+    <item>
+      <title>[Paper] Accelerating Learned Sparse Attention via Low-bit Indexing with Grouped Execution and Refinement</title>
+      <link>https://arxiv.org/abs/2612.17562</link>
+      <guid isPermaLink="false">arxiv:2612.17562</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Sparse attention limits attention computation to selected tokens, but its indexer can still require an expensive search over the full prefix. We present \textsc{LIGER}, an indexer that targets the distinct bottlenecks of prefill and…</description>
     </item>
-    <item>
-      <title>[Opportunity] AI Engineer</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-us-12</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-us-12</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and improves trusted production artificial intelligence solutions for clients, guiding them from needs through adoption. Leads technical discussions and collaborates with cross-functional teams to deliver business value.…</description>
+    <item>
+      <title>[Paper] SMSPsych: Automated Multi-Label Mapping of Psychological Techniques and Factors in SMS Texts</title>
+      <link>https://arxiv.org/abs/2612.17579</link>
+      <guid isPermaLink="false">arxiv:2612.17579</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Smishing (SMS phishing) is a growing fraudulent threat that relies more on exploiting users' cognitive vulnerabilities rather than technical vulnerabilities. However, most existing defenses tackle this problem as binary classifiers…</description>
     </item>
-    <item>
-      <title>[Opportunity] AI Software Engineer</title>
-      <link>https://nlppeople.com/jobs/ai-software-engineer-sandy</link>
-      <guid isPermaLink="false">nlppeople:ai-software-engineer-sandy</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and ships software while applying AI coding tools, LLM knowledge, and prompt engineering to improve development speed and output quality. At NiCE, we don’t limit our challenges. We challenge our limits. Always.…</description>
+    <item>
+      <title>[Paper] Transformer-in-Paper and The Next Word Lab: An open hands-on resource for language-model literacy</title>
+      <link>https://arxiv.org/abs/2612.17593</link>
+      <guid isPermaLink="false">arxiv:2612.17593</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Language-model interfaces reveal little about how text predictions are computed or how training differs from inference. We developed Transformer-in-Paper and The Next Word Lab, an open-source educational resource connecting manual…</description>
     </item>
-    <item>
-      <title>[Opportunity] AI stage</title>
-      <link>https://nlppeople.com/jobs/ai-stage-amsterdam</link>
-      <guid isPermaLink="false">nlppeople:ai-stage-amsterdam</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports AI-driven social media campaigns by working with social media APIs, AI tools and data analysis. Helps develop automated content creation tools and forecasts trending topics. Social media is een onuitputtelijke bron van…</description>
+    <item>
+      <title>[Paper] EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations</title>
+      <link>https://arxiv.org/abs/2612.17597</link>
+      <guid isPermaLink="false">arxiv:2612.17597</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts. This efficiency comes from fast prefill-based option scoring instead of slow generation, but the scoring…</description>
     </item>
-    <item>
-      <title>[Opportunity] AIエンジニア</title>
-      <link>https://nlppeople.com/jobs/aiensinia-kobe</link>
-      <guid isPermaLink="false">nlppeople:aiensinia-kobe</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, develops, and maintains robot and IoT systems from planning through product development, including CAD design and technical research. ーーーーーーーーーー ■ 仕事内容 ーーーーーーーーーー ロボットやIoT商材の企画段階から仕入れ先や技術提携先の開拓、基礎研究・製品開発まで携わっていただきます。…</description>
+    <item>
+      <title>[Paper] Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?</title>
+      <link>https://arxiv.org/abs/2612.17605</link>
+      <guid isPermaLink="false">arxiv:2612.17605</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Physics advances through two complementary pillars: theory and experiment. Existing efforts to evaluate large language model (LLM) agents for physical law discovery largely focus on the theoretical pillar, where agents solve textbook…</description>
     </item>
-    <item>
-      <title>[Opportunity] AIエンジニア</title>
-      <link>https://nlppeople.com/jobs/aiensinia-uruma</link>
-      <guid isPermaLink="false">nlppeople:aiensinia-uruma</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Plans and produces web content such as blogs and columns using AI tools, from trend research and prompt writing through to analyzing performance data. ーーーーーーーーーー ■ 仕事内容 ーーーーーーーーーー…</description>
+    <item>
+      <title>[Paper] Learning How to Ask: Closing the User Information Gap through Multi-Turn Interactions</title>
+      <link>https://arxiv.org/abs/2612.17625</link>
+      <guid isPermaLink="false">arxiv:2612.17625</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Personalization methods often assume access to profiles or interaction histories for known users. We investigate how effectively task-relevant information can be extracted from new users via interaction. Typically, the strength of such…</description>
     </item>
-    <item>
-      <title>[Opportunity] AI機械学習エンジニア</title>
-      <link>https://nlppeople.com/jobs/aiji-jie-xue-xi-ensinia-chiyoda</link>
-      <guid isPermaLink="false">nlppeople:aiji-jie-xue-xi-ensinia-chiyoda</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds machine learning and predictive models using deep learning and generative AI to solve customer problems and improve business efficiency. Also develops Python-based solutions and cloud server environments for training.…</description>
+    <item>
+      <title>[Paper] Luxical 2.0: Upgraded Lexical-Dense Embeddings</title>
+      <link>https://arxiv.org/abs/2612.17639</link>
+      <guid isPermaLink="false">arxiv:2612.17639</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The release of Luxical introduced general-purpose lexical-dense text embedding models lightweight enough to run on commodity CPUs. Luxical showed that the flexibility of pretrained embeddings can be paired with the speed of lexical…</description>
     </item>
-    <item>
-      <title>[Opportunity] Applied AI Engineer</title>
-      <link>https://nlppeople.com/jobs/applied-ai-engineer-columbus</link>
-      <guid isPermaLink="false">nlppeople:applied-ai-engineer-columbus</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, develops, and supports secure, production-ready AI solutions, including applications, agents, and workflow automation. Establishes reusable architectures and engineering practices while providing technical leadership and…</description>
+    <item>
+      <title>[Paper] How Widespread Is Accent-Language Confusion in MMS-LID? A Broad Sweep Across African Accents in AfriSpeech-200</title>
+      <link>https://arxiv.org/abs/2612.17648</link>
+      <guid isPermaLink="false">arxiv:2612.17648</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Language identification (LID) models often label accented speech as the speaker's native language instead of the language spoken. We measure how common this is for facebook/mms-lid-4017 on every clip of 39 accents of English in…</description>
     </item>
-    <item>
-      <title>[Opportunity] Applied AI Engineer</title>
-      <link>https://nlppeople.com/jobs/applied-ai-engineer-paris-4</link>
-      <guid isPermaLink="false">nlppeople:applied-ai-engineer-paris-4</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds real-time voice experiences and integrations for Gradium's Text-to-Speech engine, supporting customers and shipping open-sourced demos on top of each integration. About Gradium Gradium is a voice AI company building the…</description>
+    <item>
+      <title>[Paper] Relevance Is Not Admissibility: When Does Source Conditioning Help Web Fact Verification?</title>
+      <link>https://arxiv.org/abs/2612.17649</link>
+      <guid isPermaLink="false">arxiv:2612.17649</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Web retrieval ranks evidence by relevance, whereas fact verification must decide whether retrieved evidence is adequate for adjudicating a claim. We study this post-retrieval gap with Provenance-Aware Fact Checking (PA-FC), a…</description>
     </item>
-    <item>
-      <title>[Opportunity] Applied Scientist, Amazon Agentic WorkSpaces</title>
-      <link>https://nlppeople.com/jobs/applied-scientist-amazon-agentic-workspaces-seattle</link>
-      <guid isPermaLink="false">nlppeople:applied-scientist-amazon-agentic-workspaces-seattle</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and deploys machine learning models to govern WorkSpaces for Agents, working with scientists and engineers to deliver scalable, automated ML solutions. We are seeking an Applied Scientist to build solutions for…</description>
+    <item>
+      <title>[Paper] From Patient Journeys to Medical Evidence Graphs - Optimizing Clinical Question Answering with Structured Memory</title>
+      <link>https://arxiv.org/abs/2612.17673</link>
+      <guid isPermaLink="false">arxiv:2612.17673</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Medical research often requires reconstructing a patient's journey from unstructured clinical notes. The evidence is scattered across many notes, and it must be connected across diagnoses, treatments, and outcomes. Previous work like…</description>
     </item>
-    <item>
-      <title>[Opportunity] AWS DE</title>
-      <link>https://nlppeople.com/jobs/aws-de-gurgaon</link>
-      <guid isPermaLink="false">nlppeople:aws-de-gurgaon</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds GenAI solutions using LLMs, RAG, and LangChain, designing autonomous agents that plan tasks and invoke tools. Deploys and optimizes these models on cloud platforms and integrates them into enterprise applications. Job…</description>
+    <item>
+      <title>[Paper] Depth Without Composition: Why Pretrained Looped Language Models Fail Latent Two-Hop Reasoning</title>
+      <link>https://arxiv.org/abs/2612.17704</link>
+      <guid isPermaLink="false">arxiv:2612.17704</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Dense language models frequently store two related atomic facts yet fail to combine them within a single forward pass, a discrepancy termed the compositionality gap. A prominent mechanistic hypothesis attributes this failure to…</description>
     </item>
-    <item>
-      <title>[Opportunity] Chief Scientist, Ads and Recommendation</title>
-      <link>https://nlppeople.com/jobs/chief-scientist-ads-and-recommendation-mountain-view</link>
-      <guid isPermaLink="false">nlppeople:chief-scientist-ads-and-recommendation-mountain-view</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads the ads and recommendation science team while staying hands-on in algorithm design and model reviews. Builds intent-driven local advertising and recommendation systems that connect user intent, content, and local…</description>
+    <item>
+      <title>[Paper] Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures</title>
+      <link>https://arxiv.org/abs/2612.17771</link>
+      <guid isPermaLink="false">arxiv:2612.17771</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large language models (LLMs) are deployed worldwide and interact with users from diverse cultural contexts. Prior work has measured cultural alignment using survey-based frameworks such as the World Values Survey (WVS), showing that LLM…</description>
     </item>
-    <item>
-      <title>[Opportunity] Doktorand Physical AI in der Wertschöpfungskette: Entwicklung eines AI-Entscheidungsmodells (w/m/x)</title>
-      <link>https://nlppeople.com/jobs/doktorand-physical-ai-in-der-wertschopfungskette-entwicklung-eines-ai-entscheidungsmodells-w-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:doktorand-physical-ai-in-der-wertschopfungskette-entwicklung-eines-ai-entscheidungsmodells-w-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports research on Physical AI for automated manufacturing by developing AI decision frameworks, production benchmarks and cost-oriented AI evaluation methods. ### Stellenbeschreibung Als Doktorand:in in unserem Team bei der…</description>
+    <item>
+      <title>[Paper] The Semantic Structure of Frame-Based Embedding Spaces</title>
+      <link>https://arxiv.org/abs/2612.17773</link>
+      <guid isPermaLink="false">arxiv:2612.17773</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Distributional semantic models typically represent lexical meaning through co-occurrence with other lexical items. In this study, we explore an alternative definition of distributional context based on semantic frames, constructing…</description>
     </item>
-    <item>
-      <title>[Opportunity] Generative AI Engineer</title>
-      <link>https://nlppeople.com/jobs/generative-ai-engineer-amsterdam</link>
-      <guid isPermaLink="false">nlppeople:generative-ai-engineer-amsterdam</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and builds Generative AI solutions that turn complex business questions into practical, reliable applications. Works with large language models, RAG and AI agents while evaluating architecture, retrieval and model choice.…</description>
+    <item>
+      <title>[Paper] Slot-Filling Machines? Type frequency and distributional skewness condition learning of abstract slots in English NPN constructions</title>
+      <link>https://arxiv.org/abs/2612.17869</link>
+      <guid isPermaLink="false">arxiv:2612.17869</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Slot-filling constructions, in which a fixed frame surrounds a variable slot or slots, are commonly found across the world's languages. For example, in English Noun-Preposition-Noun (NPN) constructions, two copies of a noun are connected…</description>
     </item>
-    <item>
-      <title>[Opportunity] プロダクト／AIエンジニア（業務委託）</title>
-      <link>https://nlppeople.com/jobs/hurotakuto-aiensinia-ye-wu-wei-tuo-hururimoto</link>
-      <guid isPermaLink="false">nlppeople:hurotakuto-aiensinia-ye-wu-wei-tuo-hururimoto</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and builds recommendation, career data, and AI agent systems for a job-matching app. Works remotely on a contract basis with a client company. 仕事概要 【募集の背景】 転職エージェントを、会社ではなく担当者で選べるアプリ「Turning」を、2026年11月に App Store と Google…</description>
+    <item>
+      <title>[Paper] HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents</title>
+      <link>https://arxiv.org/abs/2612.17878</link>
+      <guid isPermaLink="false">arxiv:2612.17878</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Self-training improves a language agent by fine-tuning it on its own trajectories. Questions that the agent fails to solve provide no verified trajectories for self-training. Existing methods obtain verified trajectories for these…</description>
     </item>
-    <item>
-      <title>[Opportunity] Inference Engineer</title>
-      <link>https://nlppeople.com/jobs/inference-engineer-paris</link>
-      <guid isPermaLink="false">nlppeople:inference-engineer-paris</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and optimizes the serving stack for voice AI models, covering GPU kernels, quantization, and production deployment to keep latency low under load. About Gradium Gradium is a frontier voice AI company on a mission to…</description>
+    <item>
+      <title>[Paper] Benchmarking Chinese Database Question Answering from Source Discovery to Final Answers</title>
+      <link>https://arxiv.org/abs/2612.17886</link>
+      <guid isPermaLink="false">arxiv:2612.17886</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Database question answering lets users analyze structured data in natural language. A system must find the relevant data, perform the analysis, and report what the evidence supports. We introduce the Chinese Database Question Answering…</description>
     </item>
-    <item>
-      <title>[Opportunity] Intern AI and Machine Learning at Rolls-Royce Motor Cars (f/m/x)</title>
-      <link>https://nlppeople.com/jobs/intern-ai-and-machine-learning-at-rolls-royce-motor-cars-f-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:intern-ai-and-machine-learning-at-rolls-royce-motor-cars-f-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the design, training and evaluation of AI and machine learning models, including Agentic AI use cases, within an analytics and AI team. Contributes to end-to-end AI solutions and communicates findings to stakeholders.…</description>
+    <item>
+      <title>[Paper] ECS: Error-Clustered Steering for Post-Training Correction of Language Models</title>
+      <link>https://arxiv.org/abs/2612.17915</link>
+      <guid isPermaLink="false">arxiv:2612.17915</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Parameter-efficient fine-tuning (PEFT) adapts language models to downstream tasks at low cost, yet PEFT-adapted models can still retain systematic residual errors. Existing activation-steering methods often rely on a single global…</description>
     </item>
-    <item>
-      <title>[Opportunity] Intern AI-Based Context Engineering (f/m/x)</title>
-      <link>https://nlppeople.com/jobs/intern-ai-based-context-engineering-f-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:intern-ai-based-context-engineering-f-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the research team in building and optimizing an AI-based memory management system for a personal assistant. Helps extend vehicle signal interpretation, tailor conversational experiences, and design agentic systems. ###…</description>
+    <item>
+      <title>[Paper] Removing Position Bias in Decision Models</title>
+      <link>https://arxiv.org/abs/2612.17970</link>
+      <guid isPermaLink="false">arxiv:2612.17970</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Decision models return a probability for each option in one forward pass, which makes them cheap judges and classifiers. On the 600 multiple-choice questions in the test split of the typed-decisions benchmark, cyclic shifts of the options…</description>
     </item>
-    <item>
-      <title>[Opportunity] Intern Automatic Research Agents in Vehicle Development (f/m/x)</title>
-      <link>https://nlppeople.com/jobs/intern-automatic-research-agents-in-vehicle-development-f-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:intern-automatic-research-agents-in-vehicle-development-f-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the evaluation, training, and deployment of machine learning models and AI agents for vehicle development. Explores how AI-based methods can address different requirements in automotive engineering. ### Job Description…</description>
+    <item>
+      <title>[Paper] Learning to Revise When Updates Arrive Mid-Reasoning</title>
+      <link>https://arxiv.org/abs/2612.17973</link>
+      <guid isPermaLink="false">arxiv:2612.17973</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Users often update the details of a request while a model is in the middle of producing a reasoning trace to solve it. An update can invalidate parts of the reasoning the model has already done, requiring it to reflect what has changed…</description>
     </item>
-    <item>
-      <title>[Opportunity] Intern Embodied AI and Robot Learning (f/m/x)</title>
-      <link>https://nlppeople.com/jobs/intern-embodied-ai-and-robot-learning-f-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:intern-embodied-ai-and-robot-learning-f-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports applied research in embodied AI and robot learning for industrial assembly, including learning-based manipulation approaches, policy adaptation and evaluation in simulation and on hardware. ### Job Description Embodied…</description>
+    <item>
+      <title>[Paper] Logits Don't Lie: Simple Supervision Rapidly Calibrates Reasoning Models</title>
+      <link>https://arxiv.org/abs/2612.18000</link>
+      <guid isPermaLink="false">arxiv:2612.18000</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Despite great advances in the reasoning capabilities of large language models (LLMs), even highly accurate models can give confidently wrong answers, making them unreliable for consequential decision-making. State-of-the-art approaches to…</description>
     </item>
-    <item>
-      <title>[Opportunity] Intern Generative AI for Vehicle Design (f/m/x)</title>
-      <link>https://nlppeople.com/jobs/intern-generative-ai-for-vehicle-design-f-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:intern-generative-ai-for-vehicle-design-f-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports research on 3D generative models for vehicle design, including post-training pipelines, data-efficient conditioning, and Vision-Language Model evaluation within an interdisciplinary team. ### Job Description Our team at…</description>
+    <item>
+      <title>[Paper] Self-Awareness in Frontier Language Models</title>
+      <link>https://arxiv.org/abs/2612.18003</link>
+      <guid isPermaLink="false">arxiv:2612.18003</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its behavior. Prior work has studied self-prediction on a limited amount of individual tasks using fixed datasets, limiting…</description>
     </item>
-    <item>
-      <title>[Opportunity] Intern Machine Learning for CAD Understanding and Engineering AI (w/m/x)</title>
-      <link>https://nlppeople.com/jobs/intern-machine-learning-for-cad-understanding-and-engineering-ai-w-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:intern-machine-learning-for-cad-understanding-and-engineering-ai-w-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the development and evaluation of machine learning models for CAD understanding and engineering applications. Works with CAD and engineering data to explore AI-based methods that support engineering workflows. ### Job…</description>
+    <item>
+      <title>[Paper] PivotDraft: Redrafting Beyond the First Tree in Speculative Decoding</title>
+      <link>https://arxiv.org/abs/2612.18073</link>
+      <guid isPermaLink="false">arxiv:2612.18073</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Under a fixed verification budget, tree-based speculative decoding trades branching width against path depth, limiting the target model to one bonus token once verification reaches a leaf. Previewing a draft tree with an intermediate…</description>
     </item>
-    <item>
-      <title>[Opportunity] Internship in Industry AI Fine-Tuning LoRA Adapters and Embedding Models (f/m/x)</title>
-      <link>https://nlppeople.com/jobs/internship-in-industry-ai-fine-tuning-lora-adapters-and-embedding-models-f-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:internship-in-industry-ai-fine-tuning-lora-adapters-and-embedding-models-f-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the analysis of quality management data and the preparation of training and evaluation datasets. Contributes to fine-tuning experiments with LoRA adapters and embedding models for industrial tasks. ### Job Description…</description>
+    <item>
+      <title>[Paper] CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications</title>
+      <link>https://arxiv.org/abs/2612.18082</link>
+      <guid isPermaLink="false">arxiv:2612.18082</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim to provide a research infrastructure for finding the scaling laws of agents, which we hypothesize emerge from scaling the number…</description>
     </item>
-    <item>
-      <title>[Opportunity] Machine Learning Engineer - Agentic AI</title>
-      <link>https://nlppeople.com/jobs/machine-learning-engineer-agentic-ai-san-jose</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-engineer-agentic-ai-san-jose</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds agentic AI systems that propose and verify autonomous driving software fixes, including LLM training and recursive self-improvement loops. Works with cross-functional teams to move prototypes into production onboard…</description>
+    <item>
+      <title>[Paper] Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids</title>
+      <link>https://arxiv.org/abs/2612.18111</link>
+      <guid isPermaLink="false">arxiv:2612.18111</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Hybrid language models interleave linear-attention or state-space layers with a few softmax-attention layers. Because the recurrent layers encode token order, hybrids pretrained from scratch can drop positional encodings, but the cheap…</description>
     </item>
-    <item>
-      <title>[Opportunity] Machine Learning Engineer - Applied / Product (Lead / Staff+)</title>
-      <link>https://nlppeople.com/jobs/machine-learning-engineer-applied-product-lead-staff-new-york</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-engineer-applied-product-lead-staff-new-york</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads application problem definition, modeling, and architecture for ML-powered products, guiding engineers and setting technology strategy. Builds 0-to-1 systems and collaborates closely with commercial teams. Yobi is a rapidly…</description>
+    <item>
+      <title>[Paper] Proof-Carrying Claims: Claim-Level Verification for LLM Data Statements</title>
+      <link>https://arxiv.org/abs/2612.18116</link>
+      <guid isPermaLink="false">arxiv:2612.18116</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>When a language model answers a question from official statistics, a wrong figure in the answer can mislead its reader. Proof-Carrying Numbers (PCN) addresses this by verifying each number shown against an authoritative record. However, a…</description>
     </item>
-    <item>
-      <title>[Opportunity] Machine Learning Engineer, Baseball Systems</title>
-      <link>https://nlppeople.com/jobs/machine-learning-engineer-baseball-systems-usa</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-engineer-baseball-systems-usa</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and maintains production machine learning pipelines, services, and infrastructure that make model outputs reliable and accessible for baseball operations decisions. Our Vision To become baseball’s highest-performing…</description>
+    <item>
+      <title>[Paper] Multi-Candidate Verbalization as a Reactive Measurement Instrument: Taxonomy, Reconciliation, and Bounds under Homogenization and Knowledge Collapse</title>
+      <link>https://arxiv.org/abs/2612.18153</link>
+      <guid isPermaLink="false">arxiv:2612.18153</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Post-training alignment reduces per-prompt output diversity and concentrates generations on canonical modes, while tightening cross-document information-density dispersion even as pretraining drives within-text uniformity; separately,…</description>
     </item>
-    <item>
-      <title>[Opportunity] Machine Learning Engineer L2</title>
-      <link>https://nlppeople.com/jobs/machine-learning-engineer-l2-remote-us</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-engineer-l2-remote-us</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds foundational AI/ML capabilities and platform tooling for intelligent engagement experiences. Designs and maintains production ML systems, manages LLM workloads, and ensures rigorous offline and online evaluation. Who we…</description>
+    <item>
+      <title>[Paper] ADMIT: Support-Gated Memory-Write Admission for Document QA Agents</title>
+      <link>https://arxiv.org/abs/2612.18217</link>
+      <guid isPermaLink="false">arxiv:2612.18217</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Document QA agents may reuse unverified intermediate answers in later retrieval and synthesis before checking the final answer. We formalize evidence-based storage decisions as Evidence-Constrained Memory Admission (ECMA) and propose…</description>
     </item>
-    <item>
-      <title>[Opportunity] Machine Learning Engineer</title>
-      <link>https://nlppeople.com/jobs/machine-learning-engineer-melbourne</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-engineer-melbourne</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Owns AI features such as search, retrieval and copilots, taking them from prototype through deployment and ongoing operation. Builds the APIs, data pipelines and infrastructure that support these features. Machine Learning…</description>
+    <item>
+      <title>[Paper] CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information</title>
+      <link>https://arxiv.org/abs/2612.18226</link>
+      <guid isPermaLink="false">arxiv:2612.18226</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>World models help large language model agents anticipate action outcomes, but are mostly trained to reproduce the real next observation. When guiding agent decisions, however, such exact predictions waste world-model capacity on…</description>
     </item>
-    <item>
-      <title>[Opportunity] Machine Learning Engineer</title>
-      <link>https://nlppeople.com/jobs/machine-learning-engineer-vienna</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-engineer-vienna</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops, optimizes, and deploys machine learning models for audio and multimodal applications running on edge devices. Works with DSP and embedded systems to turn research algorithms into efficient, production-ready code.…</description>
+    <item>
+      <title>[Paper] Personalising language embeddings reveals structured individual differences in how humans represent meaning</title>
+      <link>https://arxiv.org/abs/2612.18258</link>
+      <guid isPermaLink="false">arxiv:2612.18258</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>People differ in the meanings they associate with words, but how these differences are organised across concepts remains unclear. Here we tested whether individual semantic judgements reveal stable, generalisable structure and whether…</description>
     </item>
-    <item>
-      <title>[Opportunity] Manager, Applied AI Engineer Specialists</title>
-      <link>https://nlppeople.com/jobs/manager-applied-ai-engineer-specialists-london</link>
-      <guid isPermaLink="false">nlppeople:manager-applied-ai-engineer-specialists-london</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads the Applied AI engineering team in EMEA, coaching engineers and driving hands-on technical engagements with enterprise customers on agentic AI systems. About Anthropic Anthropic’s mission is to create reliable,…</description>
+    <item>
+      <title>[Paper] Routers Route Routers: Your MoE's Internal Router Is Secretly an External LLM Router</title>
+      <link>https://arxiv.org/abs/2612.18311</link>
+      <guid isPermaLink="false">arxiv:2612.18311</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Model routing selects a model from a pool of candidates for each query to balance answer quality and inference cost. Current routers rely on training-free priors from pretrained models (e.g., text embeddings) or predictors trained on…</description>
     </item>
-    <item>
-      <title>[Opportunity] Master Thesis Quantum Generative Modelling</title>
-      <link>https://nlppeople.com/jobs/master-thesis-quantum-generative-modelling-munich</link>
-      <guid isPermaLink="false">nlppeople:master-thesis-quantum-generative-modelling-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports research projects applying generative models and quantum algorithms to quantum chemistry challenges as part of a university-supervised master's thesis. ### Job Description Our team at the BMW Group explores innovative…</description>
+    <item>
+      <title>[Paper] Adaptive-TIR: Mitigating Tool Overuse in Tool-Integrated Reasoning through Latent Knowledge Probing</title>
+      <link>https://arxiv.org/abs/2612.18312</link>
+      <guid isPermaLink="false">arxiv:2612.18312</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Tool-integrated reasoning (TIR) augments language models with retrieval and computation, but models often use tools even when their parametric knowledge is sufficient, increasing cost and sometimes coinciding with correct-to-incorrect…</description>
     </item>
-    <item>
-      <title>[Opportunity] Masterand Benchmark-Methodik für AI Mechanical Engineering (w/m/x)</title>
-      <link>https://nlppeople.com/jobs/masterand-benchmark-methodik-fur-ai-mechanical-engineering-w-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:masterand-benchmark-methodik-fur-ai-mechanical-engineering-w-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops a scientifically grounded benchmark methodology that allows AI-based solutions in mechanical engineering to be compared and reproduced. Works closely with mechanical engineers and AI specialists across the solution…</description>
+    <item>
+      <title>[Paper] EventBound-Lit: What Do Narrative Transition Scores Measure?</title>
+      <link>https://arxiv.org/abs/2612.18339</link>
+      <guid isPermaLink="false">arxiv:2612.18339</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Prior work links language-model (LM) surprise signals to human event segmentation of narratives, often as evidence that LMs track narrative structure. We ask what such scores measure. EventBound-Lit derives typed labels for 1,301 sentence…</description>
     </item>
-    <item>
-      <title>[Opportunity] Medior/Senior AI Engineer (dutch speaking)</title>
-      <link>https://nlppeople.com/jobs/medior-senior-ai-engineer-dutch-speaking-rotterdam</link>
-      <guid isPermaLink="false">nlppeople:medior-senior-ai-engineer-dutch-speaking-rotterdam</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and integrates AI applications on language models, agents and workflows, spanning front-end features, databases and APIs. Works in a scrum team with designers and developers to deliver reliable AI products. Bij Humanoids…</description>
+    <item>
+      <title>[Paper] DADR: Dependence-Aware Drafting and Revision for Sampling Text from Masked Diffusion Language Models</title>
+      <link>https://arxiv.org/abs/2612.18366</link>
+      <guid isPermaLink="false">arxiv:2612.18366</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Masked diffusion language models write in parallel: each forward pass predicts every masked position, and the decoder chooses which predictions to commit. Positions committed in the same pass are sampled independently, so this choice…</description>
     </item>
-    <item>
-      <title>[Opportunity] ML Infrastructure Engineer, Data Pipeline (All Levels)</title>
-      <link>https://nlppeople.com/jobs/ml-infrastructure-engineer-data-pipeline-all-levels-palo-alto</link>
-      <guid isPermaLink="false">nlppeople:ml-infrastructure-engineer-data-pipeline-all-levels-palo-alto</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and builds the distributed execution, storage, lineage and observability layers that turn raw autonomous driving fleet recordings into training-ready datasets. Role Summary Rivian Autonomy is scaling the data pipeline…</description>
+    <item>
+      <title>[Paper] Calibrating the weight of normal and abnormal findings in radiology report evaluation</title>
+      <link>https://arxiv.org/abs/2612.18376</link>
+      <guid isPermaLink="false">arxiv:2612.18376</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Automated metrics often weight normal and abnormal findings equally when evaluating generated radiology reports, although omitted or hallucinated abnormalities matter more clinically. Building on the GREEN metric, we introduce OCHRE,…</description>
     </item>
-    <item>
-      <title>[Opportunity] PhD Efficient End to End Models for Automated Driving (f/m/x)</title>
-      <link>https://nlppeople.com/jobs/phd-efficient-end-to-end-models-for-automated-driving-f-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:phd-efficient-end-to-end-models-for-automated-driving-f-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Conducts research on pruning, quantization and architecture-level efficiency methods for end-to-end automated driving models. Evaluates compressed models on embedded automotive platforms and measures their impact on closed-loop…</description>
+    <item>
+      <title>[Paper] How Does Context Reach the Decision? A Mechanistic Analysis of LLM-based Entity Disambiguation</title>
+      <link>https://arxiv.org/abs/2612.18440</link>
+      <guid isPermaLink="false">arxiv:2612.18440</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>LLM rerankers are the state of the art for entity disambiguation (ED), but how they weigh a mention's context against prior knowledge of which entity a name usually denotes is unknown. Using causal interventions on pointwise LLM…</description>
     </item>
-    <item>
-      <title>[Opportunity] Post-Doc: Agentic AI for Self-Driving Labs in Materials Science</title>
-      <link>https://nlppeople.com/jobs/post-doc-agentic-ai-for-self-driving-labs-in-materials-science-geesthacht</link>
-      <guid isPermaLink="false">nlppeople:post-doc-agentic-ai-for-self-driving-labs-in-materials-science-geesthacht</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds AI agents that plan, execute and evaluate experiments on robotic testing platforms for materials science. Works alongside experimental researchers to turn their questions into autonomous workflows. Post-Doc: Agentic AI for…</description>
+    <item>
+      <title>[Paper] FIND: Boosting Gloss-Free Sign Language Translation with Fine-Grained Action Descriptions</title>
+      <link>https://arxiv.org/abs/2612.18503</link>
+      <guid isPermaLink="false">arxiv:2612.18503</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Accurate sign language translation (SLT) relies on a precise understanding of sign actions. While gloss-based supervision has demonstrated empirical gains in SLT performance, its costly expert annotation and reliance on language-specific…</description>
     </item>
-    <item>
-      <title>[Opportunity] Postdoctoral Fellow, Machine Learning Force Fields</title>
-      <link>https://nlppeople.com/jobs/postdoctoral-fellow-machine-learning-force-fields-new-york</link>
-      <guid isPermaLink="false">nlppeople:postdoctoral-fellow-machine-learning-force-fields-new-york</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops machine learning force fields trained on large datasets from quantum chemical calculations to support materials science applications. Works within an interdisciplinary team to extend the accuracy and generalization of…</description>
+    <item>
+      <title>[Paper] Less Effort, More Gains: Back-Briefing for Efficient Human-AI Collaboration</title>
+      <link>https://arxiv.org/abs/2612.18539</link>
+      <guid isPermaLink="false">arxiv:2612.18539</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>With the development of LLMs, human-AI collaboration has become ubiquitous, now predominantly occurring through text-based chat interfaces. However, because AI interaction dynamics differ fundamentally from human communication, optimal…</description>
     </item>
-    <item>
-      <title>[Opportunity] Praktikant Digitalisierung und Agentic AI in der Produktion (w/m/x)</title>
-      <link>https://nlppeople.com/jobs/praktikant-digitalisierung-und-agentic-ai-in-der-produktion-w-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:praktikant-digitalisierung-und-agentic-ai-in-der-produktion-w-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the digitalization team at the Munich plant by analyzing digitalization potential, defining requirements, and developing AI-agent-based process automation that moves into series production. ### Stellenbeschreibung Unser…</description>
+    <item>
+      <title>[Paper] A Galois-Inspired Box Geometry for Ordered Semantic Relation</title>
+      <link>https://arxiv.org/abs/2612.18548</link>
+      <guid isPermaLink="false">arxiv:2612.18548</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>We present a framework for learning approximate Galois connections between natural language and a complete lattice of axis-aligned boxes. The abstraction function $\alpha_\theta$ maps sentences to boxes where containment models entailment…</description>
     </item>
-    <item>
-      <title>[Opportunity] Praktikant Entwicklung von KI-Assistenten für die Konstruktion (w/m/x)</title>
-      <link>https://nlppeople.com/jobs/praktikant-entwicklung-von-ki-assistenten-fur-die-konstruktion-w-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:praktikant-entwicklung-von-ki-assistenten-fur-die-konstruktion-w-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the development and testing of AI applications for vehicle design with CATIA V5, including prototypes and analysis of recurring design tasks. ### Stellenbeschreibung Unser Team bei der BMW Group verbindet…</description>
+    <item>
+      <title>[Paper] When Safety and Task Accuracy Diverge in Language Models with Circuit Breakers</title>
+      <link>https://arxiv.org/abs/2612.18568</link>
+      <guid isPermaLink="false">arxiv:2612.18568</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Can a language model retain its ability to follow instructions even as its safeguards weaken? We study two open-weight models with circuit breakers, Llama 3 8B and Mistral 7B. In our benchmark comparison, we clip activations along a…</description>
     </item>
-    <item>
-      <title>[Opportunity] Praktikant GenAI-Algorithmen für Fahrzeugfunktionen (w/m/x)</title>
-      <link>https://nlppeople.com/jobs/praktikant-genai-algorithmen-fur-fahrzeugfunktionen-w-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:praktikant-genai-algorithmen-fur-fahrzeugfunktionen-w-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the design of generative AI algorithms for vehicle functions while working on an own project within an interdisciplinary team. Gains insight into vehicle development and receives regular feedback from a mentor. ###…</description>
+    <item>
+      <title>[Paper] Reading the Chat Room: Classifying Intents within an Irish Casual Football Community for Use in Automated Admin</title>
+      <link>https://arxiv.org/abs/2612.18583</link>
+      <guid isPermaLink="false">arxiv:2612.18583</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Casual football is organised in WhatsApp groups, where admins must read every reply to ascertain who is playing. We deploy a system that interprets messages and records sign-ups and withdrawals automatically, without asking players to…</description>
     </item>
-    <item>
-      <title>[Opportunity] Praktikant Generative KI im Produktionssystem und Einkauf (w/m/x)</title>
-      <link>https://nlppeople.com/jobs/praktikant-generative-ki-im-produktionssystem-und-einkauf-w-m-x-landshut</link>
-      <guid isPermaLink="false">nlppeople:praktikant-generative-ki-im-produktionssystem-und-einkauf-w-m-x-landshut</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the identification, evaluation and technical implementation of generative AI applications in production systems and purchasing. Gains hands-on exposure to large language models, agents and retrieval-augmented generation.…</description>
+    <item>
+      <title>[Paper] Characterizing Native-Language Variation in Learner English Representations</title>
+      <link>https://arxiv.org/abs/2612.18590</link>
+      <guid isPermaLink="false">arxiv:2612.18590</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Learner English varies systematically with the writer's first language (L1). Native Language Identification has shown that this variation supports accurate L1 prediction, but classification accuracy alone does not tell us how the…</description>
     </item>
-    <item>
-      <title>[Opportunity] Praktikant KI &amp; AI Agents in der Antriebsentwicklung (w/m/x)</title>
-      <link>https://nlppeople.com/jobs/praktikant-ki-ai-agents-in-der-antriebsentwicklung-w-m-x-steyr-2</link>
-      <guid isPermaLink="false">nlppeople:praktikant-ki-ai-agents-in-der-antriebsentwicklung-w-m-x-steyr-2</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the automation of drive development processes by building AI applications and process agents. Analyzes existing workflows, identifies automation potential and translates it into practical solutions. ###…</description>
+    <item>
+      <title>[Paper] Regional Language and Artificial Intelligence in the Era of Digital Transformation: Position Paper on the Future of Regional Language Research</title>
+      <link>https://arxiv.org/abs/2612.18607</link>
+      <guid isPermaLink="false">arxiv:2612.18607</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>For research on regional languages, the rapid development of AI technology in recent years offers significant innovative potential. At the same time, the discipline carries a particular responsibility when it comes to representing…</description>
     </item>
-    <item>
-      <title>[Opportunity] Praktikant KI in der Planung / Produktion (w/m/x)</title>
-      <link>https://nlppeople.com/jobs/praktikant-ki-in-der-planung-produktion-w-m-x-steyr-2</link>
-      <guid isPermaLink="false">nlppeople:praktikant-ki-in-der-planung-produktion-w-m-x-steyr-2</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports AI and data-driven optimization of production processes by identifying use cases, analyzing production data and prototyping machine learning solutions. ### Stellenbeschreibung Wir, die BMW Group, bieten dir ein…</description>
+    <item>
+      <title>[Paper] R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution</title>
+      <link>https://arxiv.org/abs/2612.18709</link>
+      <guid isPermaLink="false">arxiv:2612.18709</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>AI systems are increasingly able to navigate and reason over vast collections of text to produce grounded answers with supporting evidence. As a result, there is growing interest in using them to support knowledge work in high-stakes…</description>
     </item>
-    <item>
-      <title>[Opportunity] Praktikant Optimierungsalgorithmen und KI-Agenten für die Fahrwerksauslegung (w/m/x)</title>
-      <link>https://nlppeople.com/jobs/praktikant-optimierungsalgorithmen-und-ki-agenten-fur-die-fahrwerksauslegung-w-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:praktikant-optimierungsalgorithmen-und-ki-agenten-fur-die-fahrwerksauslegung-w-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the development of software tools that automate vehicle suspension sizing using optimization algorithms and AI agents. Assists with implementing algorithms, defining objective functions, and validating optimization…</description>
+    <item>
+      <title>[Paper] The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs</title>
+      <link>https://arxiv.org/abs/2612.18774</link>
+      <guid isPermaLink="false">arxiv:2612.18774</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Multilingual LLMs impose structurally unequal computational burdens across languages: speakers of Arabic, Indic, CJK, and other non-Latin-script languages can need more tokens for the same task, receive shorter effective context windows,…</description>
     </item>
-    <item>
-      <title>[Opportunity] Principal Machine Learning Engineer, Supply Chain Management Autonomous Suite, Palo Alto</title>
-      <link>https://nlppeople.com/jobs/principal-machine-learning-engineer-supply-chain-management-autonomous-suite-palo-alto-palo-alto</link>
-      <guid isPermaLink="false">nlppeople:principal-machine-learning-engineer-supply-chain-management-autonomous-suite-palo-alto-palo-alto</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and delivers ML and AI solutions for SAP's Supply Chain Management and Autonomous Suite products while setting technical direction and driving engineering excellence across the team. Job Description What you'll bring You…</description>
+    <item>
+      <title>[Paper] CoreEnt: Semantic Coreset Construction for Entity Summarization in Knowledge Graphs</title>
+      <link>https://arxiv.org/abs/2612.18838</link>
+      <guid isPermaLink="false">arxiv:2612.18838</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Knowledge graphs consist of many connected facts related to entities from the real world. It is hard to find the most appropriate facts about entities. Current approaches to the entity summarization task evaluate each possible fact…</description>
     </item>
-    <item>
-      <title>[Opportunity] Research Internship</title>
-      <link>https://nlppeople.com/jobs/research-internship-paris</link>
-      <guid isPermaLink="false">nlppeople:research-internship-paris</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the research team in voice AI by defining research topics, reviewing literature, designing models, and running experiments on real customer content. At Gradium we're looking for a Research Intern to join our team. About…</description>
+    <item>
+      <title>[Paper] Financial Agents in the Wild: Architectures, Evaluation, and Open Challenges</title>
+      <link>https://arxiv.org/abs/2612.18915</link>
+      <guid isPermaLink="false">arxiv:2612.18915</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>This tutorial provides a structured introduction to agentic systems and a critical overview of recent research on agents in finance. We first introduce the foundations and architectural patterns of modern agentic systems and then examine…</description>
     </item>
-    <item>
-      <title>[Opportunity] Research Scientist</title>
-      <link>https://nlppeople.com/jobs/research-scientist-paris</link>
-      <guid isPermaLink="false">nlppeople:research-scientist-paris</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, trains, and optimizes speech and voice AI models from research to production, working closely with product and founders to ship quality models. About Gradium Gradium is a voice AI company building the Text-to-Speech…</description>
+    <item>
+      <title>[Paper] Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision</title>
+      <link>https://arxiv.org/abs/2612.18963</link>
+      <guid isPermaLink="false">arxiv:2612.18963</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Users change their minds. If a user moves a bus trip from March 3 to March 5, an assistant must update the bus, drop or update the hotel check-in and the concert date that copied the old date, keep everything else, and stay correct if the…</description>
     </item>
-    <item>
-      <title>[Opportunity] Senior AI Engineer : 26-03731</title>
-      <link>https://nlppeople.com/jobs/senior-ai-engineer-26-03731-mountain-view</link>
-      <guid isPermaLink="false">nlppeople:senior-ai-engineer-26-03731-mountain-view</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Transforms AI concepts into prototypes and functional components, building agent experiences, integrating enterprise systems, and creating reusable software foundations. Primary Skills: Python (Advanced), TypeScript…</description>
+    <item>
+      <title>[Paper] True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models</title>
+      <link>https://arxiv.org/abs/2612.19027</link>
+      <guid isPermaLink="false">arxiv:2612.19027</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input…</description>
     </item>
-    <item>
-      <title>[Opportunity] Senior AI Engineer</title>
-      <link>https://nlppeople.com/jobs/senior-ai-engineer-rome</link>
-      <guid isPermaLink="false">nlppeople:senior-ai-engineer-rome</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, develops and deploys advanced machine learning and AI solutions, including model architectures, data pipelines and production integrations. Works on high-complexity projects and turns algorithms into concrete product…</description>
+    <item>
+      <title>[Paper] Deep Learning-Based Detection of Prompt Injection Attacks in Turkish Inputs</title>
+      <link>https://arxiv.org/abs/2612.17434</link>
+      <guid isPermaLink="false">arxiv:2612.17434</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large Language Models (LLMs) are increasingly deployed across critical domains such as software development, education, healthcare, finance, and cybersecurity. However, their rapid adoption has introduced novel security risks,…</description>
     </item>
-    <item>
-      <title>[Opportunity] Senior AI Infrastructure &amp; Frontier Model Engineer (f/m/x)</title>
-      <link>https://nlppeople.com/jobs/senior-ai-infrastructure-frontier-model-engineer-f-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:senior-ai-infrastructure-frontier-model-engineer-f-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds, operates, and optimizes HPC and GPU cluster environments that support training, fine-tuning, and inference of AI models. Integrates frontier models into production systems and improves their performance and quality. ###…</description>
+    <item>
+      <title>[Paper] Who Said What? Decomposing Modality Information in Multimodal Chain of Thought</title>
+      <link>https://arxiv.org/abs/2612.17452</link>
+      <guid isPermaLink="false">arxiv:2612.17452</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine…</description>
     </item>
-    <item>
-      <title>[Opportunity] Senior Applied Scientist, Sandstone</title>
-      <link>https://nlppeople.com/jobs/senior-applied-scientist-sandstone-seattle</link>
-      <guid isPermaLink="false">nlppeople:senior-applied-scientist-sandstone-seattle</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops foundational behavioral models for Amazon Stores using generative AI, LLMs, and large model training techniques. Works across the AI development lifecycle from ideation and design through testing and deployment. Do you…</description>
+    <item>
+      <title>[Paper] LightSpec: Resilient Speculative Decoding for Scalable LLM Serving via Dynamic Scheduling</title>
+      <link>https://arxiv.org/abs/2612.17465</link>
+      <guid isPermaLink="false">arxiv:2612.17465</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Speculative decoding reduces sequential target-model passes, but a fixed speculative workload can become counterproductive as candidate acceptance and serving load change. Existing dynamic methods adapt proposal structure, candidate…</description>
     </item>
-    <item>
-      <title>[Opportunity] Senior ML Engineer, Agentic AI, Remote (Secret)</title>
-      <link>https://nlppeople.com/jobs/senior-ml-engineer-agentic-ai-remote-secret-austin</link>
-      <guid isPermaLink="false">nlppeople:senior-ml-engineer-agentic-ai-remote-secret-austin</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and tunes LLM-based agents and multi-step workflows for defense and commercial customers. Also builds evaluation methods, data pipelines, and ML components for AI systems. Task Force Talent is recruiting senior…</description>
+    <item>
+      <title>[Paper] MetaEnv: Scaling World Complexity in Tool Environment Synthesis</title>
+      <link>https://arxiv.org/abs/2612.17495</link>
+      <guid isPermaLink="false">arxiv:2612.17495</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each…</description>
     </item>
-    <item>
-      <title>[Opportunity] Senior ML Engineer, Maritime, Remote (Secret Eligible)</title>
-      <link>https://nlppeople.com/jobs/senior-ml-engineer-maritime-remote-secret-eligible-austin</link>
-      <guid isPermaLink="false">nlppeople:senior-ml-engineer-maritime-remote-secret-eligible-austin</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and deploys machine learning models and analytics on maritime imagery, sensor, and time series data. Designs data pipelines and works directly with customers on fielded deployments. Task Force Talent is recruiting a senior…</description>
+    <item>
+      <title>[Paper] Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.17521</link>
+      <guid isPermaLink="false">arxiv:2612.17521</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Oral argument is the one public moment at which appellate judges react to the parties before they decide. Research on the U.S. Supreme Court has shown that justices' questions and vocal pitch carry information about their votes, but that…</description>
     </item>
-    <item>
-      <title>[Opportunity] Senior ML Platform Engineer (Databricks)</title>
-      <link>https://nlppeople.com/jobs/senior-ml-platform-engineer-databricks-remote</link>
-      <guid isPermaLink="false">nlppeople:senior-ml-platform-engineer-databricks-remote</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Owns the platform that turns clinical trial data into validated, reproducible digital twin models on Databricks. Sets standards for how each disease model is built and keeps every model defensible for audits. Our Mission Every…</description>
+    <item>
+      <title>[Paper] RGB vs. Landmark Based Deep Learning for Word Level ASL Recognition</title>
+      <link>https://arxiv.org/abs/2612.17634</link>
+      <guid isPermaLink="false">arxiv:2612.17634</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Word-level sign language recognition from video is a prerequisite for practical sign-to-text tools, yet it remains difficult because signs are dynamic, signer-dependent, and recorded under highly variable conditions. We investigate…</description>
     </item>
-    <item>
-      <title>[Opportunity] Senior Systems Engineer, AI Search</title>
-      <link>https://nlppeople.com/jobs/senior-systems-engineer-ai-search-lisbon</link>
-      <guid isPermaLink="false">nlppeople:senior-systems-engineer-ai-search-lisbon</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Owns the search infrastructure behind Cloudflare AI Search, making content searchable, ranking results, and keeping search fast and reliable for developers and AI agents. ### About Us At Cloudflare, we are on a mission to help…</description>
+    <item>
+      <title>[Paper] Label-Free Corrections for Embedding Routers and Decision Models</title>
+      <link>https://arxiv.org/abs/2612.17661</link>
+      <guid isPermaLink="false">arxiv:2612.17661</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Embedding routers send each query to the closest option, and a few options win far more often than they should. Label-free corrections re-score the options from a bank of past queries and need no labels at serving time. We test them in a…</description>
     </item>
-    <item>
-      <title>[Opportunity] Software Development Engineer, AI/ML, AWS Neuron, Model Inference</title>
-      <link>https://nlppeople.com/jobs/software-development-engineer-ai-ml-aws-neuron-model-inference-cupertino</link>
-      <guid isPermaLink="false">nlppeople:software-development-engineer-ai-ml-aws-neuron-model-inference-cupertino</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops, enables, and tunes large language model inference on AWS custom ML accelerators, including high-performance kernels and distributed inference solutions. Works with customers and cross-functional teams to optimize model…</description>
+    <item>
+      <title>[Paper] Poisoning Preference Learning through Indirect Behavioral Comparisons</title>
+      <link>https://arxiv.org/abs/2612.17720</link>
+      <guid isPermaLink="false">arxiv:2612.17720</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Preference data for post-training language models increasingly come from crowdsourced datasets. A malicious actor who wants future models to refuse less could contribute comparisons in which users prefer unsafe answers over refusals, but…</description>
     </item>
-    <item>
-      <title>[Opportunity] StableDiffusionSDXLAIエンジニア画像生成基盤生成機能の開発業務</title>
-      <link>https://nlppeople.com/jobs/stablediffusionsdxlaiensiniahua-xiang-sheng-cheng-ji-pan-sheng-cheng-ji-neng-nokai-fa-ye-wu-shibuya</link>
-      <guid isPermaLink="false">nlppeople:stablediffusionsdxlaiensiniahua-xiang-sheng-cheng-ji-pan-sheng-cheng-ji-neng-nokai-fa-ye-wu-shibuya</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops the shared image generation infrastructure and user-facing generation features for a large-scale creator platform. Also improves the quality of image generation features. ーーーーーーーーーー ■ 仕事内容 ーーーーーーーーーー ＼ 案件は自分で選べる働き方 ／ ＼…</description>
+    <item>
+      <title>[Paper] Reducing Verification and Drafting Costs in Lossless Speculative Decoding</title>
+      <link>https://arxiv.org/abs/2612.17739</link>
+      <guid isPermaLink="false">arxiv:2612.17739</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>In SGLang's DSpark implementation, the cost model used to select verification budgets misses CUDA Graph boundaries, while the drafter still computes full blocks even when only some positions are verified. We introduce BudgetSpec, a…</description>
     </item>
-    <item>
-      <title>[Opportunity] Staff AI Operations Engineer</title>
-      <link>https://nlppeople.com/jobs/staff-ai-operations-engineer-chicago</link>
-      <guid isPermaLink="false">nlppeople:staff-ai-operations-engineer-chicago</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and operates AI and ML delivery infrastructure, including model registries, experiment tracking, CI/CD pipelines, and cloud architecture. Works with cross-functional teams to solve complex analytics problems. Company…</description>
+    <item>
+      <title>[Paper] SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions</title>
+      <link>https://arxiv.org/abs/2612.17741</link>
+      <guid isPermaLink="false">arxiv:2612.17741</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices. Second, it enables human oversight and…</description>
     </item>
-    <item>
-      <title>[Opportunity] Staff Engineer - AI Platform</title>
-      <link>https://nlppeople.com/jobs/staff-engineer-ai-platform-san-diego</link>
-      <guid isPermaLink="false">nlppeople:staff-engineer-ai-platform-san-diego</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Design and deploy production-grade AI agents and autonomous systems for enterprise environments. Architect scalable frameworks, LLM pipelines, and observability layers while ensuring security, reliability, and ethical deployment…</description>
+    <item>
+      <title>[Paper] Many Accounts, One Malicious Goal: Catching Split-Up LLM Attacks Across Unlinked Accounts</title>
+      <link>https://arxiv.org/abs/2612.17753</link>
+      <guid isPermaLink="false">arxiv:2612.17753</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Attackers split a harmful task into harmless-looking pieces sent from different accounts, so every request looks fine and blocking them one at a time means refusing many harmless requests. We catch repeated operations after the fact: our…</description>
     </item>
-    <item>
-      <title>[Opportunity] Staff Machine Learning Engineer, Remote (Secret)</title>
-      <link>https://nlppeople.com/jobs/staff-machine-learning-engineer-remote-secret-austin</link>
-      <guid isPermaLink="false">nlppeople:staff-machine-learning-engineer-remote-secret-austin</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads the design and delivery of machine learning systems, from data shaping and analytics through to the people who use the results. Mentors engineering teams and explains complex technical work to engineers, customers, and…</description>
+    <item>
+      <title>[Paper] When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models</title>
+      <link>https://arxiv.org/abs/2612.17897</link>
+      <guid isPermaLink="false">arxiv:2612.17897</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>On real-world tasks, large language models (LLMs) often invoke external tools to perform operations within a broader workflow or to retrieve information beyond their parametric knowledge, extending their capabilities without frequent…</description>
     </item>
-    <item>
-      <title>[Opportunity] Tech Lead AI-assisted Search (m/w/d)</title>
-      <link>https://nlppeople.com/jobs/tech-lead-ai-assisted-search-m-w-d-schorndorf</link>
-      <guid isPermaLink="false">nlppeople:tech-lead-ai-assisted-search-m-w-d-schorndorf</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads the technical quality and architecture of OpenSearch search and embedding capabilities, guiding developers on Python and Java search components and driving their rollout to production. Let’s do IT! Are you usually the…</description>
+    <item>
+      <title>[Paper] Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.17909</link>
+      <guid isPermaLink="false">arxiv:2612.17909</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large language models acquire broad reasoning, knowledge, and safety capabilities during pre-training and are routinely adapted via supervised fine-tuning. However, beneath smoothly decreasing target loss, clean off-policy fine-tuning…</description>
     </item>
-    <item>
-      <title>[Opportunity] デジタルバンク向けAI及びLLM活用エンジニア</title>
-      <link>https://nlppeople.com/jobs/tesitaruhankuxiang-keaiji-hillmhuo-yong-ensinia-yokohama</link>
-      <guid isPermaLink="false">nlppeople:tesitaruhankuxiang-keaiji-hillmhuo-yong-ensinia-yokohama</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops RAG and agent-based AI solutions for digital bank products, including prompt design, evaluation metrics, and operational infrastructure with audit logging. ーーーーーーーーーー ■ 仕事内容 ーーーーーーーーーー ■主な業務内容 ・要件整理、RAG/エージェント実装…</description>
+    <item>
+      <title>[Paper] MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation</title>
+      <link>https://arxiv.org/abs/2612.17933</link>
+      <guid isPermaLink="false">arxiv:2612.17933</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The strongest reasoning models are served as black boxes that expose neither token probabilities nor their chains of thought, so distilling them usually means fine-tuning a student on text it did not generate. For a student that already…</description>
     </item>
-    <item>
-      <title>[Opportunity] Werkstudent - Computer Vision &amp; Deep Learning (m/w/d)</title>
-      <link>https://nlppeople.com/jobs/werkstudent-computer-vision-deep-learning-m-w-d-munich</link>
-      <guid isPermaLink="false">nlppeople:werkstudent-computer-vision-deep-learning-m-w-d-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the development, training and evaluation of deep learning models for computer vision applications. Contributes to experiment design, data preparation and performance analysis across the machine learning workflow. Ihr…</description>
+    <item>
+      <title>[Paper] Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems</title>
+      <link>https://arxiv.org/abs/2612.17946</link>
+      <guid isPermaLink="false">arxiv:2612.17946</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>During long-horizon LLM text generation with growing key-value (KV) contexts, decoding dynamics often degrade into repetition. Inspired by Lenia, Semantic Lenia steers logits via closed-loop unimodal feedback combining target attraction…</description>
     </item>
-    <item>
-      <title>[Opportunity] Werkstudent Generative KI für Fahrzeugfunktionen (w/m/x)</title>
-      <link>https://nlppeople.com/jobs/werkstudent-generative-ki-fur-fahrzeugfunktionen-w-m-x-munich</link>
-      <guid isPermaLink="false">nlppeople:werkstudent-generative-ki-fur-fahrzeugfunktionen-w-m-x-munich</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the design of generative AI algorithms for vehicle functions while working on an own project within an international team. Works independently on tasks and receives regular feedback from a mentor. ### Stellenbeschreibung…</description>
+    <item>
+      <title>[Paper] FragBART: fragment-masked denoising for molecular generation with SAFE</title>
+      <link>https://arxiv.org/abs/2612.17958</link>
+      <guid isPermaLink="false">arxiv:2612.17958</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Chemical language models for molecular generation have largely relied on atom-level string representations, while fragment-aware models remain comparatively limited. Here we introduce FragBART, to our knowledge the first encoder-decoder…</description>
     </item>
-    <item>
-      <title>[Tool] SAPPP: A protein language model–based pipeline for prioritizing candidate silicification-associated proteins</title>
-      <link>https://zenodo.org/records/25142268</link>
-      <guid isPermaLink="false">zenodo:18307206</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>SAPPP (Silicification-Associated Protein Prediction Pipeline, formerly SDPPP) is a command-line tool for prioritizing candidate silicification-associated proteins from amino acid sequences. It averages the final-layer residue…</description>
+    <item>
+      <title>[Paper] Distinguishing Public and Private Routes in Latent Planning</title>
+      <link>https://arxiv.org/abs/2612.17960</link>
+      <guid isPermaLink="false">arxiv:2612.17960</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Interventions on a language model's internal state can change later output by changing an intermediate token that the model then reads. A future-token effect therefore does not establish that influence persists internally after the…</description>
     </item>
-    <item>
-      <title>[Tool] IMMORTAL™ — Consolidated Commercial IP Software Portfolio: Structural Persistence Evaluator and Contract-Parameterized Licensing/Royalty Toolkit (V2.0.0 + V2.1.0 + V2.1.1 + V2.2.0)</title>
-      <link>https://zenodo.org/records/25124283</link>
-      <guid isPermaLink="false">zenodo:18343195</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>IMMORTAL™ — CONSOLIDATED COMMERCIAL IP SOFTWARE PORTFOLIO Structural Persistence Evaluation Software, Mathematical Specification and Contract-Parameterized Commercial Licensing &amp; Royalty Toolkit Consolidated Release Family: V2.0.0 ·…</description>
+    <item>
+      <title>[Paper] Policy Placement and Evidence Access in Multi-Agent EHR Workflows</title>
+      <link>https://arxiv.org/abs/2612.17996</link>
+      <guid isPermaLink="false">arxiv:2612.17996</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Multi-agent electronic health record (EHR) systems often split chart reading, ordering, and review among agents, so the agent applying a write policy may lack the evidence needed. Using MedAgentBench, we evaluate a multi-agent pipeline…</description>
     </item>
-    <item>
-      <title>[Corpus] Data and code for: Detected or supported? A bibliometric scoping review of artificial intelligence research on intellectual disability</title>
-      <link>https://zenodo.org/records/25158545</link>
-      <guid isPermaLink="false">zenodo:25133575</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Data, coding sheets, codebook and code for the article "Detected or supported? A bibliometric scoping review of artificial intelligence research on intellectual disability" (submitted to the Journal of Intellectual Disability Research,…</description>
+    <item>
+      <title>[Paper] Budget-Distribution Reinforcement Learning (BDRL)</title>
+      <link>https://arxiv.org/abs/2612.18022</link>
+      <guid isPermaLink="false">arxiv:2612.18022</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Reinforcement learning from verifiable rewards (RLVR) typically optimizes single-attempt success (pass@1) or likelihood-inspired objectives, yet deployed systems often draw several samples per prompt, and the number varies across…</description>
     </item>
-    <item>
-      <title>[Corpus] Replication package for: From Tool Adoption to Organisational Design: A Mixed-Methods Study of AI Integration in Agile Software Development</title>
-      <link>https://zenodo.org/records/25138304</link>
-      <guid isPermaLink="false">zenodo:25138303</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Replication package for the article "From Tool Adoption to Organisational Design: A Mixed-Methods Study of AI Integration in Agile Software Development", an extended version of the ISD 2026 conference paper…</description>
+    <item>
+      <title>[Paper] RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents</title>
+      <link>https://arxiv.org/abs/2612.18054</link>
+      <guid isPermaLink="false">arxiv:2612.18054</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Tool-augmented large language model (LLM) agents increasingly query structured tabular databases to generate interactive visualizations and analytical reports. However, achieving faithful data-bound artifact synthesis remains difficult…</description>
     </item>
-    <item>
-      <title>[Corpus] Data and code for "Structural drivers of cost change in low-carbon technologies"</title>
-      <link>https://zenodo.org/records/25140760</link>
-      <guid isPermaLink="false">zenodo:25140758</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Data and code for "Structural drivers of cost change in low-carbon technologies" Klemun, M. M., Mingolla, S., Choe, J. &amp; Zeng, L. Review article submitted to Nature Reviews Clean Technology . This record contains the input data, the…</description>
+    <item>
+      <title>[Paper] FinBERT-FOMC-Aspects: An Aspect-Conditioned Sentiment Model for the Central Bank's Growth-Employment-Inflation Dilemma</title>
+      <link>https://arxiv.org/abs/2612.18072</link>
+      <guid isPermaLink="false">arxiv:2612.18072</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Sentiment models applied to FOMC minutes return one polarity per sentence, yet the same sentence can carry opposite signals for growth, employment, and inflation. Because FOMC language about real activity dominates, single-output models…</description>
     </item>
-    <item>
-      <title>[Corpus] Data, code and agent prompts for: From virtual cells to validated biomarkers — a scoping review of biomarker claims from single-cell and virtual-cell foundation models</title>
-      <link>https://zenodo.org/records/25150887</link>
-      <guid isPermaLink="false">zenodo:25150886</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Deposit for the scoping review "From virtual cells to validated biomarkers: a scoping review of biomarker claims from single-cell and virtual-cell foundation models" (submitted to Advances in Biomarker Sciences and Technology). Contents:…</description>
-    </item>
-    <item>
-      <title>[Tool] Code and results for a study of feature attribution in clinical negation detection</title>
-      <link>https://zenodo.org/records/25151797</link>
-      <guid isPermaLink="false">zenodo:25151796</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Code, labels and results for a study of whether feature attributions for clinical negation classifiers reflect model behaviour. Four models (NegEx rules, logistic regression, a multilayer perceptron and Clinical BERT) were trained on the…</description>
-    </item>
-    <item>
-      <title>[Corpus] Functions of Uzbek–Russian–English Code-Switching in the Instagram Captions of Uzbek University Students</title>
-      <link>https://zenodo.org/records/25152330</link>
-      <guid isPermaLink="false">zenodo:25152329</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Trilingual code-switching among Uzbek, Russian, and English has become a prominent sociolinguistic and digital communication practice among university students in Uzbekistan. This study investigates the structural patterns as well as the…</description>
-    </item>
-    <item>
-      <title>[Tool] janaelessili/MasriNLP</title>
-      <link>https://github.com/janaelessili/MasriNLP</link>
-      <guid isPermaLink="false">gh:janaelessili/masrinlp</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>MasriNLP — Egyptian Arabic &amp; Franco Language Understanding System</description>
-    </item>
-    <item>
-      <title>[Tool] rachidinador-hue/tamazight-ai</title>
-      <link>https://github.com/rachidinador-hue/tamazight-ai</link>
-      <guid isPermaLink="false">gh:rachidinador-hue/tamazight-ai</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>• منظومة السيادة الرقمية للأمازيغية (ⵜⴰⵎⴰⵣⵉⵖⵜ) | Amazigh Digital Sovereignty AI: Tifinagh transliterator, morphological analyzer, and verified archaeological knowledge base.</description>
-    </item>
-    <item>
-      <title>[Corpus] CordaPoint/arabic-dialect-agreement-kit</title>
-      <link>https://huggingface.co/datasets/CordaPoint/arabic-dialect-agreement-kit</link>
-      <guid isPermaLink="false">hf:datasets:CordaPoint/arabic-dialect-agreement-kit</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Arabic dialect-fit agreement kit (v0.2, draft) A small, free kit for teams that collect human judgements on Arabic model output and want to say how much those judgements can be trusted. This repository contains no annotated Arabic data.…</description>
-    </item>
-    <item>
-      <title>[Corpus] DarijaSpeechLab/darija-asr-three-model-comparison-930h</title>
-      <link>https://huggingface.co/datasets/DarijaSpeechLab/darija-asr-three-model-comparison-930h</link>
-      <guid isPermaLink="false">hf:datasets:DarijaSpeechLab/darija-asr-three-model-comparison-930h</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Darija ASR: three models compared on 930 h 529,228 clips (930.34 h, 126 YouTube channels) of Moroccan Darija from atlasia/MoulSot-Full (config extra-gt-2.5), each transcribed by Lmaana 2.4, fihrIA-ASR-1.7B and MoulSot, with per-clip…</description>
-    </item>
-    <item>
-      <title>[Corpus] SECT19N/kurdish-cv24-ckb-kmr</title>
-      <link>https://huggingface.co/datasets/SECT19N/kurdish-cv24-ckb-kmr</link>
-      <guid isPermaLink="false">hf:datasets:SECT19N/kurdish-cv24-ckb-kmr</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Kurdish Common Voice 24: Central (ckb) + Kurmanji (kmr), merged, FLAC in Parquet Merged from SECT19N/Preprocessed-CVS-24-CKB and SECT19N/Preprocessed-CVS-24-KMR, which are processed copies of Mozilla Common Voice v24 (CC0). Audio: 16 kHz,…</description>
-    </item>
-    <item>
-      <title>[Model] NeuralCodecs/OmniVoice-ONNX</title>
-      <link>https://huggingface.co/NeuralCodecs/OmniVoice-ONNX</link>
-      <guid isPermaLink="false">hf:models:NeuralCodecs/OmniVoice-ONNX</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] TigreGotico/IberianVITS_dii_o2i</title>
-      <link>https://huggingface.co/TigreGotico/IberianVITS_dii_o2i</link>
-      <guid isPermaLink="false">hf:models:TigreGotico/IberianVITS_dii_o2i</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] ayoub-alla/byt5-small-darija-arabizi</title>
-      <link>https://huggingface.co/ayoub-alla/byt5-small-darija-arabizi</link>
-      <guid isPermaLink="false">hf:models:ayoub-alla/byt5-small-darija-arabizi</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] miquel-t/F5-CaTTS-vocab-reconstructed</title>
-      <link>https://huggingface.co/miquel-t/F5-CaTTS-vocab-reconstructed</link>
-      <guid isPermaLink="false">hf:models:miquel-t/F5-CaTTS-vocab-reconstructed</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Opportunity] Army VANTAGE LLM Engineer</title>
-      <link>https://himalayas.app/companies/noblis/jobs/army-vantage-llm-engineer-1988279749</link>
-      <guid isPermaLink="false">himalayas:jobs:army-vantage-llm-engineer-1988279749</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>himalayas</category>
-      <description>Responsibilities As an LLM Engineer for our Noblis program supporting AMC's Organic Industrial Base Modernization Office, your responsibilities will include: LLM integration/fine-tuning (GPT, LLaMA, Mistral); prompt engineering; RAG…</description>
+    <item>
+      <title>[Paper] VEL: Verifiable Experiential Learning for Recursive Self-Improving Agents</title>
+      <link>https://arxiv.org/abs/2612.18128</link>
+      <guid isPermaLink="false">arxiv:2612.18128</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large language model (LLM) agents are increasingly applied to long-horizon tasks that require sustained interactions and iterative decision-making. In such environments, agents often need to learn from their previous attempts, improving…</description>
+    </item>
+    <item>
+      <title>[Paper] Towards Few-Shot Sign Language Recognition</title>
+      <link>https://arxiv.org/abs/2612.18177</link>
+      <guid isPermaLink="false">arxiv:2612.18177</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Isolated sign language recognition (SLR) typically assumes a fixed gloss vocabulary with sufficient labeled videos for each category. However, emerging concepts and domain-specific applications often introduce new glosses for which only a…</description>
+    </item>
+    <item>
+      <title>[Paper] SycoFarm: A Benchmark for LLM Sycophancy on Agricultural Knowledge</title>
+      <link>https://arxiv.org/abs/2612.18198</link>
+      <guid isPermaLink="false">arxiv:2612.18198</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large language models (LLMs) are widely used by professionals engaged in agriculture tasks. This reliance on LLMs can significantly influence agricultural professionals' decision making in academic research, advisory practice, policy, and…</description>
+    </item>
+    <item>
+      <title>[Paper] Evaluating Cross-Lingual Transfer of Pretrained Speech Separation Models to Bengali Using the BanglaMix-v1 Dataset</title>
+      <link>https://arxiv.org/abs/2612.18206</link>
+      <guid isPermaLink="false">arxiv:2612.18206</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Reliable separation of overlapping Bengali speech remains challenging because existing pretrained systems are developed primarily on English corpora, while Bengali-specific separation resources remain scarce. To the best of our knowledge,…</description>
+    </item>
+    <item>
+      <title>[Paper] DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models</title>
+      <link>https://arxiv.org/abs/2612.18252</link>
+      <guid isPermaLink="false">arxiv:2612.18252</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The massive parameter count of Mixture-of-Experts (MoE) models makes compression essential, yet existing methods either treat quantization and pruning as disjoint objectives or unify them through weight-space surrogates that break down…</description>
+    </item>
+    <item>
+      <title>[Paper] QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation</title>
+      <link>https://arxiv.org/abs/2612.18369</link>
+      <guid isPermaLink="false">arxiv:2612.18369</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>High-performance GPU kernels are critical to modern AI systems, yet their development traditionally requires substantial hardware expertise. Recent large language model (LLM) agents can generate, validate, and optimize kernels using…</description>
+    </item>
+    <item>
+      <title>[Paper] Towards Fully Automated Peer Review? Evidence from ICLR 2026 on How LLM Use Is Reshaping the Knowledge Politics of Peer Review Processes</title>
+      <link>https://arxiv.org/abs/2612.18410</link>
+      <guid isPermaLink="false">arxiv:2612.18410</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>We are witnessing a rapid LLM-driven transformation of the peer review system, whose texture our paper seeks to map at different scales, connecting it to broader questions of knowledge production: how does the use of LLMs transform…</description>
+    </item>
+    <item>
+      <title>[Paper] Active Preference Learning Under Deployment Shift and Ties</title>
+      <link>https://arxiv.org/abs/2612.18466</link>
+      <guid isPermaLink="false">arxiv:2612.18466</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Preference labels are expensive in LLM post-training, motivating active methods that select the most informative comparisons. Many such methods assume a single, well-specified binary preference model. In practice, feedback sources, such…</description>
+    </item>
+    <item>
+      <title>[Paper] Recursive Dense Retrieval</title>
+      <link>https://arxiv.org/abs/2612.18472</link>
+      <guid isPermaLink="false">arxiv:2612.18472</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Recursive retrieval comes in several flavors: single-hop retrieval iteratively expands context around one concept, whereas multi-hop retrieval continues an evidence chain (depth) and/or searches for complementary evidence (width).…</description>
+    </item>
+    <item>
+      <title>[Paper] ResGate: A Category Firewall for Selectively Serving Abliterated Language Models</title>
+      <link>https://arxiv.org/abs/2612.18498</link>
+      <guid isPermaLink="false">arxiv:2612.18498</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Standard language models frequently refuse legitimate cybersecurity prompts, leading security researchers to remove refusal directions from open-weight models ("abliteration"). However, an abliterated model complies not only with…</description>
+    </item>
+    <item>
+      <title>[Paper] Certified Frame Pruning for CTC-Based Speech and Text Recognition</title>
+      <link>https://arxiv.org/abs/2612.18572</link>
+      <guid isPermaLink="false">arxiv:2612.18572</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>In speech and text recognition with connectionist temporal classification (CTC), a decoder may read the same frame probabilities repeatedly to search for different keywords or score words from different lexicons. We study which frames can…</description>
+    </item>
+    <item>
+      <title>[Paper] REGENUI-BENCH: Evaluating Elicitation and Revision in Generative Interfaces</title>
+      <link>https://arxiv.org/abs/2612.18589</link>
+      <guid isPermaLink="false">arxiv:2612.18589</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Generative user interface (GenUI) agents build task-specific interfaces and often produce a reasonable first page, but real decisions rarely arrive fully specified: hard constraints remain hidden until elicited, and requirements are…</description>
+    </item>
+    <item>
+      <title>[Paper] Bias in Quantized MLLMs: Abstention Shifts and Output Instability</title>
+      <link>https://arxiv.org/abs/2612.18591</link>
+      <guid isPermaLink="false">arxiv:2612.18591</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Multimodal large language models (MLLMs) are increasingly quantized before deployment, yet their bias behavior under post-training quantization remains unclear. We evaluate Qwen3-VL-Instruct across three scales and four quantization…</description>
     </item>
   </channel>
 </rss>
