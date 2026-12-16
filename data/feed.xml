@@ -6,7 +6,7 @@
     <atom:link href="https://omnital.github.io/data/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Nouvelles ressources en traitement automatique des langues (arXiv, HAL, Hugging Face, GitHub, WikiCFP).</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:35:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 13:43:05 +0000</lastBuildDate>
     <item>
       <title>[Tool] Ashigaru Whirlpool forensics: analysis code for From Postmix to Premix (DFC Europe 2027)</title>
       <link>https://zenodo.org/records/25262222</link>
@@ -14,14 +14,6 @@
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>zenodo</category>
       <description>Analysis code for From Postmix to Premix: A Forensic Analysis of Bitcoin's Ashigaru Whirlpool (DFC Europe 2027). It reconstructs the Ashigaru Whirlpool mixing graph from the coordinator's public round history and a Bitcoin Core node, then…</description>
-    </item>
-    <item>
-      <title>[Paper] ROS 2-Based Pipeline for Context-Aware Spoken Dialogue in Humanoid Robot using Large Language Models</title>
-      <link>https://hal.science/hal-05911235v1</link>
-      <guid isPermaLink="false">hal:hal-05911235</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>hal</category>
-      <description>Achieving stable, context-aware spoken dialogue in humanoid robots remains challenging due to noise, multiturn interactions, and real-time constraints. Recent advances in large language models (LLMs) have emerged as a promising approach…</description>
     </item>
     <item>
       <title>[Paper] A Corpus-Based Comparison of Holocaust Denial and Holocaust Historiography</title>
@@ -32,6 +24,14 @@
       <description>Holocaust denial has been widely studied by historians but, to our knowledge, it has not been examined from a quantitative perspective. This article therefore offers a first exploration in that direction. To this end, we compare two…</description>
     </item>
     <item>
+      <title>[Paper] ROS 2-Based Pipeline for Context-Aware Spoken Dialogue in Humanoid Robot using Large Language Models</title>
+      <link>https://hal.science/hal-05911235v1</link>
+      <guid isPermaLink="false">hal:hal-05911235</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>hal</category>
+      <description>Achieving stable, context-aware spoken dialogue in humanoid robots remains challenging due to noise, multiturn interactions, and real-time constraints. Recent advances in large language models (LLMs) have emerged as a promising approach…</description>
+    </item>
+    <item>
       <title>[Tool] GeoPro3D: semantic, rule-based 3D city models from open data</title>
       <link>https://zenodo.org/records/25258667</link>
       <guid isPermaLink="false">zenodo:25258666</guid>
@@ -40,81 +40,9 @@
       <description>Python library that builds semantic 3D city models from open data (building footprints, roads, LiDAR, street-level photos). Geometry comes from rule files; a vision-language model only reads facade parameters as JSON. Every window, door…</description>
     </item>
     <item>
-      <title>[Model] Younicorn/nllb-200-3.3B-ONNX</title>
-      <link>https://huggingface.co/Younicorn/nllb-200-3.3B-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/nllb-200-3.3B-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/nllb-200-distilled-600M-ONNX</title>
-      <link>https://huggingface.co/Younicorn/nllb-200-distilled-600M-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/nllb-200-distilled-600M-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/nllb-200-distilled-1.3B-ONNX</title>
-      <link>https://huggingface.co/Younicorn/nllb-200-distilled-1.3B-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/nllb-200-distilled-1.3B-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/nllb-200-3.3B-CT2</title>
-      <link>https://huggingface.co/Younicorn/nllb-200-3.3B-CT2</link>
-      <guid isPermaLink="false">hf:models:Younicorn/nllb-200-3.3B-CT2</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/nllb-200-distilled-1.3B-CT2</title>
-      <link>https://huggingface.co/Younicorn/nllb-200-distilled-1.3B-CT2</link>
-      <guid isPermaLink="false">hf:models:Younicorn/nllb-200-distilled-1.3B-CT2</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/nllb-200-distilled-600M-CT2</title>
-      <link>https://huggingface.co/Younicorn/nllb-200-distilled-600M-CT2</link>
-      <guid isPermaLink="false">hf:models:Younicorn/nllb-200-distilled-600M-CT2</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/whisper-medium-ONNX</title>
-      <link>https://huggingface.co/Younicorn/whisper-medium-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/whisper-medium-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/snowflake-arctic-embed-l-v2.0-ONNX</title>
-      <link>https://huggingface.co/Younicorn/snowflake-arctic-embed-l-v2.0-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/snowflake-arctic-embed-l-v2.0-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/whisper-large-v3-ONNX</title>
-      <link>https://huggingface.co/Younicorn/whisper-large-v3-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/whisper-large-v3-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/mxbai-rerank-large-v2-ONNX</title>
-      <link>https://huggingface.co/Younicorn/mxbai-rerank-large-v2-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/mxbai-rerank-large-v2-ONNX</guid>
+      <title>[Model] Younicorn/gte-multilingual-reranker-base-ONNX</title>
+      <link>https://huggingface.co/Younicorn/gte-multilingual-reranker-base-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/gte-multilingual-reranker-base-ONNX</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -128,105 +56,9 @@
       <description></description>
     </item>
     <item>
-      <title>[Model] Younicorn/whisper-large-v3-turbo-ONNX</title>
-      <link>https://huggingface.co/Younicorn/whisper-large-v3-turbo-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/whisper-large-v3-turbo-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/nomic-embed-text-v2-moe-ONNX</title>
-      <link>https://huggingface.co/Younicorn/nomic-embed-text-v2-moe-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/nomic-embed-text-v2-moe-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/gte-multilingual-reranker-base-ONNX</title>
-      <link>https://huggingface.co/Younicorn/gte-multilingual-reranker-base-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/gte-multilingual-reranker-base-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/multilingual-e5-large-ONNX</title>
-      <link>https://huggingface.co/Younicorn/multilingual-e5-large-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/multilingual-e5-large-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/snowflake-arctic-embed-m-v2.0-ONNX</title>
-      <link>https://huggingface.co/Younicorn/snowflake-arctic-embed-m-v2.0-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/snowflake-arctic-embed-m-v2.0-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
       <title>[Model] Younicorn/jina-colbert-v2-ONNX</title>
       <link>https://huggingface.co/Younicorn/jina-colbert-v2-ONNX</link>
       <guid isPermaLink="false">hf:models:Younicorn/jina-colbert-v2-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/whisper-small-ONNX</title>
-      <link>https://huggingface.co/Younicorn/whisper-small-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/whisper-small-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/whisper-large-v3-turbo-CT2</title>
-      <link>https://huggingface.co/Younicorn/whisper-large-v3-turbo-CT2</link>
-      <guid isPermaLink="false">hf:models:Younicorn/whisper-large-v3-turbo-CT2</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/whisper-base-ONNX</title>
-      <link>https://huggingface.co/Younicorn/whisper-base-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/whisper-base-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/mxbai-rerank-base-v2-ONNX</title>
-      <link>https://huggingface.co/Younicorn/mxbai-rerank-base-v2-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/mxbai-rerank-base-v2-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/multilingual-e5-base-ONNX</title>
-      <link>https://huggingface.co/Younicorn/multilingual-e5-base-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/multilingual-e5-base-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/multilingual-e5-small-ONNX</title>
-      <link>https://huggingface.co/Younicorn/multilingual-e5-small-ONNX</link>
-      <guid isPermaLink="false">hf:models:Younicorn/multilingual-e5-small-ONNX</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Younicorn/multilingual-e5-large-CT2</title>
-      <link>https://huggingface.co/Younicorn/multilingual-e5-large-CT2</link>
-      <guid isPermaLink="false">hf:models:Younicorn/multilingual-e5-large-CT2</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
@@ -240,9 +72,177 @@
       <description></description>
     </item>
     <item>
+      <title>[Model] Younicorn/multilingual-e5-base-ONNX</title>
+      <link>https://huggingface.co/Younicorn/multilingual-e5-base-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/multilingual-e5-base-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/multilingual-e5-large-CT2</title>
+      <link>https://huggingface.co/Younicorn/multilingual-e5-large-CT2</link>
+      <guid isPermaLink="false">hf:models:Younicorn/multilingual-e5-large-CT2</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/multilingual-e5-large-ONNX</title>
+      <link>https://huggingface.co/Younicorn/multilingual-e5-large-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/multilingual-e5-large-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
       <title>[Model] Younicorn/multilingual-e5-small-CT2</title>
       <link>https://huggingface.co/Younicorn/multilingual-e5-small-CT2</link>
       <guid isPermaLink="false">hf:models:Younicorn/multilingual-e5-small-CT2</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/multilingual-e5-small-ONNX</title>
+      <link>https://huggingface.co/Younicorn/multilingual-e5-small-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/multilingual-e5-small-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/mxbai-rerank-base-v2-ONNX</title>
+      <link>https://huggingface.co/Younicorn/mxbai-rerank-base-v2-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/mxbai-rerank-base-v2-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/mxbai-rerank-large-v2-ONNX</title>
+      <link>https://huggingface.co/Younicorn/mxbai-rerank-large-v2-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/mxbai-rerank-large-v2-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/nllb-200-3.3B-CT2</title>
+      <link>https://huggingface.co/Younicorn/nllb-200-3.3B-CT2</link>
+      <guid isPermaLink="false">hf:models:Younicorn/nllb-200-3.3B-CT2</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/nllb-200-3.3B-ONNX</title>
+      <link>https://huggingface.co/Younicorn/nllb-200-3.3B-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/nllb-200-3.3B-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/nllb-200-distilled-1.3B-CT2</title>
+      <link>https://huggingface.co/Younicorn/nllb-200-distilled-1.3B-CT2</link>
+      <guid isPermaLink="false">hf:models:Younicorn/nllb-200-distilled-1.3B-CT2</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/nllb-200-distilled-1.3B-ONNX</title>
+      <link>https://huggingface.co/Younicorn/nllb-200-distilled-1.3B-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/nllb-200-distilled-1.3B-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/nllb-200-distilled-600M-CT2</title>
+      <link>https://huggingface.co/Younicorn/nllb-200-distilled-600M-CT2</link>
+      <guid isPermaLink="false">hf:models:Younicorn/nllb-200-distilled-600M-CT2</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/nllb-200-distilled-600M-ONNX</title>
+      <link>https://huggingface.co/Younicorn/nllb-200-distilled-600M-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/nllb-200-distilled-600M-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/nomic-embed-text-v2-moe-ONNX</title>
+      <link>https://huggingface.co/Younicorn/nomic-embed-text-v2-moe-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/nomic-embed-text-v2-moe-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/snowflake-arctic-embed-l-v2.0-ONNX</title>
+      <link>https://huggingface.co/Younicorn/snowflake-arctic-embed-l-v2.0-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/snowflake-arctic-embed-l-v2.0-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/snowflake-arctic-embed-m-v2.0-ONNX</title>
+      <link>https://huggingface.co/Younicorn/snowflake-arctic-embed-m-v2.0-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/snowflake-arctic-embed-m-v2.0-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/whisper-base-ONNX</title>
+      <link>https://huggingface.co/Younicorn/whisper-base-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/whisper-base-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/whisper-large-v3-ONNX</title>
+      <link>https://huggingface.co/Younicorn/whisper-large-v3-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/whisper-large-v3-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/whisper-large-v3-turbo-CT2</title>
+      <link>https://huggingface.co/Younicorn/whisper-large-v3-turbo-CT2</link>
+      <guid isPermaLink="false">hf:models:Younicorn/whisper-large-v3-turbo-CT2</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/whisper-large-v3-turbo-ONNX</title>
+      <link>https://huggingface.co/Younicorn/whisper-large-v3-turbo-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/whisper-large-v3-turbo-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/whisper-medium-ONNX</title>
+      <link>https://huggingface.co/Younicorn/whisper-medium-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/whisper-medium-ONNX</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <category>huggingface</category>
+      <description></description>
+    </item>
+    <item>
+      <title>[Model] Younicorn/whisper-small-ONNX</title>
+      <link>https://huggingface.co/Younicorn/whisper-small-ONNX</link>
+      <guid isPermaLink="false">hf:models:Younicorn/whisper-small-ONNX</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <category>huggingface</category>
       <description></description>
