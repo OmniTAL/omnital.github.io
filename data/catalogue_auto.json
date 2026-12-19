@@ -2517,7 +2517,7 @@
    "kind": "hf_dataset",
    "categorie_key": "cat_Dataset",
    "type": "Dataset (Hugging Face)",
-   "taille": "10M<n<100M",
+   "taille": "100M<n<1B",
    "licence": "cc0-1.0",
    "licence_class": "open",
    "lien": "https://huggingface.co/datasets/gtak1/panlex-meanings",
@@ -2525,8 +2525,8 @@
    "focus": false,
    "region": "International",
    "description": {
-    "fr": "Jeu de données publié sur Hugging Face par gtak1 le 27 janvier 2026. Tâche : traduction automatique. Taille : 10M<n<100M. This is a dataset of words in several thousand languages, extracted from https://panlex.org.",
-    "en": "Dataset published on Hugging Face by gtak1 on 27 January 2026. Task: translation. Size: 10M<n<100M. This is a dataset of words in several thousand languages, extracted from https://panlex.org."
+    "fr": "Jeu de données publié sur Hugging Face par gtak1 le 27 janvier 2026. Tâche : traduction automatique. Taille : 100M<n<1B. This is a dataset of words in several thousand languages, extracted from https://panlex.org.",
+    "en": "Dataset published on Hugging Face by gtak1 on 27 January 2026. Task: translation. Size: 100M<n<1B. This is a dataset of words in several thousand languages, extracted from https://panlex.org."
    },
    "notice_by": "règles"
   },
@@ -3004,34 +3004,6 @@
    },
    "notice_by": "règles"
   },
-  "hf:datasets:SupriyoCode/flores200": {
-   "id": "hf:datasets:SupriyoCode/flores200",
-   "nom": "SupriyoCode/flores200",
-   "source": "veille",
-   "origin": "veille",
-   "provider": "huggingface",
-   "kind": "hf_dataset",
-   "categorie_key": "cat_Dataset",
-   "type": "Dataset (Hugging Face)",
-   "licence": "cc-by-sa-4.0",
-   "licence_class": "open",
-   "lien": "https://huggingface.co/datasets/SupriyoCode/flores200",
-   "added": "2025-12-18",
-   "focus": false,
-   "region": "International",
-   "description": {
-    "fr": "Jeu de données publié sur Hugging Face par SupriyoCode le 18 décembre 2025. Tâche : traduction automatique. >The creation of FLORES200 doubles the existing language coverage of FLORES-101.",
-    "en": "Dataset published on Hugging Face by SupriyoCode on 18 December 2025. Task: translation. >The creation of FLORES200 doubles the existing language coverage of FLORES-101."
-   },
-   "notice_by": "règles",
-   "lang_groups": [
-    "nationales"
-   ],
-   "lang_codes": [
-    "es",
-    "ar"
-   ]
-  },
   "hf:datasets:Tamazight-NLP/Beni-Mellal-Tamazight": {
    "id": "hf:datasets:Tamazight-NLP/Beni-Mellal-Tamazight",
    "nom": "Tamazight-NLP/Beni-Mellal-Tamazight",
@@ -3154,7 +3126,7 @@
    "kind": "hf_dataset",
    "categorie_key": "cat_Dataset",
    "type": "Dataset (Hugging Face)",
-   "taille": "100K<n<1M",
+   "taille": "1M<n<10M",
    "licence": "cc-by-4.0",
    "licence_class": "open",
    "lien": "https://huggingface.co/datasets/facebook/bouquet",
@@ -3175,8 +3147,8 @@
     "es"
    ],
    "description": {
-    "fr": "Jeu de données publié sur Hugging Face par facebook le 10 juin 2025. Tâche : traduction automatique. Taille : 100K<n<1M. BOUQuET 💐: Benchmark and Open initiative for Universal Quality Evaluation in Translation BOUQuET is a multi-way parallel, multi-centric and multi-register/domain dataset and benchmark for machine translation quality.",
-    "en": "Dataset published on Hugging Face by facebook on 10 June 2025. Task: translation. Size: 100K<n<1M. BOUQuET 💐: Benchmark and Open initiative for Universal Quality Evaluation in Translation BOUQuET is a multi-way parallel, multi-centric and multi-register/domain dataset and benchmark for machine translation quality."
+    "fr": "Jeu de données publié sur Hugging Face par facebook le 10 juin 2025. Tâche : traduction automatique. Taille : 1M<n<10M. BOUQuET 💐: Benchmark and Open initiative for Universal Quality Evaluation in Translation BOUQuET is a multi-way parallel, multi-centric and multi-register/domain dataset and benchmark for machine translation quality.",
+    "en": "Dataset published on Hugging Face by facebook on 10 June 2025. Task: translation. Size: 1M<n<10M. BOUQuET 💐: Benchmark and Open initiative for Universal Quality Evaluation in Translation BOUQuET is a multi-way parallel, multi-centric and multi-register/domain dataset and benchmark for machine translation quality."
    },
    "notice_by": "règles"
   },
@@ -3656,28 +3628,6 @@
    "description": {
     "fr": "Jeu de données publié sur Hugging Face par lindonghello le 25 avril 2026. Tâche : reconnaissance de la parole. Taille : 100K<n<1M. Meta Omnilingual ASR Corpus The Omnilingual ASR Corpus is a collection of spontaneous speech recordings and their transcriptions for 348 under-served languages.",
     "en": "Dataset published on Hugging Face by lindonghello on 25 April 2026. Task: automatic speech recognition. Size: 100K<n<1M. Meta Omnilingual ASR Corpus The Omnilingual ASR Corpus is a collection of spontaneous speech recordings and their transcriptions for 348 under-served languages."
-   },
-   "notice_by": "règles"
-  },
-  "hf:datasets:Sellopale/omnilingualpaleoi": {
-   "id": "hf:datasets:Sellopale/omnilingualpaleoi",
-   "nom": "Sellopale/omnilingualpaleoi",
-   "source": "veille",
-   "origin": "veille",
-   "provider": "huggingface",
-   "kind": "hf_dataset",
-   "categorie_key": "cat_Dataset",
-   "type": "Dataset (Hugging Face)",
-   "taille": "100K<n<1M",
-   "licence": "cc-by-4.0",
-   "licence_class": "open",
-   "lien": "https://huggingface.co/datasets/Sellopale/omnilingualpaleoi",
-   "added": "2025-12-18",
-   "focus": false,
-   "region": "International",
-   "description": {
-    "fr": "Jeu de données publié sur Hugging Face par Sellopale le 18 décembre 2025. Tâche : reconnaissance de la parole. Taille : 100K<n<1M. Meta Omnilingual ASR Corpus The Omnilingual ASR Corpus is a collection of spontaneous speech recordings and their transcriptions for 348 under-served languages.",
-    "en": "Dataset published on Hugging Face by Sellopale on 18 December 2025. Task: automatic speech recognition. Size: 100K<n<1M. Meta Omnilingual ASR Corpus The Omnilingual ASR Corpus is a collection of spontaneous speech recordings and their transcriptions for 348 under-served languages."
    },
    "notice_by": "règles"
   },
@@ -20579,8 +20529,8 @@
    "kind": "hf_model",
    "categorie_key": "cat_Model",
    "type": "Modèle (Hugging Face)",
-   "licence": "apache-2.0",
-   "licence_class": "open",
+   "licence": "other",
+   "licence_class": "unknown",
    "lien": "https://huggingface.co/agbalu/Dihya-5M",
    "added": "2026-08-23",
    "focus": true,
@@ -63882,7 +63832,7 @@
   },
   "zenodo:21832116": {
    "id": "zenodo:21832116",
-   "nom": "Thai SDG-labelled Text Corpus (v1.2)",
+   "nom": "Thai SDG-labelled Text Corpus (v1.3)",
    "source": "veille",
    "origin": "veille",
    "provider": "zenodo",
@@ -63892,13 +63842,13 @@
    "langue": "Tha",
    "licence": "cc-by-4.0",
    "licence_class": "open",
-   "lien": "https://zenodo.org/records/23182478",
+   "lien": "https://zenodo.org/records/25373297",
    "added": "2026-10-06",
    "focus": false,
    "region": "International",
    "description": {
-    "fr": "Jeu de données déposé sur Zenodo le 6 octobre 2026 par Chadarattanathiti, Purim, Jantakat, Yaowaret, Janruang, Jongkol. Langue(s) : tha. Licence : cc-by-4.0. Thai SDG-labelled Text Corpus (v1.2) The Thai SDG-labelled Text Corpus is a publicly available dataset for Sustainable Development Goal (SDG) text classification in Thai.",
-    "en": "Dataset deposited on Zenodo on 6 October 2026 by Chadarattanathiti, Purim, Jantakat, Yaowaret, Janruang, Jongkol. Language(s): tha. License: cc-by-4.0. Thai SDG-labelled Text Corpus (v1.2) The Thai SDG-labelled Text Corpus is a publicly available dataset for Sustainable Development Goal (SDG) text classification in Thai."
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Chadarattanathiti, Purim, Jantakat, Yaowaret, Janruang, Jongkol. Langue(s) : tha. Licence : cc-by-4.0. Thai SDG-labelled Text Corpus (v1.3) The Thai SDG-labelled Text Corpus is a publicly available dataset for Sustainable Development Goal (SDG) text classification in Thai.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Chadarattanathiti, Purim, Jantakat, Yaowaret, Janruang, Jongkol. Language(s): tha. License: cc-by-4.0. Thai SDG-labelled Text Corpus (v1.3) The Thai SDG-labelled Text Corpus is a publicly available dataset for Sustainable Development Goal (SDG) text classification in Thai."
    },
    "notice_by": "règles"
   },
@@ -76443,7 +76393,7 @@
    "type": "Jeu de données (Zenodo)",
    "licence": "cc-by-4.0",
    "licence_class": "open",
-   "lien": "https://zenodo.org/records/23362978",
+   "lien": "https://zenodo.org/records/25384806",
    "added": "2026-10-14",
    "focus": false,
    "region": "University of the Basque Country",
@@ -76453,8 +76403,8 @@
    "pays": "University of the Basque Country",
    "geo_precision": "lieu",
    "description": {
-    "fr": "Jeu de données déposé sur Zenodo le 14 octobre 2026 par Gómez Raya, Oliver, Navaridas Nalda, Fermín, González Marcos, Ana. Licence : cc-by-4.0. This dataset contains the anonymised responses (n = 480) collected through a validated 24-item online questionnaire administered to active Primary Education teachers across Spain.",
-    "en": "Dataset deposited on Zenodo on 14 October 2026 by Gómez Raya, Oliver, Navaridas Nalda, Fermín, González Marcos, Ana. License: cc-by-4.0. This dataset contains the anonymised responses (n = 480) collected through a validated 24-item online questionnaire administered to active Primary Education teachers across Spain."
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Gómez Raya, Oliver, Navaridas Nalda, Fermín, González Marcos, Ana. Licence : cc-by-4.0. This dataset contains the anonymised responses (n = 480) collected through a validated 24-item online questionnaire administered to active Primary Education teachers across Spain.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Gómez Raya, Oliver, Navaridas Nalda, Fermín, González Marcos, Ana. License: cc-by-4.0. This dataset contains the anonymised responses (n = 480) collected through a validated 24-item online questionnaire administered to active Primary Education teachers across Spain."
    },
    "notice_by": "règles"
   },
@@ -101521,8 +101471,8 @@
    "kind": "hf_model",
    "categorie_key": "cat_Model",
    "type": "Modèle (Hugging Face)",
-   "licence": "apache-2.0",
-   "licence_class": "open",
+   "licence": "other",
+   "licence_class": "unknown",
    "lien": "https://huggingface.co/agbalu/Dihya-22M",
    "added": "2026-11-02",
    "focus": true,
@@ -103085,13 +103035,13 @@
    "langue": "Eng",
    "licence": "cc-by-nc-nd-1.0",
    "licence_class": "open",
-   "lien": "https://zenodo.org/records/23883735",
+   "lien": "https://zenodo.org/records/25388485",
    "added": "2026-11-02",
    "focus": false,
    "region": "International",
    "description": {
-    "fr": "Jeu de données déposé sur Zenodo le 9 novembre 2026 par Ludwig-Maximilians-Universität München. Langue(s) : eng. Licence : cc-by-nc-nd-1.0. This repository contains the results of a research project which provides a benchmark dataset for extracting greenhouse gas emissions from corporate annual and sustainability reports.",
-    "en": "Dataset deposited on Zenodo on 9 November 2026 by Ludwig-Maximilians-Universität München. Language(s): eng. License: cc-by-nc-nd-1.0. This repository contains the results of a research project which provides a benchmark dataset for extracting greenhouse gas emissions from corporate annual and sustainability reports."
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Ludwig-Maximilians-Universität München. Langue(s) : eng. Licence : cc-by-nc-nd-1.0. This repository contains the results of a research project which provides a benchmark dataset for extracting greenhouse gas emissions from corporate annual and sustainability reports.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Ludwig-Maximilians-Universität München. Language(s): eng. License: cc-by-nc-nd-1.0. This repository contains the results of a research project which provides a benchmark dataset for extracting greenhouse gas emissions from corporate annual and sustainability reports."
    },
    "notice_by": "règles"
   },
@@ -117238,7 +117188,7 @@
    "langue": "Eng",
    "licence": "cc-by-4.0",
    "licence_class": "open",
-   "lien": "https://zenodo.org/records/24006248",
+   "lien": "https://zenodo.org/records/24774447",
    "added": "2026-11-07",
    "focus": false,
    "region": "Fondazione Bruno Kessler",
@@ -117248,8 +117198,8 @@
    "pays": "Fondazione Bruno Kessler",
    "geo_precision": "lieu",
    "description": {
-    "fr": "Jeu de données déposé sur Zenodo le 6 novembre 2026 par Pozza, Marco, Gabrielli, Silvia, Navarin, Nicolò. Langue(s) : eng. Licence : cc-by-4.0. This dataset accompanies the article \"Locally Deployed Large Language Models Versus Classical Machine Learning for Classifying Exacerbations of Chronic Obstructive Pulmonary Disease in Physician-Labeled Simulated Cases:…",
-    "en": "Dataset deposited on Zenodo on 6 November 2026 by Pozza, Marco, Gabrielli, Silvia, Navarin, Nicolò. Language(s): eng. License: cc-by-4.0. This dataset accompanies the article \"Locally Deployed Large Language Models Versus Classical Machine Learning for Classifying Exacerbations of Chronic Obstructive Pulmonary Disease in Physician-Labeled Simulated Cases:…"
+    "fr": "Jeu de données déposé sur Zenodo le 3 décembre 2026 par Pozza, Marco, Gabrielli, Silvia, Navarin, Nicolò. Langue(s) : eng. Licence : cc-by-4.0. This dataset accompanies the article \"Locally Deployed Large Language Models Versus Classical Machine Learning for Classifying Exacerbations of Chronic Obstructive Pulmonary Disease in Physician-Labeled Simulated Cases:…",
+    "en": "Dataset deposited on Zenodo on 3 December 2026 by Pozza, Marco, Gabrielli, Silvia, Navarin, Nicolò. Language(s): eng. License: cc-by-4.0. This dataset accompanies the article \"Locally Deployed Large Language Models Versus Classical Machine Learning for Classifying Exacerbations of Chronic Obstructive Pulmonary Disease in Physician-Labeled Simulated Cases:…"
    },
    "notice_by": "règles"
   },
@@ -118626,13 +118576,13 @@
    "langue": "Eng",
    "licence": "cc-by-4.0",
    "licence_class": "open",
-   "lien": "https://zenodo.org/records/25297402",
+   "lien": "https://zenodo.org/records/25386896",
    "added": "2026-11-08",
    "focus": false,
    "region": "International",
    "description": {
-    "fr": "Logiciel déposé sur Zenodo le 16 décembre 2026 par Varrato, Francesco. Langue(s) : eng. Licence : cc-by-4.0. Flicken ( https://flicken.ch ) is an independent, non-commercial Swiss public-interest website that helps people find electronics and household-appliance repair shops, enquire about spare parts, explore options for…",
-    "en": "Software deposited on Zenodo on 16 December 2026 by Varrato, Francesco. Language(s): eng. License: cc-by-4.0. Flicken ( https://flicken.ch ) is an independent, non-commercial Swiss public-interest website that helps people find electronics and household-appliance repair shops, enquire about spare parts, explore options for…"
+    "fr": "Logiciel déposé sur Zenodo le 18 décembre 2026 par Varrato, Francesco. Langue(s) : eng. Licence : cc-by-4.0. Flicken ( https://flicken.ch ) is an independent, non-commercial Swiss public-interest website that helps people find electronics and household-appliance repair shops, enquire about spare parts, explore options for…",
+    "en": "Software deposited on Zenodo on 18 December 2026 by Varrato, Francesco. Language(s): eng. License: cc-by-4.0. Flicken ( https://flicken.ch ) is an independent, non-commercial Swiss public-interest website that helps people find electronics and household-appliance repair shops, enquire about spare parts, explore options for…"
    },
    "notice_by": "règles"
   },
@@ -147393,7 +147343,7 @@
   },
   "zenodo:12110451": {
    "id": "zenodo:12110451",
-   "nom": "CorBo v0.10.2 — Corpus da Língua Bororo",
+   "nom": "CorBo v0.12.0 — Corpus da Língua Bororo",
    "source": "veille",
    "origin": "veille",
    "provider": "zenodo",
@@ -147403,13 +147353,13 @@
    "langue": "Bor",
    "licence": "cc-by-4.0",
    "licence_class": "open",
-   "lien": "https://zenodo.org/records/24539905",
+   "lien": "https://zenodo.org/records/25393533",
    "added": "2026-11-23",
    "focus": false,
    "region": "International",
    "description": {
-    "fr": "Jeu de données déposé sur Zenodo le 25 novembre 2026 par Ferraz Gerardi, Fabrício. Langue(s) : bor. Licence : cc-by-4.0. CorBo (Corpus da Língua Bororo) é um corpus documental e anotado da língua Bororo (Boe Ewadaru; ISO 639-3 bor), língua da família Bororo falada em Mato Grosso, Brasil, com anotação CoNLL-U (Universal Dependencies),…",
-    "en": "Dataset deposited on Zenodo on 25 November 2026 by Ferraz Gerardi, Fabrício. Language(s): bor. License: cc-by-4.0. CorBo (Corpus da Língua Bororo) é um corpus documental e anotado da língua Bororo (Boe Ewadaru; ISO 639-3 bor), língua da família Bororo falada em Mato Grosso, Brasil, com anotação CoNLL-U (Universal Dependencies),…"
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Ferraz Gerardi, Fabrício. Langue(s) : bor. Licence : cc-by-4.0. CorBo (Corpus da Língua Bororo) é um corpus documental e anotado da língua Bororo (Boe Ewadaru; ISO 639-3 bor), língua da família Bororo falada em Mato Grosso, Brasil, com anotação CoNLL-U (Universal Dependencies),…",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Ferraz Gerardi, Fabrício. Language(s): bor. License: cc-by-4.0. CorBo (Corpus da Língua Bororo) é um corpus documental e anotado da língua Bororo (Boe Ewadaru; ISO 639-3 bor), língua da família Bororo falada em Mato Grosso, Brasil, com anotação CoNLL-U (Universal Dependencies),…"
    },
    "notice_by": "règles"
   },
@@ -169903,7 +169853,7 @@
    "kind": "hf_dataset",
    "categorie_key": "cat_Dataset",
    "type": "Dataset (Hugging Face)",
-   "taille": "1K<n<10K",
+   "taille": "10M<n<100M",
    "licence": "cc-by-sa-3.0",
    "licence_class": "open",
    "lien": "https://huggingface.co/datasets/neppord/wikipedia",
@@ -169911,8 +169861,8 @@
    "focus": false,
    "region": "International",
    "description": {
-    "fr": "Jeu de données publié sur Hugging Face par neppord le 6 décembre 2026. Tâche : génération de texte. Taille : 1K<n<10K. Wikipedia Sidecar Subset (20231101.en-Qwen4-35B-A3B): Full-length Qwen/Qwen4-35B-A3B last hidden states (post-norm, centered fixed-scale int8 with step = std / 6 stored in ZSTD-1 Parquet) aligned 1:1 with 20231101.en…",
-    "en": "Dataset published on Hugging Face by neppord on 6 December 2026. Task: text generation. Size: 1K<n<10K. Wikipedia Sidecar Subset (20231101.en-Qwen4-35B-A3B): Full-length Qwen/Qwen4-35B-A3B last hidden states (post-norm, centered fixed-scale int8 with step = std / 6 stored in ZSTD-1 Parquet) aligned 1:1 with 20231101.en…"
+    "fr": "Jeu de données publié sur Hugging Face par neppord le 6 décembre 2026. Tâche : génération de texte. Taille : 10M<n<100M. Wikipedia Sidecar Subset (20231101.en-Qwen4-35B-A3B): Full-length Qwen/Qwen4-35B-A3B last hidden states (post-norm, centered fixed-scale int8 with step = std / 6 stored in ZSTD-1 Parquet) aligned 1:1 with 20231101.en…",
+    "en": "Dataset published on Hugging Face by neppord on 6 December 2026. Task: text generation. Size: 10M<n<100M. Wikipedia Sidecar Subset (20231101.en-Qwen4-35B-A3B): Full-length Qwen/Qwen4-35B-A3B last hidden states (post-norm, centered fixed-scale int8 with step = std / 6 stored in ZSTD-1 Parquet) aligned 1:1 with 20231101.en…"
    },
    "notice_by": "règles"
   },
@@ -172153,7 +172103,7 @@
    "kind": "hf_dataset",
    "categorie_key": "cat_Dataset",
    "type": "Dataset (Hugging Face)",
-   "taille": "1M<n<10M",
+   "taille": "10M<n<100M",
    "licence": "cc-by-nc-4.0",
    "licence_class": "open",
    "lien": "https://huggingface.co/datasets/Coleslaw2211/WorldSpeech",
@@ -172161,8 +172111,8 @@
    "focus": false,
    "region": "International",
    "description": {
-    "fr": "Jeu de données publié sur Hugging Face par Coleslaw2211 le 7 décembre 2026. Tâche : reconnaissance de la parole. Taille : 1M<n<10M. WorldSpeech 🎉 WorldSpeech has been accepted to NeurIPS 2026!",
-    "en": "Dataset published on Hugging Face by Coleslaw2211 on 7 December 2026. Task: automatic speech recognition. Size: 1M<n<10M. WorldSpeech 🎉 WorldSpeech has been accepted to NeurIPS 2026!"
+    "fr": "Jeu de données publié sur Hugging Face par Coleslaw2211 le 7 décembre 2026. Tâche : reconnaissance de la parole. Taille : 10M<n<100M. WorldSpeech 🎉 WorldSpeech has been accepted to NeurIPS 2026!",
+    "en": "Dataset published on Hugging Face by Coleslaw2211 on 7 December 2026. Task: automatic speech recognition. Size: 10M<n<100M. WorldSpeech 🎉 WorldSpeech has been accepted to NeurIPS 2026!"
    },
    "notice_by": "règles"
   },
@@ -174506,8 +174456,8 @@
    "categorie_key": "cat_Model",
    "type": "Modèle (Hugging Face)",
    "langue": "Kabyle",
-   "licence": "apache-2.0",
-   "licence_class": "open",
+   "licence": "other",
+   "licence_class": "unknown",
    "lien": "https://huggingface.co/agbalu/Jugurtha-2-9B-MLX-4bit",
    "added": "2026-12-09",
    "focus": true,
@@ -180546,13 +180496,13 @@
    "langue": "Por",
    "licence": "mit-license",
    "licence_class": "open",
-   "lien": "https://zenodo.org/records/25218012",
+   "lien": "https://zenodo.org/records/25399898",
    "added": "2026-12-11",
    "focus": false,
    "region": "International",
    "description": {
-    "fr": "Logiciel déposé sur Zenodo le 15 décembre 2026 par Tomaz Dionísio, André Luis. Langue(s) : por. Licence : mit-license. Código e saídas de referência de uma análise exploratória dos momentos magnéticos de 592 núcleos de A ímpar, feita com modelos de livro-texto: linhas de Schmidt, fator de redução de g_s, correção de Arima e Horie,…",
-    "en": "Software deposited on Zenodo on 15 December 2026 by Tomaz Dionísio, André Luis. Language(s): por. License: mit-license. Código e saídas de referência de uma análise exploratória dos momentos magnéticos de 592 núcleos de A ímpar, feita com modelos de livro-texto: linhas de Schmidt, fator de redução de g_s, correção de Arima e Horie,…"
+    "fr": "Logiciel déposé sur Zenodo le 18 décembre 2026 par Tomaz Dionísio, André Luis. Langue(s) : por. Licence : mit-license. Código e saídas de referência de uma análise exploratória dos momentos magnéticos de 592 núcleos de A ímpar, feita com modelos de livro-texto: linhas de Schmidt, fator de redução de g_s, correção de Arima e Horie,…",
+    "en": "Software deposited on Zenodo on 18 December 2026 by Tomaz Dionísio, André Luis. Language(s): por. License: mit-license. Código e saídas de referência de uma análise exploratória dos momentos magnéticos de 592 núcleos de A ímpar, feita com modelos de livro-texto: linhas de Schmidt, fator de redução de g_s, correção de Arima e Horie,…"
    },
    "notice_by": "règles"
   },
@@ -192228,8 +192178,8 @@
     "kmr"
    ],
    "description": {
-    "fr": "Jeu de données publié sur Hugging Face par TartarusXXX le 18 décembre 2026. Langue(s) : ku. Tâche : reconnaissance de la parole. Taille : 10K<n<100K. Northern Kurdish (Kurmanji): 72.5 h single long-form audio file kurdish_5gb.mp4 is a single audio-only MP4 (AAC 64 kbps, 16 kHz mono, 260,890 s ≈ 72.5 h).",
-    "en": "Dataset published on Hugging Face by TartarusXXX on 18 December 2026. Language(s): ku. Task: automatic speech recognition. Size: 10K<n<100K. Northern Kurdish (Kurmanji): 72.5 h single long-form audio file kurdish_5gb.mp4 is a single audio-only MP4 (AAC 64 kbps, 16 kHz mono, 260,890 s ≈ 72.5 h)."
+    "fr": "Jeu de données publié sur Hugging Face par TartarusXXX le 18 décembre 2026. Langue(s) : ku. Tâche : reconnaissance de la parole. Taille : 10K<n<100K. Northern Kurdish (Kurmanji): 72.5 h single long-form audio file kurdish_5gb.mp4 is a single audio-only MP4 holding lossless ALAC audio (16 kHz mono, 5.2 GB, 260,890 s ≈ 72.5 h).",
+    "en": "Dataset published on Hugging Face by TartarusXXX on 18 December 2026. Language(s): ku. Task: automatic speech recognition. Size: 10K<n<100K. Northern Kurdish (Kurmanji): 72.5 h single long-form audio file kurdish_5gb.mp4 is a single audio-only MP4 holding lossless ALAC audio (16 kHz mono, 5.2 GB, 260,890 s ≈ 72.5 h)."
    },
    "notice_by": "règles"
   },
@@ -193256,7 +193206,6 @@
    "kind": "hf_model",
    "categorie_key": "cat_Model",
    "type": "Modèle (Hugging Face)",
-   "langue": "Mt",
    "licence": "other",
    "licence_class": "unknown",
    "lien": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
@@ -193268,17 +193217,12 @@
    "lng": 14.5146,
    "pays": "Malte",
    "geo_precision": "langue",
-   "lang_groups": [
-    "mediterranee"
-   ],
-   "lang_codes": [
-    "mt"
-   ],
    "description": {
-    "fr": "Modèle publié sur Hugging Face par mistralai le 16 décembre 2026. Langue(s) : mt.",
-    "en": "Model published on Hugging Face by mistralai on 16 December 2026. Language(s): mt."
+    "fr": "Modèle publié sur Hugging Face par mistralai le 16 décembre 2026. Tâche : vision-langage.",
+    "en": "Model published on Hugging Face by mistralai on 16 December 2026. Task: image text to text."
    },
-   "notice_by": "règles"
+   "notice_by": "règles",
+   "trending": true
   },
   "hf:models:mistralai/NemoChonk-Flash-422B-A24B-Preview": {
    "id": "hf:models:mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -193289,7 +193233,6 @@
    "kind": "hf_model",
    "categorie_key": "cat_Model",
    "type": "Modèle (Hugging Face)",
-   "langue": "Mt",
    "licence": "other",
    "licence_class": "unknown",
    "lien": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
@@ -193301,17 +193244,12 @@
    "lng": 14.5146,
    "pays": "Malte",
    "geo_precision": "langue",
-   "lang_groups": [
-    "mediterranee"
-   ],
-   "lang_codes": [
-    "mt"
-   ],
    "description": {
-    "fr": "Modèle publié sur Hugging Face par mistralai le 16 décembre 2026. Langue(s) : mt.",
-    "en": "Model published on Hugging Face by mistralai on 16 December 2026. Language(s): mt."
+    "fr": "Modèle publié sur Hugging Face par mistralai le 16 décembre 2026. Tâche : vision-langage.",
+    "en": "Model published on Hugging Face by mistralai on 16 December 2026. Task: image text to text."
    },
-   "notice_by": "règles"
+   "notice_by": "règles",
+   "trending": true
   },
   "hf:models:rangerrRed/mimii-fan-6db-svm": {
    "id": "hf:models:rangerrRed/mimii-fan-6db-svm",
@@ -193760,8 +193698,8 @@
    "focus": false,
    "region": "International",
    "description": {
-    "fr": "Dépôt GitHub écrit en Shell, créé le 15 décembre 2026 par Digital-Peak-AI. One NVIDIA DGX Spark (GB10) running Hermes agents, Qwen images, scheduled H3 video and local speech. Thèmes : benchmarks, dgx-spark, fastvideo, gb10, hermes-agent.",
-    "en": "GitHub repository written in Shell, created on 15 December 2026 by Digital-Peak-AI. One NVIDIA DGX Spark (GB10) running Hermes agents, Qwen images, scheduled H3 video and local speech. Topics: benchmarks, dgx-spark, fastvideo, gb10, hermes-agent."
+    "fr": "Dépôt GitHub écrit en Python, créé le 15 décembre 2026 par Digital-Peak-AI. One NVIDIA DGX Spark (GB10) running Hermes agents, Qwen images, scheduled H3 video and local speech. Thèmes : benchmarks, dgx-spark, fastvideo, gb10, hermes-agent.",
+    "en": "GitHub repository written in Python, created on 15 December 2026 by Digital-Peak-AI. One NVIDIA DGX Spark (GB10) running Hermes agents, Qwen images, scheduled H3 video and local speech. Topics: benchmarks, dgx-spark, fastvideo, gb10, hermes-agent."
    },
    "notice_by": "règles"
   },
@@ -194242,6 +194180,2021 @@
    },
    "notice_by": "règles",
    "deadline_next": "2027-02-11"
+  },
+  "hf:datasets:lzrpw/toki-pona-mt-tatoeba": {
+   "id": "hf:datasets:lzrpw/toki-pona-mt-tatoeba",
+   "nom": "lzrpw/toki-pona-mt-tatoeba",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Dataset (Hugging Face)",
+   "taille": "1M<n<10M",
+   "licence": "cc-by-2.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/datasets/lzrpw/toki-pona-mt-tatoeba",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Jeu de données publié sur Hugging Face par lzrpw le 18 décembre 2026. Tâche : traduction automatique. Taille : 1M<n<10M. Toki pona machine translations of Tatoeba sentences 3,009,119 single sentences from Tatoeba in 44 languages, each with a machine translation into toki pona (29,241,205 toki pona words).",
+    "en": "Dataset published on Hugging Face by lzrpw on 18 December 2026. Task: translation. Size: 1M<n<10M. Toki pona machine translations of Tatoeba sentences 3,009,119 single sentences from Tatoeba in 44 languages, each with a machine translation into toki pona (29,241,205 toki pona words)."
+   },
+   "notice_by": "règles"
+  },
+  "hf:datasets:smia-ma/moroccan-ai-catalogue": {
+   "id": "hf:datasets:smia-ma/moroccan-ai-catalogue",
+   "nom": "smia-ma/moroccan-ai-catalogue",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Dataset (Hugging Face)",
+   "langue": "Arabe, Darija marocaine",
+   "taille": "n<1K",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/datasets/smia-ma/moroccan-ai-catalogue",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Maroc",
+   "city": "Maroc",
+   "lat": 33.5731,
+   "lng": -7.5898,
+   "pays": "Maroc",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "arabe",
+    "berbere",
+    "nationales"
+   ],
+   "lang_codes": [
+    "ary",
+    "zgh",
+    "ar"
+   ],
+   "description": {
+    "fr": "Jeu de données publié sur Hugging Face par smia-ma le 19 décembre 2026. Langue(s) : arabe, darija marocaine. Taille : n<1K. SMIA Moroccan AI Catalogue, edition 2026-12 Open, dated snapshot of the SMIA catalogues of the Moroccan AI ecosystem: 206 open-source AI projects (models, datasets, benchmarks, tools) made by Moroccans, in Morocco or…",
+    "en": "Dataset published on Hugging Face by smia-ma on 19 December 2026. Language(s): Arabic, Moroccan Arabic. Size: n<1K. SMIA Moroccan AI Catalogue, edition 2026-12 Open, dated snapshot of the SMIA catalogues of the Moroccan AI ecosystem: 206 open-source AI projects (models, datasets, benchmarks, tools) made by Moroccans, in Morocco or…"
+   },
+   "notice_by": "règles"
+  },
+  "hf:datasets:Ami1ne/BelTounsi": {
+   "id": "hf:datasets:Ami1ne/BelTounsi",
+   "nom": "Ami1ne/BelTounsi",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Dataset (Hugging Face)",
+   "langue": "Aeb, Arabe",
+   "taille": "10K<n<100K",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/datasets/Ami1ne/BelTounsi",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Tunisie",
+   "city": "Tunisie",
+   "lat": 36.8065,
+   "lng": 10.1815,
+   "pays": "Tunisie",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "arabe",
+    "nationales"
+   ],
+   "lang_codes": [
+    "aeb",
+    "ar-dial",
+    "ar"
+   ],
+   "description": {
+    "fr": "Jeu de données publié sur Hugging Face par Ami1ne le 29 octobre 2026. Langue(s) : aeb, arabe. Tâche : génération de texte. Taille : 10K<n<100K. BelTounsi Tunisian Arabic (Derja / Tounsi) text in both scripts: Arabic script and Latin-script Arabizi, plus a parallel Arabizi / Arabic-script subset.",
+    "en": "Dataset published on Hugging Face by Ami1ne on 29 October 2026. Language(s): aeb, Arabic. Task: text generation. Size: 10K<n<100K. BelTounsi Tunisian Arabic (Derja / Tounsi) text in both scripts: Arabic script and Latin-script Arabizi, plus a parallel Arabizi / Arabic-script subset."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:oxmo88/tiny-aya-earth-mlx-4bit": {
+   "id": "hf:models:oxmo88/tiny-aya-earth-mlx-4bit",
+   "nom": "oxmo88/tiny-aya-earth-mlx-4bit",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Ca, Gl, Eu, Mt",
+   "licence": "cc-by-nc-4.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/oxmo88/tiny-aya-earth-mlx-4bit",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Catalogne",
+   "city": "Catalogne",
+   "lat": 41.3874,
+   "lng": 2.1686,
+   "pays": "Catalogne",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "ca",
+    "gl",
+    "eu",
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par oxmo88 le 19 décembre 2026. Langue(s) : ca, gl, eu, mt. Tâche : génération de texte. Dérivé de CohereLabs/tiny-aya-earth.",
+    "en": "Model published on Hugging Face by oxmo88 on 19 December 2026. Language(s): ca, gl, eu, mt. Task: text generation. Fine-tuned from CohereLabs/tiny-aya-earth."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:harvadeeplabs/Panini-LID": {
+   "id": "hf:models:harvadeeplabs/Panini-LID",
+   "nom": "harvadeeplabs/Panini-LID",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Ca, Eu, Gl, Mt",
+   "licence": "apache-2.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/harvadeeplabs/Panini-LID",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Catalogne",
+   "city": "Catalogne",
+   "lat": 41.3874,
+   "lng": 2.1686,
+   "pays": "Catalogne",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "ca",
+    "eu",
+    "gl",
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par harvadeeplabs le 18 décembre 2026. Langue(s) : ca, eu, gl, mt. Tâche : classification audio.",
+    "en": "Model published on Hugging Face by harvadeeplabs on 18 December 2026. Language(s): ca, eu, gl, mt. Task: audio classification."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:vernacvla-italiae/nllb-200-3.3B-varieties-of-italy": {
+   "id": "hf:models:vernacvla-italiae/nllb-200-3.3B-varieties-of-italy",
+   "nom": "vernacvla-italiae/nllb-200-3.3B-varieties-of-italy",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Scn, Lij, Lmo, Vec",
+   "licence": "cc-by-nc-sa-4.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/vernacvla-italiae/nllb-200-3.3B-varieties-of-italy",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Sicile",
+   "city": "Sicile",
+   "lat": 38.1157,
+   "lng": 13.3615,
+   "pays": "Sicile",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "scn",
+    "lij",
+    "lmo",
+    "vec",
+    "fur",
+    "sc"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par vernacvla-italiae le 18 décembre 2026. Langue(s) : scn, lij, lmo, vec, fur. Tâche : traduction automatique. Dérivé de facebook/nllb-200-3.3B.",
+    "en": "Model published on Hugging Face by vernacvla-italiae on 18 December 2026. Language(s): scn, lij, lmo, vec, fur. Task: translation. Fine-tuned from facebook/nllb-200-3.3B."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:shameez/thestage-whisper-large-v3-turbo-int8-ov": {
+   "id": "hf:models:shameez/thestage-whisper-large-v3-turbo-int8-ov",
+   "nom": "shameez/thestage-whisper-large-v3-turbo-int8-ov",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/shameez/thestage-whisper-large-v3-turbo-int8-ov",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par shameez le 19 décembre 2026. Langue(s) : mt. Tâche : reconnaissance de la parole. Dérivé de TheStageAI/thewhisper-large-v3-turbo.",
+    "en": "Model published on Hugging Face by shameez on 19 December 2026. Language(s): mt. Task: automatic speech recognition. Fine-tuned from TheStageAI/thewhisper-large-v3-turbo."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B-Heretic": {
+   "id": "hf:models:nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B-Heretic",
+   "nom": "nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B-Heretic",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B-Heretic",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par nivvis le 19 décembre 2026. Langue(s) : mt. Tâche : vision-langage. Dérivé de mistralai/NemoChonk-Nano-95B-A7B-Preview.",
+    "en": "Model published on Hugging Face by nivvis on 19 December 2026. Language(s): mt. Task: image text to text. Fine-tuned from mistralai/NemoChonk-Nano-95B-A7B-Preview."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3": {
+   "id": "hf:models:turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3",
+   "nom": "turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par turboderp le 18 décembre 2026. Langue(s) : mt. Tâche : vision-langage. Dérivé de mistralai/NemoChonk-Nano-95B-A7B-Preview.",
+    "en": "Model published on Hugging Face by turboderp on 18 December 2026. Language(s): mt. Task: image text to text. Fine-tuned from mistralai/NemoChonk-Nano-95B-A7B-Preview."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated": {
+   "id": "hf:models:onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated",
+   "nom": "onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par onemunanoyo le 18 décembre 2026. Langue(s) : mt. Dérivé de mistralai/NemoChonk-Nano-95B-A7B-Preview.",
+    "en": "Model published on Hugging Face by onemunanoyo on 18 December 2026. Language(s): mt. Fine-tuned from mistralai/NemoChonk-Nano-95B-A7B-Preview."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:tlwu/NemoChonk-Nano-95B-A7B-Preview-ONNX": {
+   "id": "hf:models:tlwu/NemoChonk-Nano-95B-A7B-Preview-ONNX",
+   "nom": "tlwu/NemoChonk-Nano-95B-A7B-Preview-ONNX",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/tlwu/NemoChonk-Nano-95B-A7B-Preview-ONNX",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par tlwu le 18 décembre 2026. Langue(s) : mt. Dérivé de mistralai/NemoChonk-Nano-95B-A7B-Preview.",
+    "en": "Model published on Hugging Face by tlwu on 18 December 2026. Language(s): mt. Fine-tuned from mistralai/NemoChonk-Nano-95B-A7B-Preview."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B": {
+   "id": "hf:models:nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B",
+   "nom": "nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/nivvis/NemoChonk-Nano-Preview-REAP-77B-A7B",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par nivvis le 18 décembre 2026. Langue(s) : mt. Tâche : vision-langage. Dérivé de mistralai/NemoChonk-Nano-95B-A7B-Preview.",
+    "en": "Model published on Hugging Face by nivvis on 18 December 2026. Language(s): mt. Task: image text to text. Fine-tuned from mistralai/NemoChonk-Nano-95B-A7B-Preview."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B": {
+   "id": "hf:models:nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B",
+   "nom": "nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/nivvis/NemoChonk-Nano-Preview-REAP-73B-A7B",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par nivvis le 18 décembre 2026. Langue(s) : mt. Tâche : vision-langage. Dérivé de mistralai/NemoChonk-Nano-95B-A7B-Preview.",
+    "en": "Model published on Hugging Face by nivvis on 18 December 2026. Language(s): mt. Task: image text to text. Fine-tuned from mistralai/NemoChonk-Nano-95B-A7B-Preview."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:nivvis/NemoChonk-Flash-Preview-REAP-283B-A24B-MXFP8": {
+   "id": "hf:models:nivvis/NemoChonk-Flash-Preview-REAP-283B-A24B-MXFP8",
+   "nom": "nivvis/NemoChonk-Flash-Preview-REAP-283B-A24B-MXFP8",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/nivvis/NemoChonk-Flash-Preview-REAP-283B-A24B-MXFP8",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par nivvis le 18 décembre 2026. Langue(s) : mt. Tâche : vision-langage. Dérivé de mistralai/NemoChonk-Flash-422B-A24B-Preview.",
+    "en": "Model published on Hugging Face by nivvis on 18 December 2026. Language(s): mt. Task: image text to text. Fine-tuned from mistralai/NemoChonk-Flash-422B-A24B-Preview."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:MirilAI/Zeg-Smart-Mode-S1-mini-LoRA": {
+   "id": "hf:models:MirilAI/Zeg-Smart-Mode-S1-mini-LoRA",
+   "nom": "MirilAI/Zeg-Smart-Mode-S1-mini-LoRA",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/MirilAI/Zeg-Smart-Mode-S1-mini-LoRA",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par MirilAI le 18 décembre 2026. Langue(s) : mt. Dérivé de superwhisper/s1-mini-GGUF.",
+    "en": "Model published on Hugging Face by MirilAI on 18 December 2026. Language(s): mt. Fine-tuned from superwhisper/s1-mini-GGUF."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:EuLocal-Ai/NemoChonk-Flash-422B-A24B-IQ8R-Radiance": {
+   "id": "hf:models:EuLocal-Ai/NemoChonk-Flash-422B-A24B-IQ8R-Radiance",
+   "nom": "EuLocal-Ai/NemoChonk-Flash-422B-A24B-IQ8R-Radiance",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/EuLocal-Ai/NemoChonk-Flash-422B-A24B-IQ8R-Radiance",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par EuLocal-Ai le 18 décembre 2026. Langue(s) : mt.",
+    "en": "Model published on Hugging Face by EuLocal-Ai on 18 December 2026. Language(s): mt."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF": {
+   "id": "hf:models:unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+   "nom": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par unsloth le 18 décembre 2026. Langue(s) : mt. Dérivé de mistralai/NemoChonk-Nano-95B-A7B-Preview.",
+    "en": "Model published on Hugging Face by unsloth on 18 December 2026. Language(s): mt. Fine-tuned from mistralai/NemoChonk-Nano-95B-A7B-Preview."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:unsloth/NemoChonk-Nano-95B-A7B-Preview": {
+   "id": "hf:models:unsloth/NemoChonk-Nano-95B-A7B-Preview",
+   "nom": "unsloth/NemoChonk-Nano-95B-A7B-Preview",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par unsloth le 18 décembre 2026. Langue(s) : mt.",
+    "en": "Model published on Hugging Face by unsloth on 18 December 2026. Language(s): mt."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated-GGUF": {
+   "id": "hf:models:onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated-GGUF",
+   "nom": "onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated-GGUF",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/onemunanoyo/NemoChonk-Nano-95B-A7B-Preview-Abliterated-GGUF",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par onemunanoyo le 17 décembre 2026. Langue(s) : mt. Dérivé de mistralai/NemoChonk-Nano-95B-A7B-Preview.",
+    "en": "Model published on Hugging Face by onemunanoyo on 17 December 2026. Language(s): mt. Fine-tuned from mistralai/NemoChonk-Nano-95B-A7B-Preview."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:vultr/Mistral-Large-4-1T-A52B-GGUF": {
+   "id": "hf:models:vultr/Mistral-Large-4-1T-A52B-GGUF",
+   "nom": "vultr/Mistral-Large-4-1T-A52B-GGUF",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Mt",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/vultr/Mistral-Large-4-1T-A52B-GGUF",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Malte",
+   "city": "Malte",
+   "lat": 35.8989,
+   "lng": 14.5146,
+   "pays": "Malte",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "mt"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par vultr le 17 décembre 2026. Langue(s) : mt. Tâche : vision-langage. Dérivé de mistralai/Mistral-Large-4-1T-A52B.",
+    "en": "Model published on Hugging Face by vultr on 17 December 2026. Language(s): mt. Task: image text to text. Fine-tuned from mistralai/Mistral-Large-4-1T-A52B."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:Hieu510/vsl-svm": {
+   "id": "hf:models:Hieu510/vsl-svm",
+   "nom": "Hieu510/vsl-svm",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Svm",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/Hieu510/vsl-svm",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Molise",
+   "city": "Molise",
+   "lat": 41.8634,
+   "lng": 14.7178,
+   "pays": "Molise",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "mediterranee"
+   ],
+   "lang_codes": [
+    "svm"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par Hieu510 le 19 décembre 2026. Langue(s) : svm.",
+    "en": "Model published on Hugging Face by Hieu510 on 19 December 2026. Language(s): svm."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:measuredinstruments/bilmawen-e2b": {
+   "id": "hf:models:measuredinstruments/bilmawen-e2b",
+   "nom": "measuredinstruments/bilmawen-e2b",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Darija marocaine",
+   "licence": "apache-2.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/measuredinstruments/bilmawen-e2b",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Maroc",
+   "city": "Maroc",
+   "lat": 33.5731,
+   "lng": -7.5898,
+   "pays": "Maroc",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "arabe"
+   ],
+   "lang_codes": [
+    "ary",
+    "ar-dial"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par measuredinstruments le 17 décembre 2026. Langue(s) : darija marocaine. Tâche : génération de texte. Dérivé de google/gemma-4-E2B-it.",
+    "en": "Model published on Hugging Face by measuredinstruments on 17 December 2026. Language(s): Moroccan Arabic. Task: text generation. Fine-tuned from google/gemma-4-E2B-it."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:measuredinstruments/bilmawen-e4b-chat": {
+   "id": "hf:models:measuredinstruments/bilmawen-e4b-chat",
+   "nom": "measuredinstruments/bilmawen-e4b-chat",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Darija marocaine",
+   "licence": "apache-2.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/measuredinstruments/bilmawen-e4b-chat",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Maroc",
+   "city": "Maroc",
+   "lat": 33.5731,
+   "lng": -7.5898,
+   "pays": "Maroc",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "arabe"
+   ],
+   "lang_codes": [
+    "ary",
+    "ar-dial"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par measuredinstruments le 17 décembre 2026. Langue(s) : darija marocaine. Tâche : génération de texte. Dérivé de google/gemma-4-E4B-it.",
+    "en": "Model published on Hugging Face by measuredinstruments on 17 December 2026. Language(s): Moroccan Arabic. Task: text generation. Fine-tuned from google/gemma-4-E4B-it."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:measuredinstruments/bilmawen-e4b": {
+   "id": "hf:models:measuredinstruments/bilmawen-e4b",
+   "nom": "measuredinstruments/bilmawen-e4b",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Darija marocaine",
+   "licence": "apache-2.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/measuredinstruments/bilmawen-e4b",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Maroc",
+   "city": "Maroc",
+   "lat": 33.5731,
+   "lng": -7.5898,
+   "pays": "Maroc",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "arabe"
+   ],
+   "lang_codes": [
+    "ary",
+    "ar-dial"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par measuredinstruments le 17 décembre 2026. Langue(s) : darija marocaine. Tâche : génération de texte. Dérivé de google/gemma-4-E4B-it.",
+    "en": "Model published on Hugging Face by measuredinstruments on 17 December 2026. Language(s): Moroccan Arabic. Task: text generation. Fine-tuned from google/gemma-4-E4B-it."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:himibraa/darija-stt-whisper-turbo": {
+   "id": "hf:models:himibraa/darija-stt-whisper-turbo",
+   "nom": "himibraa/darija-stt-whisper-turbo",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Darija algérienne",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/himibraa/darija-stt-whisper-turbo",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Algérie",
+   "city": "Algérie",
+   "lat": 36.7538,
+   "lng": 3.0588,
+   "pays": "Algérie",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "arabe"
+   ],
+   "lang_codes": [
+    "arq",
+    "ary"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par himibraa le 18 décembre 2026. Langue(s) : darija algérienne. Tâche : reconnaissance de la parole. Dérivé de openai/whisper-large-v3-turbo.",
+    "en": "Model published on Hugging Face by himibraa on 18 December 2026. Language(s): Algerian Arabic. Task: automatic speech recognition. Fine-tuned from openai/whisper-large-v3-turbo."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:himibraa/darija-stt-cohere": {
+   "id": "hf:models:himibraa/darija-stt-cohere",
+   "nom": "himibraa/darija-stt-cohere",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "langue": "Darija algérienne",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/himibraa/darija-stt-cohere",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Algérie",
+   "city": "Algérie",
+   "lat": 36.7538,
+   "lng": 3.0588,
+   "pays": "Algérie",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "arabe"
+   ],
+   "lang_codes": [
+    "arq",
+    "ary"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par himibraa le 18 décembre 2026. Langue(s) : darija algérienne. Tâche : reconnaissance de la parole. Dérivé de CohereLabs/cohere-transcribe-2.0.",
+    "en": "Model published on Hugging Face by himibraa on 18 December 2026. Language(s): Algerian Arabic. Task: automatic speech recognition. Fine-tuned from CohereLabs/cohere-transcribe-2.0."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a035": {
+   "id": "hf:models:The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a035",
+   "nom": "The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a035",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a035",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "International",
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par The-Overfitter le 18 décembre 2026.",
+    "en": "Model published on Hugging Face by The-Overfitter on 18 December 2026."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a050": {
+   "id": "hf:models:The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a050",
+   "nom": "The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a050",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a050",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "International",
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par The-Overfitter le 18 décembre 2026.",
+    "en": "Model published on Hugging Face by The-Overfitter on 18 December 2026."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a050": {
+   "id": "hf:models:The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a050",
+   "nom": "The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a050",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/The-Overfitter/jais-3-7b-darija-cessation-ntp-jepa-body-a050",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "International",
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par The-Overfitter le 18 décembre 2026.",
+    "en": "Model published on Hugging Face by The-Overfitter on 18 December 2026."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a035": {
+   "id": "hf:models:The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a035",
+   "nom": "The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a035",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/The-Overfitter/jais-3-7b-darija-cessation-ntp-body-a035",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "International",
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par The-Overfitter le 18 décembre 2026.",
+    "en": "Model published on Hugging Face by The-Overfitter on 18 December 2026."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints": {
+   "id": "hf:models:Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints",
+   "nom": "Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/Yasserpkuyfdxfcghjnklm/DarijaNLI-Checkpoints",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Maroc",
+   "city": "Maroc",
+   "lat": 33.5731,
+   "lng": -7.5898,
+   "pays": "Maroc",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "arabe"
+   ],
+   "lang_codes": [
+    "ary"
+   ],
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par Yasserpkuyfdxfcghjnklm le 18 décembre 2026. Tâche : classification de textes.",
+    "en": "Model published on Hugging Face by Yasserpkuyfdxfcghjnklm on 18 December 2026. Task: text classification."
+   },
+   "notice_by": "règles"
+  },
+  "hf:datasets:HuggingFaceSwarms/antbench": {
+   "id": "hf:datasets:HuggingFaceSwarms/antbench",
+   "nom": "HuggingFaceSwarms/antbench",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Dataset (Hugging Face)",
+   "taille": "n<1K",
+   "licence": "apache-2.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/datasets/HuggingFaceSwarms/antbench",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "trending": true,
+   "description": {
+    "fr": "Jeu de données publié sur Hugging Face par HuggingFaceSwarms le 26 novembre 2026. Taille : n<1K. AntBench Real ants (Dreyer et al., PNAS, Movie S3) and eight AI models on the paper Gates level (antbench-ant-paper-gates), all on the same clock: 1 s of animation = 1 min of real time.",
+    "en": "Dataset published on Hugging Face by HuggingFaceSwarms on 26 November 2026. Size: n<1K. AntBench Real ants (Dreyer et al., PNAS, Movie S3) and eight AI models on the paper Gates level (antbench-ant-paper-gates), all on the same clock: 1 s of animation = 1 min of real time."
+   },
+   "notice_by": "règles"
+  },
+  "hf:datasets:Anthropic/EconomicIndex": {
+   "id": "hf:datasets:Anthropic/EconomicIndex",
+   "nom": "Anthropic/EconomicIndex",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Dataset (Hugging Face)",
+   "taille": "10M<n<100M",
+   "licence": "mit",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/datasets/Anthropic/EconomicIndex",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "États-Unis",
+   "city": "San Francisco",
+   "lat": 37.775,
+   "lng": -122.4194,
+   "pays": "États-Unis",
+   "geo_precision": "organisation",
+   "geo_source": "Hugging Face · Anthropic",
+   "trending": true,
+   "description": {
+    "fr": "Jeu de données publié sur Hugging Face par Anthropic le 6 février 2025. Taille : 10M<n<100M. The Anthropic Economic Index Overview The Anthropic Economic Index provides insights into how AI is being incorporated into real-world tasks across the modern economy.",
+    "en": "Dataset published on Hugging Face by Anthropic on 6 February 2025. Size: 10M<n<100M. The Anthropic Economic Index Overview The Anthropic Economic Index provides insights into how AI is being incorporated into real-world tasks across the modern economy."
+   },
+   "notice_by": "règles"
+  },
+  "hf:datasets:tiagozip/bilibili": {
+   "id": "hf:datasets:tiagozip/bilibili",
+   "nom": "tiagozip/bilibili",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Dataset (Hugging Face)",
+   "taille": "1B<n<10B",
+   "licence": "other",
+   "licence_class": "unknown",
+   "lien": "https://huggingface.co/datasets/tiagozip/bilibili",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "trending": true,
+   "description": {
+    "fr": "Jeu de données publié sur Hugging Face par tiagozip le 7 octobre 2026. Tâche : classification de textes. Taille : 1B<n<10B. Bilibili scrape public videos, comments, comment threads and danmaku from Bilibili.",
+    "en": "Dataset published on Hugging Face by tiagozip on 7 October 2026. Task: text classification. Size: 1B<n<10B. Bilibili scrape public videos, comments, comment threads and danmaku from Bilibili."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:meta-models/Muse-Glimmer-1.5-30B": {
+   "id": "hf:models:meta-models/Muse-Glimmer-1.5-30B",
+   "nom": "meta-models/Muse-Glimmer-1.5-30B",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "licence": "apache-2.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "trending": true,
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par meta-models le 10 décembre 2026. Tâche : vision-langage.",
+    "en": "Model published on Hugging Face by meta-models on 10 December 2026. Task: image text to text."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:nvidia/Qwen4-35B-A3B-NVFP4": {
+   "id": "hf:models:nvidia/Qwen4-35B-A3B-NVFP4",
+   "nom": "nvidia/Qwen4-35B-A3B-NVFP4",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "licence": "apache-2.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/nvidia/Qwen4-35B-A3B-NVFP4",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "États-Unis",
+   "city": "Santa Clara",
+   "lat": 37.35,
+   "lng": -121.9667,
+   "pays": "États-Unis",
+   "geo_precision": "organisation",
+   "geo_source": "Hugging Face · NVIDIA",
+   "trending": true,
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par nvidia le 14 décembre 2026. Tâche : génération de texte.",
+    "en": "Model published on Hugging Face by nvidia on 14 December 2026. Task: text generation."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:GeneralReasoning/Relic-Y2K-20B-Chat": {
+   "id": "hf:models:GeneralReasoning/Relic-Y2K-20B-Chat",
+   "nom": "GeneralReasoning/Relic-Y2K-20B-Chat",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "licence": "apache-2.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "trending": true,
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par GeneralReasoning le 17 décembre 2026. Tâche : génération de texte.",
+    "en": "Model published on Hugging Face by GeneralReasoning on 17 December 2026. Task: text generation."
+   },
+   "notice_by": "règles"
+  },
+  "hf:models:unsloth/Muse-Glimmer-1.5-30B-GGUF": {
+   "id": "hf:models:unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "nom": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "huggingface",
+   "kind": "hf_model",
+   "categorie_key": "cat_Model",
+   "type": "Modèle (Hugging Face)",
+   "licence": "apache-2.0",
+   "licence_class": "open",
+   "lien": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "trending": true,
+   "description": {
+    "fr": "Modèle publié sur Hugging Face par unsloth le 18 décembre 2026. Tâche : vision-langage.",
+    "en": "Model published on Hugging Face by unsloth on 18 December 2026. Task: image text to text."
+   },
+   "notice_by": "règles"
+  },
+  "gh:inessharbaoui/tunisian-sentiment-analysis": {
+   "id": "gh:inessharbaoui/tunisian-sentiment-analysis",
+   "nom": "inessharbaoui/tunisian-sentiment-analysis",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "github",
+   "kind": "github",
+   "categorie_key": "cat_Tool",
+   "type": "Dépôt GitHub",
+   "licence_class": "unknown",
+   "lien": "https://github.com/inessharbaoui/tunisian-sentiment-analysis",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Tunisie",
+   "city": "Tunisie",
+   "lat": 36.8065,
+   "lng": 10.1815,
+   "pays": "Tunisie",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "arabe"
+   ],
+   "lang_codes": [
+    "aeb"
+   ],
+   "description": {
+    "fr": "Dépôt GitHub écrit en Python, créé le 17 décembre 2026 par inessharbaoui. Sentiment analysis of Tunisian Arabic text using Machine Learning and Transformer models (XLM-RoBERTa), with FastAPI and Streamlit for prediction and visualization. Thèmes : deep-learning, fastapi, machine-learning, natural-language-processing, nlp.",
+    "en": "GitHub repository written in Python, created on 17 December 2026 by inessharbaoui. Sentiment analysis of Tunisian Arabic text using Machine Learning and Transformer models (XLM-RoBERTa), with FastAPI and Streamlit for prediction and visualization. Topics: deep-learning, fastapi, machine-learning, natural-language-processing, nlp."
+   },
+   "notice_by": "règles"
+  },
+  "gh:soukaynachmouri/reconnaissance-des-caract-res-manuscrits-tifinagh-avec-un-r-seau-lenet-5-impl-ment-": {
+   "id": "gh:soukaynachmouri/reconnaissance-des-caract-res-manuscrits-tifinagh-avec-un-r-seau-lenet-5-impl-ment-",
+   "nom": "soukaynachmouri/Reconnaissance-des-caract-res-manuscrits-Tifinagh-avec-un-r-seau-LeNet-5-impl-ment-",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "github",
+   "kind": "github",
+   "categorie_key": "cat_Tool",
+   "type": "Dépôt GitHub",
+   "licence_class": "unknown",
+   "lien": "https://github.com/soukaynachmouri/Reconnaissance-des-caract-res-manuscrits-Tifinagh-avec-un-r-seau-LeNet-5-impl-ment-",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Tamazgha",
+   "city": "Tamazgha",
+   "lat": 34.0209,
+   "lng": -6.8416,
+   "pays": "Tamazgha",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "berbere"
+   ],
+   "lang_codes": [
+    "zgh"
+   ],
+   "description": {
+    "fr": "Dépôt GitHub écrit en Jupyter Notebook, créé le 18 décembre 2026 par soukaynachmouri.",
+    "en": "GitHub repository written in Jupyter Notebook, created on 18 December 2026 by soukaynachmouri."
+   },
+   "notice_by": "règles"
+  },
+  "gh:soukaynachmouri/classification-des-caract-res-tifinagh-niveaux-de-gris-avec-un-r-seau-de-neurones-multiclasses": {
+   "id": "gh:soukaynachmouri/classification-des-caract-res-tifinagh-niveaux-de-gris-avec-un-r-seau-de-neurones-multiclasses",
+   "nom": "soukaynachmouri/Classification-des-Caract-res-Tifinagh-niveaux-de-gris-avec-un-R-seau-de-Neurones-Multiclasses",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "github",
+   "kind": "github",
+   "categorie_key": "cat_Tool",
+   "type": "Dépôt GitHub",
+   "licence_class": "unknown",
+   "lien": "https://github.com/soukaynachmouri/Classification-des-Caract-res-Tifinagh-niveaux-de-gris-avec-un-R-seau-de-Neurones-Multiclasses",
+   "added": "2026-12-19",
+   "focus": true,
+   "region": "Tamazgha",
+   "city": "Tamazgha",
+   "lat": 34.0209,
+   "lng": -6.8416,
+   "pays": "Tamazgha",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "berbere"
+   ],
+   "lang_codes": [
+    "zgh"
+   ],
+   "description": {
+    "fr": "Dépôt GitHub écrit en Jupyter Notebook, créé le 18 décembre 2026 par soukaynachmouri.",
+    "en": "GitHub repository written in Jupyter Notebook, created on 18 December 2026 by soukaynachmouri."
+   },
+   "notice_by": "règles"
+  },
+  "gh:larrywg/freedive": {
+   "id": "gh:larrywg/freedive",
+   "nom": "LarryWg/freedive",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "github",
+   "kind": "github",
+   "categorie_key": "cat_Tool",
+   "type": "Dépôt GitHub",
+   "licence": "MIT",
+   "licence_class": "open",
+   "lien": "https://github.com/LarryWg/freedive",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Canada",
+   "city": "Vancouver",
+   "lat": 49.2609,
+   "lng": -123.114,
+   "pays": "Canada",
+   "geo_precision": "organisation",
+   "geo_source": "GitHub · Larry Wang",
+   "description": {
+    "fr": "Dépôt GitHub écrit en Kotlin, créé le 16 décembre 2026 par LarryWg. An open-source Skydive alternative for Android. Thèmes : ai-agents, ai-assistants, android, android-automation, computer-use.",
+    "en": "GitHub repository written in Kotlin, created on 16 December 2026 by LarryWg. An open-source Skydive alternative for Android. Topics: ai-agents, ai-assistants, android, android-automation, computer-use."
+   },
+   "notice_by": "règles"
+  },
+  "gh:generated-computers/gcpu": {
+   "id": "gh:generated-computers/gcpu",
+   "nom": "Generated-Computers/GCPU",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "github",
+   "kind": "github",
+   "categorie_key": "cat_Tool",
+   "type": "Dépôt GitHub",
+   "licence": "Apache-2.0",
+   "licence_class": "open",
+   "lien": "https://github.com/Generated-Computers/GCPU",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "États-Unis",
+   "city": "États-Unis d'Amérique",
+   "lat": 39.7837,
+   "lng": -100.4459,
+   "pays": "États-Unis",
+   "geo_precision": "organisation",
+   "geo_source": "GitHub · Generated Computers",
+   "description": {
+    "fr": "Dépôt GitHub écrit en Python, créé le 9 décembre 2026 par Generated-Computers. The operating system for AI agents, running entirely inside the GPU. Thèmes : agents, coding-agents, inference, inference-engine, inference-server.",
+    "en": "GitHub repository written in Python, created on 9 December 2026 by Generated-Computers. The operating system for AI agents, running entirely inside the GPU. Topics: agents, coding-agents, inference, inference-engine, inference-server."
+   },
+   "notice_by": "règles"
+  },
+  "gh:sharpmotormanstrike/end-to-end-encrypted-messenger": {
+   "id": "gh:sharpmotormanstrike/end-to-end-encrypted-messenger",
+   "nom": "sharpmotormanstrike/end-to-end-encrypted-messenger",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "github",
+   "kind": "github",
+   "categorie_key": "cat_Tool",
+   "type": "Dépôt GitHub",
+   "licence": "NOASSERTION",
+   "licence_class": "unknown",
+   "lien": "https://github.com/sharpmotormanstrike/end-to-end-encrypted-messenger",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Dépôt GitHub écrit en Python, créé le 18 décembre 2026 par sharpmotormanstrike. End-to-End Encrypted Messenger is a private communication app that secures texts, voice calls, and file transfers on the sender's device so only the intended recipient can decrypt them. Thèmes : automatic-speech-recognition, conformer, contextnet, ctc, deepspeech2.",
+    "en": "GitHub repository written in Python, created on 18 December 2026 by sharpmotormanstrike. End-to-End Encrypted Messenger is a private communication app that secures texts, voice calls, and file transfers on the sender's device so only the intended recipient can decrypt them. Topics: automatic-speech-recognition, conformer, contextnet, ctc, deepspeech2."
+   },
+   "notice_by": "règles"
+  },
+  "gh:programmersd21/scribe": {
+   "id": "gh:programmersd21/scribe",
+   "nom": "programmersd21/scribe",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "github",
+   "kind": "github",
+   "categorie_key": "cat_Tool",
+   "type": "Dépôt GitHub",
+   "licence": "MIT",
+   "licence_class": "open",
+   "lien": "https://github.com/programmersd21/scribe",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Inde",
+   "city": "Inde",
+   "lat": 22.3511,
+   "lng": 78.6677,
+   "pays": "Inde",
+   "geo_precision": "organisation",
+   "geo_source": "GitHub · soumalya das",
+   "description": {
+    "fr": "Dépôt GitHub écrit en Rust, créé le 21 novembre 2026 par programmersd21. local, offline, cpu-only speech to text in the terminal | whisper.cpp + ratatui Thèmes : asr, audio, cli, cpu, crossterm.",
+    "en": "GitHub repository written in Rust, created on 21 November 2026 by programmersd21. local, offline, cpu-only speech to text in the terminal | whisper.cpp + ratatui Topics: asr, audio, cli, cpu, crossterm."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25410108": {
+   "id": "zenodo:25410108",
+   "nom": "Reproducibility Package and Benchmark Artifacts for \"AI-Assisted Comparative Research as a Method of Scientific Discovery\"",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25410109",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Beihang University",
+   "city": "北京航空航天大学(学院路校区)",
+   "lat": 39.9809,
+   "lng": 116.341,
+   "pays": "Beihang University",
+   "geo_precision": "lieu",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 19 décembre 2026 par Li, Ming. Licence : cc-by-4.0. Complete open-artifact reproducibility package accompanying the manuscript AI-Assisted Comparative Research as a Method of Scientific Discovery: Typed Relational Schemas, Causal Mismatch Audits, and Executable…",
+    "en": "Dataset deposited on Zenodo on 19 December 2026 by Li, Ming. License: cc-by-4.0. Complete open-artifact reproducibility package accompanying the manuscript AI-Assisted Comparative Research as a Method of Scientific Discovery: Typed Relational Schemas, Causal Mismatch Audits, and Executable…"
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25366022": {
+   "id": "zenodo:25366022",
+   "nom": "Doc2Validate research records and code for human–AI pre-ingest curation of scientific datasets",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "langue": "Eng",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25366023",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 19 décembre 2026 par Wang, Lu, Zhang, Zhixiong. Langue(s) : eng. Licence : cc-by-4.0. This archive accompanies the study “Human–AI pre-ingest curation of scientific datasets for long-term preservation”.",
+    "en": "Dataset deposited on Zenodo on 19 December 2026 by Wang, Lu, Zhang, Zhixiong. Language(s): eng. License: cc-by-4.0. This archive accompanies the study “Human–AI pre-ingest curation of scientific datasets for long-term preservation”."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:21096171": {
+   "id": "zenodo:21096171",
+   "nom": "A county-level spatiotemporal dataset of land transfer disputes in China",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "langue": "Eng",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25333447",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 17 décembre 2026 par Wang, Shuoyi, Guo, Yuanzhi, Li, Xuhong. Langue(s) : eng. Licence : cc-by-4.0. This dataset contains document-level records of land transfer disputes in China derived from China Judgments Online.",
+    "en": "Dataset deposited on Zenodo on 17 December 2026 by Wang, Shuoyi, Guo, Yuanzhi, Li, Xuhong. Language(s): eng. License: cc-by-4.0. This dataset contains document-level records of land transfer disputes in China derived from China Judgments Online."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25401872": {
+   "id": "zenodo:25401872",
+   "nom": "When Should an AI Reviewer Speak Up? Finding Verification and Decision-Making in Agentic Code Review Skills",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25401873",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 19 décembre 2026 par Annonymous. Licence : cc-by-4.0. A defect absent from an AI-generated review may have escaped detection or fallen below the agent's reporting threshold.",
+    "en": "Dataset deposited on Zenodo on 19 December 2026 by Annonymous. License: cc-by-4.0. A defect absent from an AI-generated review may have escaped detection or fallen below the agent's reporting threshold."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25400163": {
+   "id": "zenodo:25400163",
+   "nom": "Pragmatic Hostility in Human–Chatbot Interactions: A Hybrid Corpus of 1,200 User Utterances",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "langue": "Eng",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25400164",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Arab International University",
+   "city": "Université Internationale Arabe",
+   "lat": 33.174,
+   "lng": 36.2914,
+   "pays": "Arab International University",
+   "geo_precision": "lieu",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Barhoum, Tarek. Langue(s) : eng. Licence : cc-by-4.0. This dataset comprises a hybrid corpus of 1,200 user utterance records developed to support research on rudeness, aggression, and abuse in human–AI chatbot interactions.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Barhoum, Tarek. Language(s): eng. License: cc-by-4.0. This dataset comprises a hybrid corpus of 1,200 user utterance records developed to support research on rudeness, aggression, and abuse in human–AI chatbot interactions."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25376460": {
+   "id": "zenodo:25376460",
+   "nom": "Corpus-specific evaluation of retrieval-augmented generation for MMC knowledge management: code, query specifications and results",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "langue": "Eng",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25376461",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "University College Dublin",
+   "city": "University College Dublin (Belfield Campus)",
+   "lat": 53.3068,
+   "lng": -6.2246,
+   "pays": "University College Dublin",
+   "geo_precision": "lieu",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Dede, Gökhan, Kinnane, Oliver, Raffoul, Samar. Langue(s) : eng. Licence : cc-by-4.0. This deposit accompanies the article \"Corpus-Specific Evaluation of Retrieval-Augmented Generation for Modern Methods of Construction Knowledge Management in Irish Housing\" by G.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Dede, Gökhan, Kinnane, Oliver, Raffoul, Samar. Language(s): eng. License: cc-by-4.0. This deposit accompanies the article \"Corpus-Specific Evaluation of Retrieval-Augmented Generation for Modern Methods of Construction Knowledge Management in Irish Housing\" by G."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25399802": {
+   "id": "zenodo:25399802",
+   "nom": "SUN'IY INTELLEKT ASOSIDAGI VIRTUAL BEMORLAR YORDAMIDA TIBBIYOT TALABALARINING KLINIK FIKRLASHI VA DIAGNOSTIK QAROR QABUL QILISH KOMPETENTLIGINI RIVOJLANTIRISH: TIZIMLI SHARH VA AMALIY MODEL",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "langue": "Uzb",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25399803",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 19 décembre 2026 par Abdukodirov Sherzod Taxirovich. Langue(s) : uzb. Licence : cc-by-4.0. Ushbu tizimli sharh va amaliy modelda sun'iy intellekt (SI) hamda katta til modellari (LLM) asosida yaratilgan virtual bemorlarning tibbiyot talabalarida klinik fikrlash, anamnez yig'ish va diagnostik qaror qabul qilish…",
+    "en": "Dataset deposited on Zenodo on 19 December 2026 by Abdukodirov Sherzod Taxirovich. Language(s): uzb. License: cc-by-4.0. Ushbu tizimli sharh va amaliy modelda sun'iy intellekt (SI) hamda katta til modellari (LLM) asosida yaratilgan virtual bemorlarning tibbiyot talabalarida klinik fikrlash, anamnez yig'ish va diagnostik qaror qabul qilish…"
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25398262": {
+   "id": "zenodo:25398262",
+   "nom": "Anonymous Clinician Survey Responses on Virtual Patient Advocate for NICU Families",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "langue": "Eng",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25398263",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Tulane University",
+   "city": "Université Tulane",
+   "lat": 29.9412,
+   "lng": -90.1201,
+   "pays": "Tulane University",
+   "geo_precision": "lieu",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Rahman, Ashiqur, Sermet, Yusuf, Howell, Meghan. Langue(s) : eng. Licence : cc-by-4.0. Parents leaving the neonatal intensive care unit (NICU) must follow complex written instructions, although limited health literacy is common in this group.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Rahman, Ashiqur, Sermet, Yusuf, Howell, Meghan. Language(s): eng. License: cc-by-4.0. Parents leaving the neonatal intensive care unit (NICU) must follow complex written instructions, although limited health literacy is common in this group."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:19949737": {
+   "id": "zenodo:19949737",
+   "nom": "IAM On-Line Handwriting Database",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "licence": "cc-by-nc-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/19949738",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Luleå University of Technology",
+   "city": "Luleå tekniska universitet",
+   "lat": 65.6183,
+   "lng": 22.138,
+   "pays": "Luleå University of Technology",
+   "geo_precision": "lieu",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 16 janvier 2006 par Liwicki, Marcus, Bunke, Horst. Licence : cc-by-nc-4.0. The IAM On-Line Handwriting Database (IAM-OnDB) contains forms of handwritten English text acquired on a whiteboard.",
+    "en": "Dataset deposited on Zenodo on 16 January 2006 by Liwicki, Marcus, Bunke, Horst. License: cc-by-nc-4.0. The IAM On-Line Handwriting Database (IAM-OnDB) contains forms of handwritten English text acquired on a whiteboard."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25397755": {
+   "id": "zenodo:25397755",
+   "nom": "[DATASET] Analysis of Comments on TikTok Using NLP Techniques to Detect Electoral Trends.",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25397756",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Universidad de Guanajuato",
+   "city": "Universidad de Guanajuato",
+   "lat": 28.6985,
+   "lng": -106.1339,
+   "pays": "Universidad de Guanajuato",
+   "geo_precision": "lieu",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Díaz-Pacheco, Angel, Guerrero-Rodríguez, Rafael, Aranda, Ramón. Licence : cc-by-4.0. This dataset comprises a corpus of 50,000 user-generated comments collected from TikTok to analyze public sentiment and electoral preferences leading up to the June 2024 Mexican presidential election.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Díaz-Pacheco, Angel, Guerrero-Rodríguez, Rafael, Aranda, Ramón. License: cc-by-4.0. This dataset comprises a corpus of 50,000 user-generated comments collected from TikTok to analyze public sentiment and electoral preferences leading up to the June 2024 Mexican presidential election."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25397613": {
+   "id": "zenodo:25397613",
+   "nom": "[DATASET] AI-driven analysis of hotel digital reputation: insights from a Mexican destination",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25397614",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Universidad de Guanajuato",
+   "city": "Universidad de Guanajuato",
+   "lat": 28.6985,
+   "lng": -106.1339,
+   "pays": "Universidad de Guanajuato",
+   "geo_precision": "lieu",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Guerrero-Rodríguez, Rafael, Alvarez Carmona, Miguel Ángel, Aranda, Ramón. Licence : cc-by-4.0. This dataset comprises a corpus of 69,986 online user-generated reviews evaluating the hospitality sector of a mid-sized, historically under-researched tourist destination in Mexico.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Guerrero-Rodríguez, Rafael, Alvarez Carmona, Miguel Ángel, Aranda, Ramón. License: cc-by-4.0. This dataset comprises a corpus of 69,986 online user-generated reviews evaluating the hospitality sector of a mid-sized, historically under-researched tourist destination in Mexico."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25367682": {
+   "id": "zenodo:25367682",
+   "nom": "MOVESAI replication data and models: Seconds-Scale County Emissions with MOVESAI for Climate and Air Quality Planning",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "langue": "Eng",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25367683",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Fraser, Timothy, Jaramillo, Jonathan, Shao, Gengkun. Langue(s) : eng. Licence : cc-by-4.0. This Dataset The training data and trained models behind MOVESAI, a machine-learning surrogate of EPA's MOVES model that estimates county on-road emissions in seconds.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Fraser, Timothy, Jaramillo, Jonathan, Shao, Gengkun. Language(s): eng. License: cc-by-4.0. This Dataset The training data and trained models behind MOVESAI, a machine-learning surrogate of EPA's MOVES model that estimates county on-road emissions in seconds."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25393476": {
+   "id": "zenodo:25393476",
+   "nom": "Replication Package for \"Revisiting Clone Evolution in Deep Learning Frameworks\"",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25393477",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Sousa, Denis, Paixao, Matheus, Krinke, Jens. Licence : cc-by-4.0. Clone coverage is the share of a code base that belongs to code clones.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Sousa, Denis, Paixao, Matheus, Krinke, Jens. License: cc-by-4.0. Clone coverage is the share of a code base that belongs to code clones."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25393301": {
+   "id": "zenodo:25393301",
+   "nom": "Replication data for What panel agreement can miss in LLM-assisted document coding: Evidence from Chilean accreditation",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25393302",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Universidad de Valparaíso",
+   "city": "Universidad de Valparaíso",
+   "lat": -33.0439,
+   "lng": -71.6171,
+   "pays": "Universidad de Valparaíso",
+   "geo_precision": "lieu",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Jeria Madariaga, Álvaro, Narea Veas, María Soledad, Aravena Vivar, Marco. Licence : cc-by-4.0. This dataset accompanies a study of how coding-panel agreement changes when a language model takes the place of an expert coder.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Jeria Madariaga, Álvaro, Narea Veas, María Soledad, Aravena Vivar, Marco. License: cc-by-4.0. This dataset accompanies a study of how coding-panel agreement changes when a language model takes the place of an expert coder."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25384557": {
+   "id": "zenodo:25384557",
+   "nom": "Lista ostrzeżeń publicznych KNF jako plik / Public warning list of the Polish Financial Supervision Authority (KNF) as a file",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "langue": "Pol",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25384558",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Błażewski, Rafał. Langue(s) : pol. Licence : cc-by-4.0. PL. Lista ostrzeżeń publicznych Komisji Nadzoru Finansowego jako plik, wersja 2026-12-18 (migawka strony KNF z 17 grudnia 2026 roku): wszystkie 664 wpisy o 729 podmiotach, wobec których KNF zawiadomiła prokuraturę o…",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Błażewski, Rafał. Language(s): pol. License: cc-by-4.0. PL. Lista ostrzeżeń publicznych Komisji Nadzoru Finansowego jako plik, wersja 2026-12-18 (migawka strony KNF z 17 grudnia 2026 roku): wszystkie 664 wpisy o 729 podmiotach, wobec których KNF zawiadomiła prokuraturę o…"
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:23200715": {
+   "id": "zenodo:23200715",
+   "nom": "Replication Artifact for \"Correct Answers, Compromised Explanations: Premise Dependence in Conversational AI and Effects on Human Judgments of Premise Support\"",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/23200716",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Anonymous. Licence : cc-by-4.0. This replication artifact accompanies the manuscript Correct Answers, Compromised Explanations: Premise Dependence in Conversational AI and Effects on Human Judgments of Premise Support .",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Anonymous. License: cc-by-4.0. This replication artifact accompanies the manuscript Correct Answers, Compromised Explanations: Premise Dependence in Conversational AI and Effects on Human Judgments of Premise Support ."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25371222": {
+   "id": "zenodo:25371222",
+   "nom": "AIRISP: A Knowledge Graph Aligning AI Incidents with Risks through Risk patterns",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "langue": "Eng",
+   "licence": "cc-by-sa-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25371223",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Vienna University of Economics and Business",
+   "city": "Wirtschaftsuniversität Wien",
+   "lat": 48.2136,
+   "lng": 16.4082,
+   "pays": "Vienna University of Economics and Business",
+   "geo_precision": "lieu",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Ikhsan, Muhammad. Langue(s) : eng. Licence : cc-by-sa-4.0. AIRISP-KG links 133 risk entries of the IBM AI Risk Atlas, the MIT AI Risk Repository and the OWASP Top 10 for LLM Applications to 3,815 risk patterns, i.e., recurring AI workflows and contexts of use under which a…",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Ikhsan, Muhammad. Language(s): eng. License: cc-by-sa-4.0. AIRISP-KG links 133 risk entries of the IBM AI Risk Atlas, the MIT AI Risk Repository and the OWASP Top 10 for LLM Applications to 3,815 risk patterns, i.e., recurring AI workflows and contexts of use under which a…"
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25337927": {
+   "id": "zenodo:25337927",
+   "nom": "Data and code: Language-model analysis agents produce false positives on null biological data under neutral requests and differ in what they disclose",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "langue": "Eng",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25337928",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Universidad de Los Andes",
+   "city": "Universidad de los Andes",
+   "lat": 4.6014,
+   "lng": -74.0649,
+   "pays": "Universidad de Los Andes",
+   "geo_precision": "lieu",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 17 décembre 2026 par Moreno, David P. R., Cruz, Juan C., Reyes, Luis H.. Langue(s) : eng. Licence : cc-by-4.0. Data and code for the article \"Language-model analysis agents produce false positives on null biological data under neutral requests and differ in what they disclose\".",
+    "en": "Dataset deposited on Zenodo on 17 December 2026 by Moreno, David P. R., Cruz, Juan C., Reyes, Luis H.. Language(s): eng. License: cc-by-4.0. Data and code for the article \"Language-model analysis agents produce false positives on null biological data under neutral requests and differ in what they disclose\"."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25379457": {
+   "id": "zenodo:25379457",
+   "nom": "Arabic-Source Borrowing in English Wiktionary: Category-Derived Tables for 267 Recipient Languages and 19 Arabic Dialects (Dump of 1 July 2026)",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "langue": "Ara",
+   "licence": "cc-by-sa-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25379458",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Monde arabe",
+   "city": "Monde arabe",
+   "lat": 30.0444,
+   "lng": 31.2357,
+   "pays": "Monde arabe",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "nationales"
+   ],
+   "lang_codes": [
+    "ar"
+   ],
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Al-Said, Almoataz B.. Langue(s) : arabe. Licence : cc-by-sa-4.0. Data record of the WIKIATHAR project, accompanying a study of documented Arabic lexical borrowing in the English Wiktionary.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Al-Said, Almoataz B.. Language(s): Arabic. License: cc-by-sa-4.0. Data record of the WIKIATHAR project, accompanying a study of documented Arabic lexical borrowing in the English Wiktionary."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25376798": {
+   "id": "zenodo:25376798",
+   "nom": "THE ROLE OF THE SIX-VOLUME EXPLANATORY DICTIONARY OF THE UZBEK LANGUAGE IN FORMING HYPONYMIC RELATIONS IN THE NATIONAL CORPUS",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25376799",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par N.H.Sayfullayev, Worldly Knowledge Publishing Centre. Licence : cc-by-4.0. The study examines how the six-volume “Oʻzbek tilining izohli lugʻati” (Explanatory Dictionary of the Uzbek Language) can be used to form hyponymic relations in the National Corpus of the Uzbek language.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by N.H.Sayfullayev, Worldly Knowledge Publishing Centre. License: cc-by-4.0. The study examines how the six-volume “Oʻzbek tilining izohli lugʻati” (Explanatory Dictionary of the Uzbek Language) can be used to form hyponymic relations in the National Corpus of the Uzbek language."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25375618": {
+   "id": "zenodo:25375618",
+   "nom": "CONCEPTUAL METAPHORS IN ECONOMIC DISCOURSE: A COMPARATIVE STUDY OF ENGLISH, RUSSIAN AND UZBEK",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25375619",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par Liliya Kambarova, Worldly Knowledge Publishing Centre. Licence : cc-by-4.0. Conceptual metaphor has established itself as a central instrument for explaining how specialized knowledge is communicated, yet the metaphorical structuring of economic discourse has been studied almost exclusively…",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by Liliya Kambarova, Worldly Knowledge Publishing Centre. License: cc-by-4.0. Conceptual metaphor has established itself as a central instrument for explaining how specialized knowledge is communicated, yet the metaphorical structuring of economic discourse has been studied almost exclusively…"
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25402191": {
+   "id": "zenodo:25402191",
+   "nom": "SCRIBE: Social Cross-Robot Interface for Behavior Execution",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_software",
+   "categorie_key": "cat_Tool",
+   "type": "Logiciel (Zenodo)",
+   "licence": "mit-license",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25402192",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Logiciel déposé sur Zenodo le 19 décembre 2026 par Wilson, Willie, Mealey, Maddie. Licence : mit-license. First public release of SCRIBE (Social Cross-Robot Interface for Behavior Execution) A shared /social_robot/* ROS 2 Humble service interface for speech, eyes, gaze, head gestures, and pointing Backends for Misty II real…",
+    "en": "Software deposited on Zenodo on 19 December 2026 by Wilson, Willie, Mealey, Maddie. License: mit-license. First public release of SCRIBE (Social Cross-Robot Interface for Behavior Execution) A shared /social_robot/* ROS 2 Humble service interface for speech, eyes, gaze, head gestures, and pointing Backends for Misty II real…"
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25399099": {
+   "id": "zenodo:25399099",
+   "nom": "HydroMCP: A Model Context Protocol server for hydrologic data access and analysis",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_software",
+   "categorie_key": "cat_Tool",
+   "type": "Logiciel (Zenodo)",
+   "langue": "Eng",
+   "licence": "mit-license",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25399100",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "International",
+   "description": {
+    "fr": "Logiciel déposé sur Zenodo le 18 décembre 2026 par Sufi, Moiyyad, Erazo Ramirez, Carlos, Sermet, Yusuf. Langue(s) : eng. Licence : mit-license. HydroMCP is a Model Context Protocol (MCP) server that gives language model agents tools for hydrologic data retrieval, geospatial processing, analysis and visualization.",
+    "en": "Software deposited on Zenodo on 18 December 2026 by Sufi, Moiyyad, Erazo Ramirez, Carlos, Sermet, Yusuf. Language(s): eng. License: mit-license. HydroMCP is a Model Context Protocol (MCP) server that gives language model agents tools for hydrologic data retrieval, geospatial processing, analysis and visualization."
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:19655865": {
+   "id": "zenodo:19655865",
+   "nom": "DraCor API",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_software",
+   "categorie_key": "cat_Tool",
+   "type": "Logiciel (Zenodo)",
+   "langue": "Eng",
+   "licence": "mit-license",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25392652",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "University of Potsdam",
+   "city": "Potsdam Road",
+   "lat": 43.7592,
+   "lng": -79.5129,
+   "pays": "University of Potsdam",
+   "geo_precision": "lieu",
+   "description": {
+    "fr": "Logiciel déposé sur Zenodo le 18 décembre 2026 par Milling, Carsten, Börner, Ingo. Langue(s) : eng. Licence : mit-license. Highlights DTS 1.0 : the Distributed Text Services endpoint at /api/v1/dts now implements version 1.0 of the specification (#395) OAI-PMH : corpora can be harvested at /api/v1/oai in Dublin Core ( oai_dc ) and CMDI…",
+    "en": "Software deposited on Zenodo on 18 December 2026 by Milling, Carsten, Börner, Ingo. Language(s): eng. License: mit-license. Highlights DTS 1.0 : the Distributed Text Services endpoint at /api/v1/dts now implements version 1.0 of the specification (#395) OAI-PMH : corpora can be harvested at /api/v1/oai in Dublin Core ( oai_dc ) and CMDI…"
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25387612": {
+   "id": "zenodo:25387612",
+   "nom": "EMA Document Corpus: pipeline and manuscript code",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_software",
+   "categorie_key": "cat_Tool",
+   "type": "Logiciel (Zenodo)",
+   "licence": "mit-license",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25387613",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Utrecht University",
+   "city": "Hogeschool voor de Kunsten Utrecht",
+   "lat": 52.0942,
+   "lng": 5.1212,
+   "pays": "Utrecht University",
+   "geo_precision": "lieu",
+   "description": {
+    "fr": "Logiciel déposé sur Zenodo le 18 décembre 2026 par van der Zee, Ivar T., Hoek, Joyce M., Hoekman, Jarno. Licence : mit-license. Code for building and updating a multi-level corpus of all publicly hosted English documents on the European Medicines Agency website, for regulatory science NLP, together with the analyses reported in the accompanying…",
+    "en": "Software deposited on Zenodo on 18 December 2026 by van der Zee, Ivar T., Hoek, Joyce M., Hoekman, Jarno. License: mit-license. Code for building and updating a multi-level corpus of all publicly hosted English documents on the European Medicines Agency website, for regulatory science NLP, together with the analyses reported in the accompanying…"
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:25380598": {
+   "id": "zenodo:25380598",
+   "nom": "WIKIATHAR: A Tool for Extracting, Measuring and Profiling Arabic-Source Lexical Borrowing across Languages from Wiktionary Category Data",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_software",
+   "categorie_key": "cat_Tool",
+   "type": "Logiciel (Zenodo)",
+   "licence": "mit-license",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25380599",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Koweït",
+   "city": "الجامعة الأمريكية في الكويت",
+   "lat": 29.3443,
+   "lng": 48.0834,
+   "pays": "Koweït",
+   "geo_precision": "lieu",
+   "description": {
+    "fr": "Logiciel déposé sur Zenodo le 18 décembre 2026 par Al-Said, Almoataz B.. Licence : mit-license. Python package (standard library only) that reads a category-to-pages table of the English Wiktionary and extracts, for each recipient language, the pages documented as borrowed from Arabic (classical and dialect…",
+    "en": "Software deposited on Zenodo on 18 December 2026 by Al-Said, Almoataz B.. License: mit-license. Python package (standard library only) that reads a category-to-pages table of the English Wiktionary and extracts, for each recipient language, the pages documented as borrowed from Arabic (classical and dialect…"
+   },
+   "notice_by": "règles"
+  },
+  "zenodo:21415287": {
+   "id": "zenodo:21415287",
+   "nom": "Orkesta Mental Health Corpus",
+   "source": "veille",
+   "origin": "veille",
+   "provider": "zenodo",
+   "kind": "zenodo_dataset",
+   "categorie_key": "cat_Dataset",
+   "type": "Jeu de données (Zenodo)",
+   "langue": "Spa",
+   "licence": "cc-by-4.0",
+   "licence_class": "open",
+   "lien": "https://zenodo.org/records/25373372",
+   "added": "2026-12-19",
+   "focus": false,
+   "region": "Espagne",
+   "city": "Espagne",
+   "lat": 40.4168,
+   "lng": -3.7038,
+   "pays": "Espagne",
+   "geo_precision": "langue",
+   "lang_groups": [
+    "nationales"
+   ],
+   "lang_codes": [
+    "es"
+   ],
+   "description": {
+    "fr": "Jeu de données déposé sur Zenodo le 18 décembre 2026 par López Zorrilla, Asier, Palazuelos, Camilo, Torres, M. Inés. Langue(s) : es. Licence : cc-by-4.0. Supporting data for the paper Mental-Health and Affect Recognition from Spanish Clinical Interviews with Older Adults.",
+    "en": "Dataset deposited on Zenodo on 18 December 2026 by López Zorrilla, Asier, Palazuelos, Camilo, Torres, M. Inés. Language(s): es. License: cc-by-4.0. Supporting data for the paper Mental-Health and Affect Recognition from Spanish Clinical Interviews with Older Adults."
+   },
+   "notice_by": "règles"
   }
  },
  "journals": {
@@ -194251,7 +196204,7 @@
     "en": "Artificial Intelligence is a peer-reviewed journal published by Elsevier. Scope: IA fondamentale, NLP theorique. Hybrid model: optional open access (APC). Regular submissions are open year-round; only special issues have deadlines."
    },
    "notice_by": "règles",
-   "searched": "2026-12-11",
+   "searched": "2026-12-19",
    "special_issues": [
     {
      "title": "2027 6th International Conference on Computer, Artificial Intelligence and Control Engineering",
@@ -194313,56 +196266,6 @@
    "next_deadline": "2026-12-31",
    "search_issues": [
     {
-     "title": "2027 3rd International Conference on Artificial Intelligence, Virtual Reality and Interaction Design",
-     "deadline": "2027-03-12",
-     "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204817"
-    },
-    {
-     "title": "2027 International Conference on Consumer Electronics and Artificial Intelligence",
-     "deadline": "2027-02-25",
-     "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204816"
-    },
-    {
-     "title": "2nd Symposium on Green Artificial Intelligence",
-     "deadline": "2027-02-19",
-     "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204651"
-    },
-    {
-     "title": "2027 the 11th International Conference on Innovation in Artificial Intelligence (ICIAI 2027)",
-     "deadline": "2027-01-10",
-     "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201357"
-    },
-    {
-     "title": "2027 13th International Conference on Computing and Artificial Intelligence (ICCAI 2027)",
-     "deadline": "2027-01-10",
-     "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201220"
-    },
-    {
-     "title": "IEEE--2027 the 4th International Conference on Artificial Intelligence and Power Engineering (AIPE 2027)",
-     "deadline": "2027-01-05",
-     "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200151"
-    },
-    {
-     "title": "2027 the 11th International Conference on Innovation in Artificial Intelligence (ICIAI 2027)",
-     "deadline": "2027-01-10",
-     "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201358"
-    },
-    {
-     "title": "2027 13th International Conference on Computing and Artificial Intelligence (ICCAI 2027)",
-     "deadline": "2027-01-10",
-     "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201221"
-    },
-    {
-     "title": "IEEE--2027 the 4th International Conference on Artificial Intelligence and Power Engineering (AIPE 2027)",
-     "deadline": "2027-01-05",
-     "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=200152"
-    },
-    {
-     "title": "2027 6th International Conference on Computer, Artificial Intelligence and Control Engineering",
-     "deadline": "2026-12-31",
-     "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204641"
-    },
-    {
      "title": "3rd International Conference on Artificial Intelligence and Machine Learning",
      "deadline": null,
      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204669"
@@ -194375,7 +196278,7 @@
     "en": "BMC Medical Informatics and Decision Making is a peer-reviewed journal published by BMC. Scope: NLP sante. Open-access articles. Regular submissions are open year-round; only special issues have deadlines."
    },
    "notice_by": "règles",
-   "searched": "2026-12-11",
+   "searched": "2026-12-19",
    "special_issues": [],
    "submission": "continuous",
    "next_deadline": null,
@@ -194387,7 +196290,7 @@
     "en": "Computational Linguistics (CL) is a peer-reviewed journal published by MIT Press. Scope: journal phare ACL (theorie & fondements). Hybrid model: optional open access (APC). Regular submissions are open year-round; only special issues have deadlines."
    },
    "notice_by": "règles",
-   "searched": "2026-12-11",
+   "searched": "2026-12-19",
    "special_issues": [],
    "submission": "continuous",
    "next_deadline": null,
@@ -194399,7 +196302,7 @@
     "en": "Computer Speech & Language is a peer-reviewed journal published by Elsevier. Scope: parole + NLP. Hybrid model: optional open access (APC). Regular submissions are open year-round; only special issues have deadlines."
    },
    "notice_by": "règles",
-   "searched": "2026-12-11",
+   "searched": "2026-12-19",
    "special_issues": [],
    "submission": "continuous",
    "next_deadline": null,
@@ -194411,7 +196314,7 @@
     "en": "Data & Knowledge Engineering is a peer-reviewed journal published by Elsevier. Scope: extraction, ontologies, NLP structure. Hybrid model: optional open access (APC). Regular submissions are open year-round; only special issues have deadlines."
    },
    "notice_by": "règles",
-   "searched": "2026-12-11",
+   "searched": "2026-12-19",
    "special_issues": [],
    "submission": "continuous",
    "next_deadline": null,
@@ -194423,7 +196326,7 @@
     "en": "Digital Humanities Quarterly is a peer-reviewed journal. Scope: humanites numeriques. Hybrid model: optional open access (APC). Regular submissions are open year-round; only special issues have deadlines."
    },
    "notice_by": "règles",
-   "searched": "2026-12-11",
+   "searched": "2026-12-19",
    "special_issues": [],
    "submission": "continuous",
    "next_deadline": null,
@@ -194435,7 +196338,7 @@
     "en": "Digital Scholarship in the Humanities is a peer-reviewed journal published by Oxford UP. Scope: humanites numeriques, NLP litteraire. Hybrid model: optional open access (APC). Regular submissions are open year-round; only special issues have deadlines."
    },
    "notice_by": "règles",
-   "searched": "2026-12-11",
+   "searched": "2026-12-19",
    "special_issues": [],
    "submission": "continuous",
    "next_deadline": null,
@@ -194447,7 +196350,7 @@
     "en": "Engineering Applications of Artificial Intelligence is a peer-reviewed journal published by Elsevier. Scope: applications IA, dont NLP. Hybrid model: optional open access (APC). Regular submissions are open year-round; only special issues have deadlines."
    },
    "notice_by": "règles",
-   "searched": "2026-12-11",
+   "searched": "2026-12-19",
    "special_issues": [],
    "submission": "continuous",
    "next_deadline": null,
