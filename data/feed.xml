@@ -6,806 +6,806 @@
     <atom:link href="https://omnital.github.io/data/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Nouvelles ressources en traitement automatique des langues (arXiv, HAL, Hugging Face, GitHub, WikiCFP).</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 20 Dec 2026 10:56:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:53:25 +0000</lastBuildDate>
     <item>
-      <title>[Event] BUCC 2027 : 20th Workshop on Building and Using Comparable Corpora BUCC @ COLING 2027</title>
-      <link>http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205004</link>
-      <guid isPermaLink="false">wikicfp:205004</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <title>[Event] AT4SSL 2027 : 4th International Workshop on Automatic Translation for Signed and Spoken Languages @EAMT 2027</title>
+      <link>http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=205019</link>
+      <guid isPermaLink="false">wikicfp:205019</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <category>wikicfp</category>
-      <description>20th Workshop on Building and Using Comparable Corpora BUCC @ COLING 2027</description>
+      <description>4th International Workshop on Automatic Translation for Signed and Spoken Languages @EAMT 2027</description>
     </item>
     <item>
-      <title>[Model] Fairforth/align-20m-rom</title>
-      <link>https://huggingface.co/Fairforth/align-20m-rom</link>
-      <guid isPermaLink="false">hf:models:Fairforth/align-20m-rom</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+      <title>[Paper] TriAD: A Tri-Mode Autoregressive-Diffusion Language Model</title>
+      <link>https://arxiv.org/abs/2612.29567</link>
+      <guid isPermaLink="false">arxiv:2612.29567</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Standard autoregressive (AR) decoding generates one token per sequence per forward pass, limiting throughput. Diffusion language models predict multiple tokens in parallel, but many AR-to-diffusion conversion methods rely on costly full…</description>
     </item>
     <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-2.0bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-2.0bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-2.0bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+      <title>[Paper] LLMs Judge You Harshly When You Speak Figuratively</title>
+      <link>https://arxiv.org/abs/2612.29571</link>
+      <guid isPermaLink="false">arxiv:2612.29571</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>LLMs are increasingly used to judge people and their work, from moral advice to scientific paper review. We show that these judgments become harsher when the question is phrased figuratively. Given a moral scenario, we rewrite only the…</description>
     </item>
     <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-2.5bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-2.5bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-2.5bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+      <title>[Paper] Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood</title>
+      <link>https://arxiv.org/abs/2612.29610</link>
+      <guid isPermaLink="false">arxiv:2612.29610</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Item Response Theory (IRT) is increasingly used to rank language models, analyze benchmarks, and reduce evaluation cost. Yet conventional IRT estimation was developed for a response matrix geometry with many examinees and comparatively…</description>
     </item>
     <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-3.0bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-3.0bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-3.0bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+      <title>[Paper] Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy</title>
+      <link>https://arxiv.org/abs/2612.29724</link>
+      <guid isPermaLink="false">arxiv:2612.29724</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second latency; flat vector indexes invert statutory…</description>
     </item>
     <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-3.5bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-3.5bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-3.5bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+      <title>[Paper] Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate</title>
+      <link>https://arxiv.org/abs/2612.29853</link>
+      <guid isPermaLink="false">arxiv:2612.29853</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large language models (LLMs) are increasingly used to build materials databases from the literature, often testing extracted records against physical rules and asking the model to repair failures. We tested this safeguard on 15,139 device…</description>
     </item>
     <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-4.0bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-4.0bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-4.0bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+      <title>[Paper] Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints</title>
+      <link>https://arxiv.org/abs/2612.29871</link>
+      <guid isPermaLink="false">arxiv:2612.29871</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Reasoning language models achieve strong accuracy by generating long chain-of-thought (CoT) traces, but these traces dominate inference cost. Prior work reduces this cost using explicit mechanisms such as length penalties, early-exit…</description>
     </item>
     <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-5.0bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-5.0bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-5.0bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+      <title>[Paper] Evaluating Tranquillitatis in Omega-1B: Whole-Book Prediction and Exact Recall with 2 KiB of State per Stream</title>
+      <link>https://arxiv.org/abs/2612.29956</link>
+      <guid isPermaLink="false">arxiv:2612.29956</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>We evaluate whole-book prediction and exact recall in Omega-1B, which retains 2 KiB of history per stream. Between 2 billion and 10 billion continuation targets, pooled loss fell from 2.71052 to 2.33277 bits per byte (BPB) on 100 PG-19…</description>
     </item>
     <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-6.0bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-6.0bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-Uncensored-exl3-SC-6.0bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+      <title>[Paper] KNIT: Recovering the Passage That Top-k Truncation Cuts</title>
+      <link>https://arxiv.org/abs/2612.30020</link>
+      <guid isPermaLink="false">arxiv:2612.30020</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Retrieval-augmented generation (RAG) passes the top k passages of a retrieval pipeline to the LLM that answers. For a multi-hop question, the evidence is complete only when the top k holds every passage of the question's evidence chain.…</description>
     </item>
     <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-exl3-SC-2.0bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-exl3-SC-2.0bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-exl3-SC-2.0bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+      <title>[Paper] How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations</title>
+      <link>https://arxiv.org/abs/2612.30044</link>
+      <guid isPermaLink="false">arxiv:2612.30044</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>LLMs' capabilities for emergency warning translation and their evaluation remain understudied. We annotate translations of CrisiText dataset samples using MQM, identify common error categories, and meta-evaluate LLM-based metrics. We show…</description>
     </item>
     <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-exl3-SC-2.5bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-exl3-SC-2.5bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-exl3-SC-2.5bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+      <title>[Paper] When Does Reranking Resolve Conflicts in Conversational Memory?</title>
+      <link>https://arxiv.org/abs/2612.30091</link>
+      <guid isPermaLink="false">arxiv:2612.30091</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Conversational memory systems frequently retrieve conflicting reports of past states, yet standard benchmark replays conflate delivering relevant evidence with selecting the report that matches a question's temporal direction. On…</description>
     </item>
     <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-exl3-SC-3.0bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-exl3-SC-3.0bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-exl3-SC-3.0bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+      <title>[Paper] Why Does Rewriting Pretraining Data Improve Generalization?</title>
+      <link>https://arxiv.org/abs/2612.30115</link>
+      <guid isPermaLink="false">arxiv:2612.30115</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Language models are increasingly pretrained on synthetic rewrites of human text, which can improve downstream generalization. This gain is puzzling, as rewriting models often benefit substantially larger learners even on capabilities they…</description>
     </item>
     <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-exl3-SC-3.5bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-exl3-SC-3.5bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-exl3-SC-3.5bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+      <title>[Paper] Delegated-Authority Underuse in Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.30125</link>
+      <guid isPermaLink="false">arxiv:2612.30125</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Suppose you ask a large language model (LLM) to revise a welcome email and give it the final say on the wording. The model gives you a draft and asks for your approval, handing the final decision back to you. We call this failure to…</description>
     </item>
     <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-exl3-SC-4.0bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-exl3-SC-4.0bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-exl3-SC-4.0bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-exl3-SC-5.0bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-exl3-SC-5.0bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-exl3-SC-5.0bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Honkware/Muse-Glimmer-1.5-30B-exl3-SC-6.0bpw</title>
-      <link>https://huggingface.co/Honkware/Muse-Glimmer-1.5-30B-exl3-SC-6.0bpw</link>
-      <guid isPermaLink="false">hf:models:Honkware/Muse-Glimmer-1.5-30B-exl3-SC-6.0bpw</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Mohamedzaki007/egyptian-arabic-tts-research</title>
-      <link>https://huggingface.co/Mohamedzaki007/egyptian-arabic-tts-research</link>
-      <guid isPermaLink="false">hf:models:Mohamedzaki007/egyptian-arabic-tts-research</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] TigreGotico/vosk-model-small-mwl-synthetic</title>
-      <link>https://huggingface.co/TigreGotico/vosk-model-small-mwl-synthetic</link>
-      <guid isPermaLink="false">hf:models:TigreGotico/vosk-model-small-mwl-synthetic</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] empiriolabsai/spoken-language-id</title>
-      <link>https://huggingface.co/empiriolabsai/spoken-language-id</link>
-      <guid isPermaLink="false">hf:models:empiriolabsai/spoken-language-id</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] mradermacher/Mtrini-SVL-2.1-Pro-GGUF</title>
-      <link>https://huggingface.co/mradermacher/Mtrini-SVL-2.1-Pro-GGUF</link>
-      <guid isPermaLink="false">hf:models:mradermacher/Mtrini-SVL-2.1-Pro-GGUF</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] mradermacher/Mtrini-SVL-2.1-Pro-i1-GGUF</title>
-      <link>https://huggingface.co/mradermacher/Mtrini-SVL-2.1-Pro-i1-GGUF</link>
-      <guid isPermaLink="false">hf:models:mradermacher/Mtrini-SVL-2.1-Pro-i1-GGUF</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Opportunity] Core Speech Software Engineer - Saudi Arabia, Remote</title>
-      <link>https://himalayas.app/companies/solventum/jobs/core-speech-software-engineer-saudi-arabia-remote</link>
-      <guid isPermaLink="false">himalayas:jobs:core-speech-software-engineer-saudi-arabia-remote</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>himalayas</category>
-      <description>At Solventum, we improve lives by helping healthcare professionals do their best work.</description>
-    </item>
-    <item>
-      <title>[Opportunity] Core Speech Software Engineer - UAE, Remote</title>
-      <link>https://himalayas.app/companies/solventum/jobs/core-speech-software-engineer-uae-remote</link>
-      <guid isPermaLink="false">himalayas:jobs:core-speech-software-engineer-uae-remote</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>himalayas</category>
-      <description>At Solventum, we improve lives by helping healthcare professionals do their best work.</description>
-    </item>
-    <item>
-      <title>[Opportunity] Acceleration Center - AI Developer - Senior Associate</title>
-      <link>https://nlppeople.com/jobs/acceleration-center-ai-developer-senior-associate-new-york</link>
-      <guid isPermaLink="false">nlppeople:acceleration-center-ai-developer-senior-associate-new-york</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops AI-enabled data analysis capabilities for financial crime compliance, using Python, machine learning, and statistical modeling to identify patterns in financial data. Builds data pipelines, creates client-facing reports,…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Engineer Associate</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-associate-falls-church</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-associate-falls-church</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and deploys machine learning solutions that turn data into measurable outcomes for federal and commercial customers. Supports end-to-end AI/ML development and collaborates with cross-functional teams. Type of…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Engineer - Mythos/Devin</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-mythos-devin-new-york</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-mythos-devin-new-york</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and deploys autonomous AI engineering and security workflows using agentic AI platforms such as Mythos and Devin. Configures, tests, and refines AI agents while partnering with engineering and security teams. Our client is…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Engineer - Vulnerability</title>
-      <link>https://nlppeople.com/jobs/ai-engineer-vulnerability-new-york</link>
-      <guid isPermaLink="false">nlppeople:ai-engineer-vulnerability-new-york</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and builds AI/LLM-based solutions that automate vulnerability triage, prioritization, and remediation. Integrates AI with vulnerability scanners, ticketing systems, and security platforms. Our client is seeking an AI…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI/ML Engineer</title>
-      <link>https://nlppeople.com/jobs/ai-ml-engineer-doral</link>
-      <guid isPermaLink="false">nlppeople:ai-ml-engineer-doral</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and scales AI and machine learning solutions within Snowflake and AWS for corporate teams. Owns AI solutions from concept and experimentation through production deployment and optimization. Location: Miami, FL…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI/ML Engineer II</title>
-      <link>https://nlppeople.com/jobs/ai-ml-engineer-ii-united-states</link>
-      <guid isPermaLink="false">nlppeople:ai-ml-engineer-ii-united-states</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and deploys geospatial AI models, agent tools, and computer vision pipelines for customer-facing products. Evaluates new methods and owns reliability, monitoring, and production inference. THE COMPANY We are NEURAL EARTH .…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI QE ENGINEER L3</title>
-      <link>https://nlppeople.com/jobs/ai-qe-engineer-l3-hyderabad</link>
-      <guid isPermaLink="false">nlppeople:ai-qe-engineer-l3-hyderabad</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and implements test automation frameworks and CI/CD-integrated testing strategies for AI products. Analyzes complex issues and mentors junior engineers to strengthen quality assurance. Wipro Limited (NYSE: WIT, BSE:…</description>
-    </item>
-    <item>
-      <title>[Opportunity] AI Safety &amp; Evaluation Specialist – Remote (US)</title>
-      <link>https://nlppeople.com/jobs/ai-safety-evaluation-specialist-remote-us-charlotte</link>
-      <guid isPermaLink="false">nlppeople:ai-safety-evaluation-specialist-remote-us-charlotte</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Evaluates how personal AI agents handle sensitive information by testing them with privacy-focused scenarios and reviewing their responses for privacy violations. IMPORTANT: after you apply, please check your email. We send you a…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Applied AI Engineer - Health</title>
-      <link>https://nlppeople.com/jobs/applied-ai-engineer-health-cupertino</link>
-      <guid isPermaLink="false">nlppeople:applied-ai-engineer-health-cupertino</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Prototypes, develops, evaluates, and ships generative AI experiences for health and wellbeing applications. Builds evaluation frameworks and drives model quality improvements through experimentation. The Health Personalization…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Applied AI Engineer</title>
-      <link>https://nlppeople.com/jobs/applied-ai-engineer-new-york-14</link>
-      <guid isPermaLink="false">nlppeople:applied-ai-engineer-new-york-14</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and ships LLM-powered AI agents and products that automate complex healthcare workflows for clinicians. Takes emerging AI capabilities from prototype to production, owning architecture, evaluation, and reliability. Applied…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Applied AI/ML Senior Associate</title>
-      <link>https://nlppeople.com/jobs/applied-ai-ml-senior-associate-chicago-heights</link>
-      <guid isPermaLink="false">nlppeople:applied-ai-ml-senior-associate-chicago-heights</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and improves AI-powered client onboarding workflows, taking them from prototype through production evaluation. Partners with product, operations and engineering teams to deliver measurable AI capabilities. Lead hands-on…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Applied Scientist II, PRIMAS (Prime and Marketing Analytics and Science)</title>
-      <link>https://nlppeople.com/jobs/applied-scientist-ii-primas-prime-and-marketing-analytics-and-science-madrid</link>
-      <guid isPermaLink="false">nlppeople:applied-scientist-ii-primas-prime-and-marketing-analytics-and-science-madrid</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and proves experimental measurement methods for Amazon's experimentation platform, from design through automated readouts. Works with engineers to ship methods as production code and presents results to marketing and…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Architect- Semantics and Ontology</title>
-      <link>https://nlppeople.com/jobs/architect-semantics-and-ontology-atlanta</link>
-      <guid isPermaLink="false">nlppeople:architect-semantics-and-ontology-atlanta</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs scalable, secure solution architectures and integrates AI and data technologies for enterprise clients. Supports integration strategies, proof-of-concept validation and knowledge transfer across build and support phases.…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Associate AI Software Engineer (R-20368)</title>
-      <link>https://nlppeople.com/jobs/associate-ai-software-engineer-r-20368-dublin</link>
-      <guid isPermaLink="false">nlppeople:associate-ai-software-engineer-r-20368-dublin</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, tests and supports agentic applications, platform services and operational automation for AI capabilities. Works alongside experienced engineers under guidance. Shape the Future with Dun &amp; Bradstreet At Dun &amp;…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Associate Director, Knowledge &amp; Semantics Engineering - 3 roles</title>
-      <link>https://nlppeople.com/jobs/associate-director-knowledge-semantics-engineering-3-roles-municipality-of-marousi</link>
-      <guid isPermaLink="false">nlppeople:associate-director-knowledge-semantics-engineering-3-roles-municipality-of-marousi</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and governs enterprise semantic models, ontologies, taxonomies, and knowledge graphs that support AI, analytics, and enterprise search. Embeds reusable semantic capabilities into products and workflows across…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Director, Semantics &amp; Knowledge Engineering</title>
-      <link>https://nlppeople.com/jobs/director-semantics-knowledge-engineering-municipality-of-marousi</link>
-      <guid isPermaLink="false">nlppeople:director-semantics-knowledge-engineering-municipality-of-marousi</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads the design, implementation, and governance of enterprise semantic models, ontologies, knowledge graphs, and metadata frameworks that power NovaOS. Partners across AI, data science, product, and engineering to build trusted…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Forward Deployed Engineer (Audio &amp; Voice AI)</title>
-      <link>https://nlppeople.com/jobs/forward-deployed-engineer-audio-voice-ai-berlin</link>
-      <guid isPermaLink="false">nlppeople:forward-deployed-engineer-audio-voice-ai-berlin</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Owns the technical journey for customers and partners, from evaluating and demonstrating Voice AI technology to integrating it into production. Acts as the technical authority in customer engagements and feeds field learnings…</description>
-    </item>
-    <item>
-      <title>[Opportunity] GenAI Engineer</title>
-      <link>https://nlppeople.com/jobs/genai-engineer-prague-2</link>
-      <guid isPermaLink="false">nlppeople:genai-engineer-prague-2</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds LLM-based AI agents on the AWS stack to automate business analysis and customer service processes. Also develops client-facing GenAI use cases together with German-speaking stakeholders. Our client, a leader in data-driven…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Lead AI Engineer : GTM</title>
-      <link>https://nlppeople.com/jobs/lead-ai-engineer-gtm-bengaluru</link>
-      <guid isPermaLink="false">nlppeople:lead-ai-engineer-gtm-bengaluru</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads the GTM AI strategy and team, redesigning how sellers, pre-sales and BDR/XDR teams use AI to create pipeline and convert deals. Also owns the GTM AI stack and contributes capabilities back into core products. Location:…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Lead Data Science and GenAI</title>
-      <link>https://nlppeople.com/jobs/lead-data-science-and-genai-bengaluru</link>
-      <guid isPermaLink="false">nlppeople:lead-data-science-and-genai-bengaluru</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads the design, development, and deployment of AI and Generative AI solutions, including MLOps pipelines and cloud-based model delivery. Mentors junior engineers and works with stakeholders to align AI initiatives with business…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Machine Learning Engineer</title>
-      <link>https://nlppeople.com/jobs/machine-learning-engineer-milpitas</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-engineer-milpitas</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds machine learning algorithms and production-line software that detect defects on manufacturing images and 3D inputs in real time. Also develops evaluation metrics and explores emerging AI models and agents. About Us: At…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Machine Learning Engineer</title>
-      <link>https://nlppeople.com/jobs/machine-learning-engineer-sunnyvale-5</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-engineer-sunnyvale-5</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, and deploys scalable machine learning models and systems that power customer-facing AI applications. Also defines APIs, tunes model performance, and mentors junior engineers. Amazon's AGI Information team is…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Machine Learning Quantitative Researcher – Futures</title>
-      <link>https://nlppeople.com/jobs/machine-learning-quantitative-researcher-futures-chicago</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-quantitative-researcher-futures-chicago</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Researches, builds, and deploys machine learning models for intraday and short-horizon futures forecasting across CME, Eurex, and ICE markets. Works with traders and engineers to take research from hypothesis through live…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Machine Learning Research Scientist</title>
-      <link>https://nlppeople.com/jobs/machine-learning-research-scientist-london</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-research-scientist-london</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Develops and trains machine learning models to find predictive signals in financial markets, running original research and taking models from experimentation to production. Qube Research &amp; Technologies (QRT) is a global…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Machine Learning Systems Engineer – Video Computer Vision</title>
-      <link>https://nlppeople.com/jobs/machine-learning-systems-engineer-video-computer-vision-sunnyvale</link>
-      <guid isPermaLink="false">nlppeople:machine-learning-systems-engineer-video-computer-vision-sunnyvale</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Trains, evaluates, and deploys vision models on Apple hardware while optimizing on-device performance, efficiency, and scalability. The incredible potential of multimodal foundation models and large language models has unlocked…</description>
-    </item>
-    <item>
-      <title>[Opportunity] MLOps Engineer, LLM Performance (Kernels, Profiling, Serving) – Remote (US)</title>
-      <link>https://nlppeople.com/jobs/mlops-engineer-llm-performance-kernels-profiling-serving-remote-us-detroit</link>
-      <guid isPermaLink="false">nlppeople:mlops-engineer-llm-performance-kernels-profiling-serving-remote-us-detroit</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and solves challenging kernel, profiling, debugging and serving tasks to improve large language model performance. Evaluates ML systems tasks and guides research teams toward better AI model training infrastructure.…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Python AI Developer</title>
-      <link>https://nlppeople.com/jobs/python-ai-developer-cleveland</link>
-      <guid isPermaLink="false">nlppeople:python-ai-developer-cleveland</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and develops Python backend services and AI orchestration workflows, integrating LLMs and OCR to extract information from documents. Builds REST APIs and event-driven integrations with enterprise applications. Request ID:…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Python + Gen AI Developer</title>
-      <link>https://nlppeople.com/jobs/python-gen-ai-developer-bengaluru</link>
-      <guid isPermaLink="false">nlppeople:python-gen-ai-developer-bengaluru</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads the development and implementation of emerging technology projects while mentoring team members and evaluating new technology solutions to improve business processes. Overall Responsibilities: Lead the development and…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Scientific / ML Engineer – Remote (US)</title>
-      <link>https://nlppeople.com/jobs/scientific-ml-engineer-remote-us-charlotte</link>
-      <guid isPermaLink="false">nlppeople:scientific-ml-engineer-remote-us-charlotte</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Guides research and engineering teams on machine learning and scientific computing tasks, designing evaluations, reference solutions and rubrics to improve AI model training data. IMPORTANT: after you apply, please check your…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Agentic AI Engineer (Python)_Boston</title>
-      <link>https://nlppeople.com/jobs/senior-agentic-ai-engineer-python-boston-united-states</link>
-      <guid isPermaLink="false">nlppeople:senior-agentic-ai-engineer-python-boston-united-states</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, builds, deploys, and operates enterprise-grade AI agents and multi-agent systems using Python and generative AI technologies. Integrates RAG, orchestration, and observability into governed enterprise AI platforms. Senior…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior AI Engineer</title>
-      <link>https://nlppeople.com/jobs/senior-ai-engineer-oakland</link>
-      <guid isPermaLink="false">nlppeople:senior-ai-engineer-oakland</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds scalable evaluation, testing, and monitoring capabilities for large language model, RAG, and AI agent applications. Engineers reusable LLMOps and AI quality tooling that keep enterprise AI systems reliable and…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior AI Engineer</title>
-      <link>https://nlppeople.com/jobs/senior-ai-engineer-remote-2</link>
-      <guid isPermaLink="false">nlppeople:senior-ai-engineer-remote-2</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs, experiments with, and deploys machine learning models that classify products against complex eligibility and regulatory requirements. Takes successful experiments from development through production deployment. [ Fresno…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Applied AI Engineer</title>
-      <link>https://nlppeople.com/jobs/senior-applied-ai-engineer-san-francisco-2</link>
-      <guid isPermaLink="false">nlppeople:senior-applied-ai-engineer-san-francisco-2</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds AI agents and retrieval systems that produce complete, verifiable estate settlement plans by combining deterministic rules with LLM calls. Also builds and scales the evaluation suite used to audit high-stakes outputs.…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Consultant | AI / ML | Mumbai | Engineering | Platform Development &amp; Integration</title>
-      <link>https://nlppeople.com/jobs/senior-consultant-ai-ml-mumbai-engineering-platform-development-integration-mumbai</link>
-      <guid isPermaLink="false">nlppeople:senior-consultant-ai-ml-mumbai-engineering-platform-development-integration-mumbai</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Leads enterprise digital transformation engagements by combining business consulting, product strategy, and AI solution architecture. Partners with client stakeholders to define product vision and leads delivery teams on agentic…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Machine Learning Engineer</title>
-      <link>https://nlppeople.com/jobs/senior-machine-learning-engineer-new-york-4</link>
-      <guid isPermaLink="false">nlppeople:senior-machine-learning-engineer-new-york-4</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and launches predictive models and the server-side systems that carry them into live use. Owns model work from data review through release and iteration. About the company Our client is a financial services company. The…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Machine Learning Engineer - Wallet, Payments and Commerce</title>
-      <link>https://nlppeople.com/jobs/senior-machine-learning-engineer-wallet-payments-and-commerce-montreal</link>
-      <guid isPermaLink="false">nlppeople:senior-machine-learning-engineer-wallet-payments-and-commerce-montreal</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and ships machine learning systems that run in users' hands, covering data preparation, model development, evaluation, and deployment. Partners with software, design, and program management teams while upholding user…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Senior Software Engineer, AI/ML, Ads Bidding</title>
-      <link>https://nlppeople.com/jobs/senior-software-engineer-ai-ml-ads-bidding-new-york</link>
-      <guid isPermaLink="false">nlppeople:senior-software-engineer-ai-ml-ads-bidding-new-york</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and maintains machine learning models that set Search Ads advertisers' bids, covering the full lifecycle from design and training to production deployment. In most instances, this position requires in-person interviews as…</description>
-    </item>
-    <item>
-      <title>[Opportunity] シニアAIエンジニア（Kompira AI / 新規プロダクト開発）</title>
-      <link>https://nlppeople.com/jobs/siniaaiensinia-kompira-ai-xin-gui-hurotakutokai-fa-meguro</link>
-      <guid isPermaLink="false">nlppeople:siniaaiensinia-kompira-ai-xin-gui-hurotakutokai-fa-meguro</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Designs and builds AI-native autonomous operations solutions for enterprise customers, covering architecture, LLM evaluation, and closed beta product development. 仕事概要 ■募集背景と本ポジションのミッション Kompira AI…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Staff Machine Learning Infrastructure Engineer | Research Platform Engineering #5062</title>
-      <link>https://nlppeople.com/jobs/staff-machine-learning-infrastructure-engineer-research-platform-engineering-5062-sunnyvale</link>
-      <guid isPermaLink="false">nlppeople:staff-machine-learning-infrastructure-engineer-research-platform-engineering-5062-sunnyvale</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Builds and supports software infrastructure and distributed ML training environments so researchers can run machine learning workflows on controlled genomic data. Also develops tools for GxP-compliant testing and reproducible…</description>
-    </item>
-    <item>
-      <title>[Opportunity] Werkstudent:in Objekterkennung mit Machine Learning / KI</title>
-      <link>https://nlppeople.com/jobs/werkstudent-in-objekterkennung-mit-machine-learning-ki-berlin</link>
-      <guid isPermaLink="false">nlppeople:werkstudent-in-objekterkennung-mit-machine-learning-ki-berlin</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>nlppeople</category>
-      <description>Summary: Supports the development of software for object recognition, measurement and 3D reconstruction using machine learning and sensor data on vehicles. Writes tests and validation routines and contributes to interdisciplinary…</description>
-    </item>
-    <item>
-      <title>[Corpus] Replication data and code for Platform defence, advertising labels, and return logistics under commercial poisoning of generative AI shopping assistants</title>
-      <link>https://zenodo.org/records/25423247</link>
-      <guid isPermaLink="false">zenodo:25423246</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>This dataset and Python code accompany the study of advertising labels, platform defence and return logistics in generative AI shopping assistants. Four language models evaluated a synthetic Chinese-language corpus covering air purifiers,…</description>
-    </item>
-    <item>
-      <title>[Corpus] Data for "(In)sensitivity to surface-level heuristics: A case from Turkish verbal attractors"</title>
-      <link>https://zenodo.org/records/25433820</link>
-      <guid isPermaLink="false">zenodo:25433819</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Data and R code for the analyses reported in (In)sensitivity to surface-level heuristics: A case from Turkish verbal attractors (Utku Türk). The paper asks whether plural -lAr on a nominalized verb (a verbal attractor) causes agreement…</description>
-    </item>
-    <item>
-      <title>[Corpus] Corpus Data and Analysis Code for "Taught but Not Used: A Corpus-Based Evaluation of Vocabulary Frequency, Currency, and Collocation for Evidence-Based Textbook Selection"</title>
-      <link>https://zenodo.org/records/25435765</link>
-      <guid isPermaLink="false">zenodo:25435764</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>This dataset contains the derived data and R code for the study “Taught but Not Used: A Corpus-Based Evaluation of Vocabulary Frequency, Currency, and Collocation for Evidence-Based Textbook Selection”. The study compares the vocabulary…</description>
-    </item>
-    <item>
-      <title>[Corpus] Clinical Trial Matching: Archived Rankings and Evaluation Code</title>
-      <link>https://zenodo.org/records/25436853</link>
-      <guid isPermaLink="false">zenodo:25436852</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>Archived model-ranking outputs and reproducible offline evaluation for clinical trial matching across TREC 2021–2023. Includes 56 study ranking datasets and two published reference datasets, harmonized metrics, topic-bootstrap confidence…</description>
-    </item>
-    <item>
-      <title>[Corpus] AI_Emotions_Corpus</title>
-      <link>https://zenodo.org/records/25439341</link>
-      <guid isPermaLink="false">zenodo:25439340</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>zenodo</category>
-      <description>A contrastive corpus for the discourse-pragmatic analysis of artificial empathy and emotionally supportive language in human–AI interaction. The dataset combines controlled elicited dialogues with ChatGPT, naturally occurring user-shared…</description>
-    </item>
-    <item>
-      <title>[Opportunity] NLP / Generative AI Engineer (English and French)</title>
-      <link>https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-nlp-generative-ai-engineer-english-and-french-france-150455</link>
-      <guid isPermaLink="false">arbeitnow:remote-nlp-generative-ai-engineer-english-and-french-france-150455</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>arbeitnow</category>
-      <description>Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the…</description>
-    </item>
-    <item>
-      <title>[Tool] Ali-Ahmed-Sherif/Arabizi-codeswitch-analyzer-NLP</title>
-      <link>https://github.com/Ali-Ahmed-Sherif/Arabizi-codeswitch-analyzer-NLP</link>
-      <guid isPermaLink="false">gh:ali-ahmed-sherif/arabizi-codeswitch-analyzer-nlp</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>Word-level language ID, Franco→Arabic normalization, and sentiment analysis for Egyptian Arabic–English–Arabizi code-switched social media text, comparing a Transformer built from scratch, fine-tuned XLM-R, and a multitask shared encoder.</description>
-    </item>
-    <item>
-      <title>[Tool] az-dhb/kabyle-wordle</title>
-      <link>https://github.com/az-dhb/kabyle-wordle</link>
-      <guid isPermaLink="false">gh:az-dhb/kabyle-wordle</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Tool] douaedr/sentiment-darija-nlp</title>
-      <link>https://github.com/douaedr/sentiment-darija-nlp</link>
-      <guid isPermaLink="false">gh:douaedr/sentiment-darija-nlp</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>Analyse des sentiments de tweets en Darija marocaine et arabe : TF-IDF, BiLSTM et DarijaBERT (F1 macro 0,776) - Projet NLP, EHEIM Oujda</description>
-    </item>
-    <item>
-      <title>[Tool] Mezo-555/amiya-vardial2027-egy</title>
-      <link>https://github.com/Mezo-555/amiya-vardial2027-egy</link>
-      <guid isPermaLink="false">gh:mezo-555/amiya-vardial2027-egy</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>github</category>
-      <description>AMIYA Shared Task (VarDial 2027) — Egyptian Arabic Evaluation &amp; LoRA Adaptation (UBC-NLP/NileChat-3B)</description>
-    </item>
-    <item>
-      <title>[Corpus] ShaohonChen/Qwen4-Emoji-Lover-500</title>
-      <link>https://huggingface.co/datasets/ShaohonChen/Qwen4-Emoji-Lover-500</link>
-      <guid isPermaLink="false">hf:datasets:ShaohonChen/Qwen4-Emoji-Lover-500</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>Qwen4 Emoji Lover 500 ✨ A tiny post-training playground for teaching Qwen4 to add a little more emoji — without rewriting its reasoning. English | 中文 · Dataset on Hugging Face What is this? Qwen4 Emoji Lover 500 is a 500-example…</description>
-    </item>
-    <item>
-      <title>[Corpus] TigreGotico/frontespo</title>
-      <link>https://huggingface.co/datasets/TigreGotico/frontespo</link>
-      <guid isPermaLink="false">hf:datasets:TigreGotico/frontespo</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description>FRONTESPO oral corpus: whole recordings Interviews of the project FRONTESPO (Frontera hispano-portuguesa: documentación lingüística y bibliográfica, University of Alcalá), recorded in villages on the two sides of the border between…</description>
-    </item>
-    <item>
-      <title>[Corpus] agentlans/multilingual-digits</title>
-      <link>https://huggingface.co/datasets/agentlans/multilingual-digits</link>
-      <guid isPermaLink="false">hf:datasets:agentlans/multilingual-digits</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Fairforth/align-20m</title>
-      <link>https://huggingface.co/Fairforth/align-20m</link>
-      <guid isPermaLink="false">hf:models:Fairforth/align-20m</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] GoranSALIH/whisper-large-v3-turbo-kurdish-multidialect</title>
-      <link>https://huggingface.co/GoranSALIH/whisper-large-v3-turbo-kurdish-multidialect</link>
-      <guid isPermaLink="false">hf:models:GoranSALIH/whisper-large-v3-turbo-kurdish-multidialect</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-2.0bpw-H4</title>
-      <link>https://huggingface.co/Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-2.0bpw-H4</link>
-      <guid isPermaLink="false">hf:models:Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-2.0bpw-H4</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-2.5bpw-H4</title>
-      <link>https://huggingface.co/Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-2.5bpw-H4</link>
-      <guid isPermaLink="false">hf:models:Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-2.5bpw-H4</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-3.0bpw-H5</title>
-      <link>https://huggingface.co/Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-3.0bpw-H5</link>
-      <guid isPermaLink="false">hf:models:Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-3.0bpw-H5</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-3.5bpw-H5</title>
-      <link>https://huggingface.co/Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-3.5bpw-H5</link>
-      <guid isPermaLink="false">hf:models:Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-3.5bpw-H5</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-4.0bpw-H6</title>
-      <link>https://huggingface.co/Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-4.0bpw-H6</link>
-      <guid isPermaLink="false">hf:models:Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-4.0bpw-H6</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-5.0bpw-H6</title>
-      <link>https://huggingface.co/Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-5.0bpw-H6</link>
-      <guid isPermaLink="false">hf:models:Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-5.0bpw-H6</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-6.0bpw-H6</title>
-      <link>https://huggingface.co/Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-6.0bpw-H6</link>
-      <guid isPermaLink="false">hf:models:Honkware/Nemotron-Labs-Cascade-3-30B-A3B-exl3-SC-6.0bpw-H6</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ3.5e-mtp</title>
-      <link>https://huggingface.co/KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ3.5e-mtp</link>
-      <guid isPermaLink="false">hf:models:KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ3.5e-mtp</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ3e-mtp</title>
-      <link>https://huggingface.co/KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ3e-mtp</link>
-      <guid isPermaLink="false">hf:models:KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ3e-mtp</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ4e-mtp</title>
-      <link>https://huggingface.co/KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ4e-mtp</link>
-      <guid isPermaLink="false">hf:models:KeyAI-LLM/NemoChonk-Nano-95B-A7B-Abliterated-oQ4e-mtp</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] Simplepotat/NemoChonk-Nano-95B-A7B-Preview-abliterated-GGUF</title>
-      <link>https://huggingface.co/Simplepotat/NemoChonk-Nano-95B-A7B-Preview-abliterated-GGUF</link>
-      <guid isPermaLink="false">hf:models:Simplepotat/NemoChonk-Nano-95B-A7B-Preview-abliterated-GGUF</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] TigreGotico/fastconformer-mwl-synthetic</title>
-      <link>https://huggingface.co/TigreGotico/fastconformer-mwl-synthetic</link>
-      <guid isPermaLink="false">hf:models:TigreGotico/fastconformer-mwl-synthetic</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] TigreGotico/omniasr-ctc-mwl-synthetic</title>
-      <link>https://huggingface.co/TigreGotico/omniasr-ctc-mwl-synthetic</link>
-      <guid isPermaLink="false">hf:models:TigreGotico/omniasr-ctc-mwl-synthetic</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] TigreGotico/wav2vec2-xlsr-mwl-synthetic</title>
-      <link>https://huggingface.co/TigreGotico/wav2vec2-xlsr-mwl-synthetic</link>
-      <guid isPermaLink="false">hf:models:TigreGotico/wav2vec2-xlsr-mwl-synthetic</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] ehabnegm/Midad</title>
-      <link>https://huggingface.co/ehabnegm/Midad</link>
-      <guid isPermaLink="false">hf:models:ehabnegm/Midad</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] fiore-lab/Kimi-K3.1-Pro-experts-ARQ-R1-3bit</title>
-      <link>https://huggingface.co/fiore-lab/Kimi-K3.1-Pro-experts-ARQ-R1-3bit</link>
-      <guid isPermaLink="false">hf:models:fiore-lab/Kimi-K3.1-Pro-experts-ARQ-R1-3bit</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] fiore-lab/Kimi-K3.1-Pro-experts-ARQ-R2-4bit</title>
-      <link>https://huggingface.co/fiore-lab/Kimi-K3.1-Pro-experts-ARQ-R2-4bit</link>
-      <guid isPermaLink="false">hf:models:fiore-lab/Kimi-K3.1-Pro-experts-ARQ-R2-4bit</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] joaoalvarenga/NemoChonk-Flash-422B-A24B-Preview-Uncensored</title>
-      <link>https://huggingface.co/joaoalvarenga/NemoChonk-Flash-422B-A24B-Preview-Uncensored</link>
-      <guid isPermaLink="false">hf:models:joaoalvarenga/NemoChonk-Flash-422B-A24B-Preview-Uncensored</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] konstbet/transcribepsy2-0.6b-onnx</title>
-      <link>https://huggingface.co/konstbet/transcribepsy2-0.6b-onnx</link>
-      <guid isPermaLink="false">hf:models:konstbet/transcribepsy2-0.6b-onnx</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] kyaky/NemoChonk-Flash-422B-A24B-Preview-NVFP4</title>
-      <link>https://huggingface.co/kyaky/NemoChonk-Flash-422B-A24B-Preview-NVFP4</link>
-      <guid isPermaLink="false">hf:models:kyaky/NemoChonk-Flash-422B-A24B-Preview-NVFP4</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] mrsirg97-rgb/NemoChonk-Nano-95B-A7B-Preview-liberated-GGUF</title>
-      <link>https://huggingface.co/mrsirg97-rgb/NemoChonk-Nano-95B-A7B-Preview-liberated-GGUF</link>
-      <guid isPermaLink="false">hf:models:mrsirg97-rgb/NemoChonk-Nano-95B-A7B-Preview-liberated-GGUF</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
-    </item>
-    <item>
-      <title>[Model] mrsirg97-rgb/NemoChonk-Nano-95B-A7B-Preview-liberated-kl3</title>
-      <link>https://huggingface.co/mrsirg97-rgb/NemoChonk-Nano-95B-A7B-Preview-liberated-kl3</link>
-      <guid isPermaLink="false">hf:models:mrsirg97-rgb/NemoChonk-Nano-95B-A7B-Preview-liberated-kl3</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>huggingface</category>
-      <description></description>
+      <title>[Paper] DARL: Efficient Document-to-Markup Generation via Look-Ahead Diffusion Trajectory Sampling</title>
+      <link>https://arxiv.org/abs/2612.30164</link>
+      <guid isPermaLink="false">arxiv:2612.30164</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>While autoregressive (AR) Multimodal Large Language Models (MLLMs) excel at complex document-to-markup generation, their sequential decoding causes severe latency. Conversely, existing parallel and diffusion-based methods accelerate…</description>
+    </item>
+    <item>
+      <title>[Paper] MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay</title>
+      <link>https://arxiv.org/abs/2612.30181</link>
+      <guid isPermaLink="false">arxiv:2612.30181</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Reinforcement learning (RL) has become an increasingly common paradigm for training LLM memory builders that compress multi-session dialogues into external memory. Yet existing rewards leave retention under-supervised: terminal rewards…</description>
+    </item>
+    <item>
+      <title>[Paper] Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts</title>
+      <link>https://arxiv.org/abs/2612.30186</link>
+      <guid isPermaLink="false">arxiv:2612.30186</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large language models (LLMs) are increasingly used as interactive assistants, yet their ability to understand users remains limited by partial observability: user utterances often reveal only incomplete information about the underlying…</description>
+    </item>
+    <item>
+      <title>[Paper] DAMG: Difficulty-Aware Model Growth for Efficient Large Language Model Pre-Training</title>
+      <link>https://arxiv.org/abs/2612.30244</link>
+      <guid isPermaLink="false">arxiv:2612.30244</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Pre-training large language models (LLMs) from scratch requires computational resources, making efficient model scaling an important problem. Existing model growth methods provide a practical alternative by expanding a smaller pretrained…</description>
+    </item>
+    <item>
+      <title>[Paper] Towards End-to-End Conversational Multi-Talker Speech-to-Speech Translation</title>
+      <link>https://arxiv.org/abs/2612.30247</link>
+      <guid isPermaLink="false">arxiv:2612.30247</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>We present COMUS, an end-to-end conversational multi-talker S2ST framework that jointly models speaker-attributed translation and speaker-consistent speech generation leveraging full conversational context. Built on Qwen3-Omni, COMUS…</description>
+    </item>
+    <item>
+      <title>[Paper] AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?</title>
+      <link>https://arxiv.org/abs/2612.30293</link>
+      <guid isPermaLink="false">arxiv:2612.30293</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Two voice assistants can make opposite search decisions on the same follow-up and both be right. They can also start speaking at the same time and deliver the answer seconds apart. We introduce AICC Bench, a full-duplex dialogue benchmark…</description>
+    </item>
+    <item>
+      <title>[Paper] Same Question, Different Fault: Testing Agent Failure Attribution on Matched Traces</title>
+      <link>https://arxiv.org/abs/2612.30344</link>
+      <guid isPermaLink="false">arxiv:2612.30344</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Can a large language model locate an injected fault when its position varies across attempts at the same task? We identify 339 pairs of Who&amp;When Pro traces with the same question and actor sequence but different injection positions. Each…</description>
+    </item>
+    <item>
+      <title>[Paper] Native Sparse DeltaNet: Scaling Recurrent State via Hardware-Aligned Paging</title>
+      <link>https://arxiv.org/abs/2612.30355</link>
+      <guid isPermaLink="false">arxiv:2612.30355</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Linear attention compresses sequence history into a fixed-size recurrent state, enabling linear-time processing yet bounding long-context recall. Sparse recurrent memory expands state capacity without increasing per-token computation, but…</description>
+    </item>
+    <item>
+      <title>[Paper] Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents</title>
+      <link>https://arxiv.org/abs/2612.30413</link>
+      <guid isPermaLink="false">arxiv:2612.30413</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>LLM doctors are increasingly popular due to their accessibility, speed and low cost. However, most benchmarks evaluating them are exam-style MCQs - where the full case history is available ab initio and 4 options are provided. Whereas, in…</description>
+    </item>
+    <item>
+      <title>[Paper] DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models</title>
+      <link>https://arxiv.org/abs/2612.30417</link>
+      <guid isPermaLink="false">arxiv:2612.30417</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Masked diffusion language models parallelize generation across positions, yet they trail autoregressive (AR) models at equal training compute and degrade when each step emits multiple tokens. Both costs stem from known properties:…</description>
+    </item>
+    <item>
+      <title>[Paper] Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search</title>
+      <link>https://arxiv.org/abs/2612.30423</link>
+      <guid isPermaLink="false">arxiv:2612.30423</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Efficient agentic search matters as web answer tools and deep-research assistants interleave reasoning with tool calls on complex search problems. Test-time scaling methods such as beam search raise agent accuracy by spending more…</description>
+    </item>
+    <item>
+      <title>[Paper] VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding</title>
+      <link>https://arxiv.org/abs/2612.30433</link>
+      <guid isPermaLink="false">arxiv:2612.30433</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Integrating continuous time series with a discrete language-model vocabulary requires a representation that supports both numerical patterns and textual context. We propose VQ-LLMTS, which learns hierarchical temporal codes through…</description>
+    </item>
+    <item>
+      <title>[Paper] Cross Encoders for Natural Logic: Data and Models</title>
+      <link>https://arxiv.org/abs/2612.30435</link>
+      <guid isPermaLink="false">arxiv:2612.30435</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Natural language inference is almost always treated as a three-way task with the labels entailment, contradiction and neutral. Natural logic distinguishes seven relations instead, separating for example equivalence from entailment and the…</description>
+    </item>
+    <item>
+      <title>[Paper] RIGI-1: Hill-Climbing Medicine</title>
+      <link>https://arxiv.org/abs/2612.30445</link>
+      <guid isPermaLink="false">arxiv:2612.30445</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>We present RIGI-1, a 122B-parameter assistant for healthcare professionals that rivals frontier models. Across nine medical benchmarks, seven of them public, RIGI-1 scores 72.9 on average, up from 64.4 for its base model, Qwen3.5-122B,…</description>
+    </item>
+    <item>
+      <title>[Paper] The NewsLabs Leaderboard: Evaluating Language Models on the Work of Journalists</title>
+      <link>https://arxiv.org/abs/2612.30496</link>
+      <guid isPermaLink="false">arxiv:2612.30496</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>A newsroom that puts a language model behind a writing tool needs to know how often that model's stories can be published without correction, how long an editor waits for them and what they cost. General benchmarks answer none of these…</description>
+    </item>
+    <item>
+      <title>[Paper] R$^2$-Transfer: Evidence-Grounded Verbal Reflection for Cross-City Few-Shot Forecasting</title>
+      <link>https://arxiv.org/abs/2612.30525</link>
+      <guid isPermaLink="false">arxiv:2612.30525</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Cross-city few-shot forecasting transfers spatio-temporal knowledge to data-scarce cities, yet adaptation under limited target-city feedback faces attribution ambiguity and uncertain edit applicability. In this paper, we propose…</description>
+    </item>
+    <item>
+      <title>[Paper] Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions</title>
+      <link>https://arxiv.org/abs/2612.30536</link>
+      <guid isPermaLink="false">arxiv:2612.30536</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Allusion recognition, a task demanding contextual activation of cultural knowledge, serves as a critical test of LLMs' ability to deploy stored information in open-ended, figurative settings. We introduce a framework for evaluating…</description>
+    </item>
+    <item>
+      <title>[Paper] Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation</title>
+      <link>https://arxiv.org/abs/2612.30538</link>
+      <guid isPermaLink="false">arxiv:2612.30538</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Data-to-text (D2T) generation describes the task of verbalizing data, often given as attribute-value pairs. While this task is relevant for many different data domains beyond the traditionally well-explored tasks of weather forecasting,…</description>
+    </item>
+    <item>
+      <title>[Paper] DeeperSWE: Same Repository, Deeper Tasks for Coding Agents</title>
+      <link>https://arxiv.org/abs/2612.30583</link>
+      <guid isPermaLink="false">arxiv:2612.30583</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Repository-level coding benchmarks and reinforcement learning (RL) datasets draw many tasks from pull requests where fixes touch only one or two functions because surrounding helper logic is already in place. As agents master these…</description>
+    </item>
+    <item>
+      <title>[Paper] Context or Mini-Labels? The Utility and Limits of Unlabeled Text in LLM Classification</title>
+      <link>https://arxiv.org/abs/2612.30587</link>
+      <guid isPermaLink="false">arxiv:2612.30587</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large language models (LLMs) can use unlabeled text as natural language context for classification without updating their parameters. Motivated by the role of context in social science research, we examine whether unlabeled texts from the…</description>
+    </item>
+    <item>
+      <title>[Paper] When Does Grammar Help Quantum Natural Language Processing? A Controlled Study of Hindi Sentiment and Negation</title>
+      <link>https://arxiv.org/abs/2612.30698</link>
+      <guid isPermaLink="false">arxiv:2612.30698</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Quantum natural language processing (QNLP) in the DisCoCat tradition uses grammatical reductions to compose word representations. Whether that structure improves prediction, rather than merely defining a circuit, remains an empirical…</description>
+    </item>
+    <item>
+      <title>[Paper] EvoLog: Tracking Knowledge Evolution with Logs for Retrieval-Augmented Generation</title>
+      <link>https://arxiv.org/abs/2612.30707</link>
+      <guid isPermaLink="false">arxiv:2612.30707</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Corpus evolution in retrieval-augmented generation (RAG) systems causes retrievers to return facts that have since changed or become outdated, leading generation models to produce incorrect answers. Existing methods typically address this…</description>
+    </item>
+    <item>
+      <title>[Paper] Conversational Commitments as Lexical Priors for Gender Judgments in Large Audio-Language Models</title>
+      <link>https://arxiv.org/abs/2612.30709</link>
+      <guid isPermaLink="false">arxiv:2612.30709</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large audio-language models (LALMs) increasingly operate in multi-turn settings, yet speaker judgments are typically evaluated as independent decisions. We investigate whether a later gender judgment of the same speaker systematically…</description>
+    </item>
+    <item>
+      <title>[Paper] Baton: Cross-Model Cache Reuse for Hybrid Language Models</title>
+      <link>https://arxiv.org/abs/2612.30710</link>
+      <guid isPermaLink="false">arxiv:2612.30710</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Reusing a prefix across hybrid language models requires transferring recurrent memory alongside attention keys and values. We introduce Baton, a translator for complete hybrid caches across models with different depths and recurrent-state…</description>
+    </item>
+    <item>
+      <title>[Paper] Evaluation of LLMs from a Preparation for Teacher Recruitment</title>
+      <link>https://arxiv.org/abs/2612.30714</link>
+      <guid isPermaLink="false">arxiv:2612.30714</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The Curriculum Guidelines established by Japan's Ministry of Education, Culture, Sports, Science and Technology serve as the standard for educational curricula in Japanese schools and are legally binding. In teacher training programs at…</description>
+    </item>
+    <item>
+      <title>[Paper] Community Alignment for AI Community Note Writing</title>
+      <link>https://arxiv.org/abs/2612.30715</link>
+      <guid isPermaLink="false">arxiv:2612.30715</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large language models (LLMs) can generate contextual notes to address potentially misleading online content, but determining when and what additional context would be helpful remains challenging. This is a key challenge in crowdsourced…</description>
+    </item>
+    <item>
+      <title>[Paper] Perceived Role Fidelity of LLM-Generated Internal Family Systems-Inspired Inner-Part Utterances</title>
+      <link>https://arxiv.org/abs/2612.30717</link>
+      <guid isPermaLink="false">arxiv:2612.30717</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large language models (LLMs) are increasingly used in reflective and mental-health-adjacent applications, including systems that externalize internal voices or simulate psychologically meaningful inner parts [1]-[4]. However, it remains…</description>
+    </item>
+    <item>
+      <title>[Paper] Linear Token Unlearning: A Zero-Dependency Framework for Multimodal LLM Unlearning</title>
+      <link>https://arxiv.org/abs/2612.30720</link>
+      <guid isPermaLink="false">arxiv:2612.30720</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Machine unlearning aims to eliminate the influence of designated training data from a model to preserve user privacy or remove unsafe content. For multi-modal large language models (MLLMs), this requires removing cross-modal and uni-modal…</description>
+    </item>
+    <item>
+      <title>[Paper] A Tiny Head Is All You Need: Quality Estimation Head for Frozen LLMs</title>
+      <link>https://arxiv.org/abs/2612.30741</link>
+      <guid isPermaLink="false">arxiv:2612.30741</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Quality Estimation (QE) aims to provide an estimated quality score alongside a model's output. Prior work has shown that self-evaluating, model-intrinsic QE methods can be more robust in out-of-domain settings than a general external…</description>
+    </item>
+    <item>
+      <title>[Paper] SimPhysQA: Evidence-Bound Language Annotation of Physical Simulations for Grounded Scientific Question Answering</title>
+      <link>https://arxiv.org/abs/2612.30746</link>
+      <guid isPermaLink="false">arxiv:2612.30746</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Simulator-grounded question answering is not new: physical-reasoning benchmarks already pair simulated videos and driving scenes with generated questions. What remains scarce is a reusable language layer that describes dynamical rollouts…</description>
+    </item>
+    <item>
+      <title>[Paper] BiasBreakers@CC-MMD 2026: Token-Level Graph Reasoning for Single-Culture Misogynous Meme Detection</title>
+      <link>https://arxiv.org/abs/2612.30747</link>
+      <guid isPermaLink="false">arxiv:2612.30747</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The increasing spread of harmful memes on social media has made automatic misogyny detection an important challenge due to implicit semantics, sarcasm, and visual-textual interactions. In this paper, team BiasBreakers presents a…</description>
+    </item>
+    <item>
+      <title>[Paper] SensitiveLLMs: Privacy and Bias Control using NER applied to AI Recruitment</title>
+      <link>https://arxiv.org/abs/2612.30756</link>
+      <guid isPermaLink="false">arxiv:2612.30756</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The advancement of Natural Language Processing (NLP), driven by Large Language Models (LLMs), has enabled real-world applications but raises ethical and legal concerns regarding personal data pro- tection, exposure of sensitive…</description>
+    </item>
+    <item>
+      <title>[Paper] When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization</title>
+      <link>https://arxiv.org/abs/2612.30771</link>
+      <guid isPermaLink="false">arxiv:2612.30771</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Contrastive distillation from large language model teachers has emerged as an effective method for training small language models on dialogue summarization tasks. However, prior work has primarily evaluated this approach on…</description>
+    </item>
+    <item>
+      <title>[Paper] AnnotateLLM: A Web Application Tool for LLM-based Text Annotation</title>
+      <link>https://arxiv.org/abs/2612.30774</link>
+      <guid isPermaLink="false">arxiv:2612.30774</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>We present AnnotateLLM, an interactive web application developed to support domain experts in various fields to use LLMs for text annotation purposes. The system combines a user-friendly interface with many LLM-specific settings that…</description>
+    </item>
+    <item>
+      <title>[Paper] Anchoring Meaning, Controlling Linguistic Realization: Healthy-Control Mixing for Wernicke-Associated Transcript Generation</title>
+      <link>https://arxiv.org/abs/2612.30779</link>
+      <guid isPermaLink="false">arxiv:2612.30779</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Controlled pairs of healthy and aphasic responses to the same question are useful for testing clinical NLP tools and building teaching examples in speech-language pathology (SLP), without recording new patients for every scenario.…</description>
+    </item>
+    <item>
+      <title>[Paper] Drifting and Merging: The Dynamics of LLM Degeneration</title>
+      <link>https://arxiv.org/abs/2612.30866</link>
+      <guid isPermaLink="false">arxiv:2612.30866</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>An LLM can continue generating long after its output has stopped making meaningful progress. What determines whether generation continues to develop the text or becomes generic, incoherent, or repetitive? Since Holtzman et al. (2020),…</description>
+    </item>
+    <item>
+      <title>[Paper] Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support</title>
+      <link>https://arxiv.org/abs/2612.30884</link>
+      <guid isPermaLink="false">arxiv:2612.30884</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Advertisers sometimes refer to a campaign by an account they no longer use. Our support assistant needs the old account ID to find the campaign, but recommending that account would be a mistake. We deployed a long-term memory system that…</description>
+    </item>
+    <item>
+      <title>[Paper] Can large language models assess how well behaviour change techniques are delivered? Proof-of-concept study of exercise coaching transcripts</title>
+      <link>https://arxiv.org/abs/2612.30902</link>
+      <guid isPermaLink="false">arxiv:2612.30902</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Background: Assessing whether behaviour change interventions are delivered as intended is essential to interpreting trials. Large language models (LLMs) could make fidelity assessment scalable, but their reliability is untested.…</description>
+    </item>
+    <item>
+      <title>[Paper] Toward LLM-PROMs: Reconstructing Standardized Vision Health Questionnaire Scores from Open-Ended Human-AI Dialogues</title>
+      <link>https://arxiv.org/abs/2612.30914</link>
+      <guid isPermaLink="false">arxiv:2612.30914</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Patient-reported outcome measures (PROMs) capture the patient's perspective on their health, but their repetitive, static questionnaire format burdens patients and limits compliance. We investigate LLM-PROMs, where an LLM conducts a…</description>
+    </item>
+    <item>
+      <title>[Paper] Language Differences in Large Language Model Responses to Personality Assessment using Situational Judgment Tests: Evidence for partial cross-language consistency of ChatGPT using a Situational Judgement Test (SJT) to measure personality</title>
+      <link>https://arxiv.org/abs/2612.30924</link>
+      <guid isPermaLink="false">arxiv:2612.30924</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Research on the output of large language models (LLMs) when prompted with personality measures developed for the assessment of human personality has pinpointed the problem of demanding introspection from a model designed to make…</description>
+    </item>
+    <item>
+      <title>[Paper] CoTWatch: Activation Oracles as Chain-of-Thought Monitors</title>
+      <link>https://arxiv.org/abs/2612.30946</link>
+      <guid isPermaLink="false">arxiv:2612.30946</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially…</description>
+    </item>
+    <item>
+      <title>[Paper] Automatic Transliteration of Aljamiado (Spanish Ajami) Historical Documents</title>
+      <link>https://arxiv.org/abs/2612.30986</link>
+      <guid isPermaLink="false">arxiv:2612.30986</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Aljamiado, Spanish written in Arabic script by the Muslim minorities of late medieval and early modern Iberia, remains difficult for non-specialists to access. Because the Arabic abjad leaves vowels and word boundaries underspecified,…</description>
+    </item>
+    <item>
+      <title>[Paper] Language Model Adaptation for the French Defense Domain</title>
+      <link>https://arxiv.org/abs/2612.31031</link>
+      <guid isPermaLink="false">arxiv:2612.31031</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Adapting language models to domains is essential for real-world applications while preserving general language capabilities. In this work, initiated in the context of the EvalLLM2025 challenge organized by AMIAD, we address the double…</description>
+    </item>
+    <item>
+      <title>[Paper] GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text</title>
+      <link>https://arxiv.org/abs/2612.31092</link>
+      <guid isPermaLink="false">arxiv:2612.31092</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Extracting knowledge from text is central to building and maintaining knowledge graphs. This requires a number of steps ranging from relation extraction to entity linking. However, extraction is challenging in practice because: (1)…</description>
+    </item>
+    <item>
+      <title>[Paper] Content or Position? How Task Sharing Changes State Tracking Inside Language Models</title>
+      <link>https://arxiv.org/abs/2612.31118</link>
+      <guid isPermaLink="false">arxiv:2612.31118</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Training often groups questions sharing a fact, and the model answers them all correctly. However, is the model looking for the fact, or where it usually appears? If the latter, the model still answers ordinary test questions correctly…</description>
+    </item>
+    <item>
+      <title>[Paper] P\'olya Grammars</title>
+      <link>https://arxiv.org/abs/2612.31121</link>
+      <guid isPermaLink="false">arxiv:2612.31121</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>A P\'olya grammar is a stochastic process that generates strings in the language of a given context-free grammar (CFG) and can predict the output of any consistent probabilistic context-free grammar (PCFG). This construction is motivated…</description>
+    </item>
+    <item>
+      <title>[Paper] PolyClone: Probe-Anchored Multi-Domain Model Extraction</title>
+      <link>https://arxiv.org/abs/2612.31139</link>
+      <guid isPermaLink="false">arxiv:2612.31139</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The value of a large language model (LLM) lies in its breadth: one model translates, summarizes, writes code, and answers expert questions. Research on model extraction, however, still targets one domain at a time. This lags behind…</description>
+    </item>
+    <item>
+      <title>[Paper] Villanova-2B: European Open Multilingual and Multimodal Language Models</title>
+      <link>https://arxiv.org/abs/2612.31152</link>
+      <guid isPermaLink="false">arxiv:2612.31152</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The rapid progress of large language models has been concentrated in English-centric, often closed systems, leaving many European languages underserved and limiting the transparency, sovereignty, and reproducibility that open development…</description>
+    </item>
+    <item>
+      <title>[Paper] jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities</title>
+      <link>https://arxiv.org/abs/2612.31221</link>
+      <guid isPermaLink="false">arxiv:2612.31221</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning…</description>
+    </item>
+    <item>
+      <title>[Paper] From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration</title>
+      <link>https://arxiv.org/abs/2612.31243</link>
+      <guid isPermaLink="false">arxiv:2612.31243</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Natural language (NL) policy authoring systems translate NL policies into domain-specific languages (DSLs) for automated enforcement, providing an important safety layer for AI agents. However, NL policy statements are often ambiguous: in…</description>
+    </item>
+    <item>
+      <title>[Paper] LARVAE: Lightweight Aligned Residual Variational Autoencoders</title>
+      <link>https://arxiv.org/abs/2612.31244</link>
+      <guid isPermaLink="false">arxiv:2612.31244</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The hidden states of large language models (LLMs) encode rich semantic and stylistic attributes, yet these factors are deeply entangled within a single activation space. We introduce a simple and effective framework for isolating and…</description>
+    </item>
+    <item>
+      <title>[Paper] A Black-box Test for Assessing Concept Learning in LLMs</title>
+      <link>https://arxiv.org/abs/2612.31278</link>
+      <guid isPermaLink="false">arxiv:2612.31278</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>A key to understanding and trusting large language models (LLMs) is whether they have learned reusable concepts. Are concepts expressed consistently across different prompts, or do apparent regularities depend on particular words and…</description>
+    </item>
+    <item>
+      <title>[Paper] From Script to Speech: Contrast-Preserving Grapheme-to-Phoneme Frontends and Text-to-Speech for Six Languages of Nepal</title>
+      <link>https://arxiv.org/abs/2612.31279</link>
+      <guid isPermaLink="false">arxiv:2612.31279</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>High-resource text-to-speech can learn from characters or bytes because large paired corpora expose the spelling-sound relation many times. For under-resourced languages that share a dominant script, the first requirement is to preserve…</description>
+    </item>
+    <item>
+      <title>[Paper] Disability-Conditioned Demographic Drift: Intersectional Stereotyping and Algorithmic Erasure in Text-to-Image Generative Models</title>
+      <link>https://arxiv.org/abs/2612.31287</link>
+      <guid isPermaLink="false">arxiv:2612.31287</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Fairness evaluations in text-to-image models measure who appears, but may miss how depictions change when disability is introduced. We present Disability-Conditioned Demographic Drift, a counterfactual audit that compares matched neutral…</description>
+    </item>
+    <item>
+      <title>[Paper] Not All Texts Are Equally Hard: Propagating Text-Specific Classification Error with a Frontier-Model Silver Standard</title>
+      <link>https://arxiv.org/abs/2612.31293</link>
+      <guid isPermaLink="false">arxiv:2612.31293</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Researchers often classify large text corpora with small open-weight language models, report an F1 score from a hand-coded validation sample, and then treat the predicted labels as error-free. We instead propose a four-step approach that…</description>
+    </item>
+    <item>
+      <title>[Paper] Power Grid Representation for Large Language Models: A Case Study on Voltage Control</title>
+      <link>https://arxiv.org/abs/2612.29486</link>
+      <guid isPermaLink="false">arxiv:2612.29486</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Power system operation requires handling complex physical constraints and responding to unexpected events, where optimization-based tools may not always provide practical guidance. Large language models (LLMs) offer a new way to reason…</description>
+    </item>
+    <item>
+      <title>[Paper] An AI-Based Virtual Client for Educational Role-Playing in the Training of Online Counselors</title>
+      <link>https://arxiv.org/abs/2612.29487</link>
+      <guid isPermaLink="false">arxiv:2612.29487</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The paper presents the Virtual Client for Online Counseling (VirCo), a novel system for training online counselors through simulated client interactions. Addressing the rising need for digital communication skills in counseling, VirCo…</description>
+    </item>
+    <item>
+      <title>[Paper] Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training</title>
+      <link>https://arxiv.org/abs/2612.29491</link>
+      <guid isPermaLink="false">arxiv:2612.29491</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for…</description>
+    </item>
+    <item>
+      <title>[Paper] TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly</title>
+      <link>https://arxiv.org/abs/2612.29495</link>
+      <guid isPermaLink="false">arxiv:2612.29495</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph across a…</description>
+    </item>
+    <item>
+      <title>[Paper] Cannot Forget, Cannot Stop: Rounding to Nearest Stalls the Recurrent State of Hybrid Reasoning Models</title>
+      <link>https://arxiv.org/abs/2612.29580</link>
+      <guid isPermaLink="false">arxiv:2612.29580</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Serving engines such as vLLM often store the recurrent state of hybrid language models in bf16 to save memory. On problems from recent math competitions, all ten reasoning models we test hit the token limit more often with bf16 than with…</description>
+    </item>
+    <item>
+      <title>[Paper] Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics</title>
+      <link>https://arxiv.org/abs/2612.29685</link>
+      <guid isPermaLink="false">arxiv:2612.29685</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over…</description>
+    </item>
+    <item>
+      <title>[Paper] Same Image, Different Ranking: Task Formulation Matters in MLLM Evaluation</title>
+      <link>https://arxiv.org/abs/2612.29722</link>
+      <guid isPermaLink="false">arxiv:2612.29722</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Multimodal Large Language Models (MLLMs) are typically evaluated using benchmark scores that are often interpreted as stable measures of model capability. In this work we demonstrate inconsistencies in the VLM/MLLM performance measures in…</description>
+    </item>
+    <item>
+      <title>[Paper] Defense Against Latent Adversarial Behaviors In Open-Weight LLMs</title>
+      <link>https://arxiv.org/abs/2612.29727</link>
+      <guid isPermaLink="false">arxiv:2612.29727</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Open-weight Large Language Models (LLMs) are widely utilized for domain-specific adaptation via Supervised Fine-Tuning (SFT). This workflow is often presumed as predictable and secure when training on benign datasets. However, recent…</description>
+    </item>
+    <item>
+      <title>[Paper] Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense</title>
+      <link>https://arxiv.org/abs/2612.29739</link>
+      <guid isPermaLink="false">arxiv:2612.29739</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The growing adoption of open-weight large language models (LLMs) from public repositories introduces a supply-chain security risk. A checkpoint may preserve its expected capabilities while concealing dormant, trigger-dependent behaviors.…</description>
+    </item>
+    <item>
+      <title>[Paper] Delta Steering: Can RLVR Math Reasoning Transfer Across Models?</title>
+      <link>https://arxiv.org/abs/2612.29747</link>
+      <guid isPermaLink="false">arxiv:2612.29747</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight…</description>
+    </item>
+    <item>
+      <title>[Paper] Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates</title>
+      <link>https://arxiv.org/abs/2612.29776</link>
+      <guid isPermaLink="false">arxiv:2612.29776</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM "gate" in front of the agent to approve or block actions before execution. A design question is whether…</description>
+    </item>
+    <item>
+      <title>[Paper] DuoGate: Action and Context Control for Reliable Language Agents</title>
+      <link>https://arxiv.org/abs/2612.29806</link>
+      <guid isPermaLink="false">arxiv:2612.29806</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>LLM agents can report success without executing the actions a task requires. When runtime checks correct such failures, their explanations provide learning signals beyond the final task outcome. Using this feedback effectively requires…</description>
+    </item>
+    <item>
+      <title>[Paper] Coherent but Wrong: Internal Incoherence and Transcript Reliance in Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2612.29826</link>
+      <guid isPermaLink="false">arxiv:2612.29826</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Vision-language models (VLMs) have well-documented limitations in counting, often exhibiting inconsistency between their individual and collective count estimates. For instance, when presented with synthetic scenes composed of various…</description>
+    </item>
+    <item>
+      <title>[Paper] Off the Record: Demystifying Multimodal Side-Channel Inference by Frontier Models</title>
+      <link>https://arxiv.org/abs/2612.29847</link>
+      <guid isPermaLink="false">arxiv:2612.29847</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>The emergence of real-time AI assistants such as OpenAI's Skydive has raised privacy concerns about what AI can infer from everyday audio and video. Social media has been flooded with demonstrations of AI reading handwriting from pen…</description>
+    </item>
+    <item>
+      <title>[Paper] ForgeLM: a solver-grounded language model for steel frame design</title>
+      <link>https://arxiv.org/abs/2612.29850</link>
+      <guid isPermaLink="false">arxiv:2612.29850</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Language-model design agents can return a structural design that fails the code check with no sign that it does. Borrowing the world-model idea from model-based reinforcement learning, we fine-tune an 8B language model on finite-element…</description>
+    </item>
+    <item>
+      <title>[Paper] Orchelio: Priority-Aware, Prompt-Blind Routing across Local and Commercial LLMs</title>
+      <link>https://arxiv.org/abs/2612.29874</link>
+      <guid isPermaLink="false">arxiv:2612.29874</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large language models (LLMs) vary widely in capability, cost, and latency, spanning local open-weight models and commercial APIs whose prices differ by two orders of magnitude. Frontier models earn their price on hard requests, but not…</description>
+    </item>
+    <item>
+      <title>[Paper] Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents</title>
+      <link>https://arxiv.org/abs/2612.29911</link>
+      <guid isPermaLink="false">arxiv:2612.29911</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>AI agentic autonomy must remain within organizational, safety, privacy, and operational constraints while in production. As policy decisions may depend on various surfaces of the agent environment, e.g., tool arguments, user attributes,…</description>
+    </item>
+    <item>
+      <title>[Paper] AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM Agents</title>
+      <link>https://arxiv.org/abs/2612.30089</link>
+      <guid isPermaLink="false">arxiv:2612.30089</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>For memory-augmented LLM agents, retaining a longitudinal history does not guarantee that downstream reasoning receives the relevant evidence or its cross-time relationships. This gap is especially salient in affective histories, where…</description>
+    </item>
+    <item>
+      <title>[Paper] Depth Is a Privacy Surface: Auditing, Unlearning, and Controlling Privacy in Looped Language Models</title>
+      <link>https://arxiv.org/abs/2612.30129</link>
+      <guid isPermaLink="false">arxiv:2612.30129</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Looped language models scale test-time compute by iterating a weight-tied core across recurrent steps, with optional early exit on easy tokens. Because every step decodes through the shared output head, early exit can serve intermediate…</description>
+    </item>
+    <item>
+      <title>[Paper] Credit-Guided Scaffolding for Reinforcement Learning of LLM Reasoning</title>
+      <link>https://arxiv.org/abs/2612.30147</link>
+      <guid isPermaLink="false">arxiv:2612.30147</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Reinforcement learning with verifiable rewards (RLVR) has become the dominant paradigm for eliciting sophisticated reasoning in large language models, but it often suffers from low sample efficiency when the initial policy struggles to…</description>
+    </item>
+    <item>
+      <title>[Paper] The Cost of Comparing Coupled Generators for LLM-as-a-Judge Evaluation</title>
+      <link>https://arxiv.org/abs/2612.30229</link>
+      <guid isPermaLink="false">arxiv:2612.30229</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Pairwise evaluation of language models consumes resources both to generate responses and to judge their quality. Coupled sampling offers a way to reduce this cost by sharing randomness across generators. We study how to use this shared…</description>
+    </item>
+    <item>
+      <title>[Paper] Guiding ML Research Agents through Effect Prediction and Observation</title>
+      <link>https://arxiv.org/abs/2612.30312</link>
+      <guid isPermaLink="false">arxiv:2612.30312</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Autonomous machine-learning research agents optimize models through iterative code modifications, relying on scalar validation scores to guide exploration. A validation score reveals whether performance changed, but not whether the edit…</description>
+    </item>
+    <item>
+      <title>[Paper] MappedAttention: Grouping Similar Keys into Virtual Pages for Sparse Attention</title>
+      <link>https://arxiv.org/abs/2612.30315</link>
+      <guid isPermaLink="false">arxiv:2612.30315</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Native sparse attention cuts attention cost by grouping tokens into pages, scoring one router key per page and attending only to the top pages. Each router has to scan every key at each decode step; for example, at one million tokens, the…</description>
+    </item>
+    <item>
+      <title>[Paper] Can Multi-Agent Systems Synthesize Knowledge through Discussions? Analyzing Argumentative Reasoning in Distributed Knowledge Settings</title>
+      <link>https://arxiv.org/abs/2612.30367</link>
+      <guid isPermaLink="false">arxiv:2612.30367</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Language model-based multi-agent systems (MAS) have recently demonstrated performance gains over single-agent systems on knowledge-intensive tasks. However, current evaluations mostly assess MAS in settings that do not require knowledge…</description>
+    </item>
+    <item>
+      <title>[Paper] CueMem: Discovering Shared Visual Cues in Large Image Collections</title>
+      <link>https://arxiv.org/abs/2612.30400</link>
+      <guid isPermaLink="false">arxiv:2612.30400</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large visual collections contain recurring evidence that links images beyond their dominant content, enabling collection-level organization and exploration. In this paper, we define query-free shared visual cue discovery: given a large…</description>
+    </item>
+    <item>
+      <title>[Paper] Normative Reasoning from Humans to Vision-Language Models</title>
+      <link>https://arxiv.org/abs/2612.30604</link>
+      <guid isPermaLink="false">arxiv:2612.30604</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Vision-language models (VLMs) can recognize what is happening in a scene yet miss what a person has reason to do next. Drawing on the philosophy of practical reasoning, moral theory, and the reasonable person standard, we ask how well…</description>
+    </item>
+    <item>
+      <title>[Paper] THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules</title>
+      <link>https://arxiv.org/abs/2612.30616</link>
+      <guid isPermaLink="false">arxiv:2612.30616</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls,…</description>
+    </item>
+    <item>
+      <title>[Paper] Gated Task Arithmetic: Controlling Task-Specific Input Information Flow in Model Merging</title>
+      <link>https://arxiv.org/abs/2612.30663</link>
+      <guid isPermaLink="false">arxiv:2612.30663</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Data-free model merging combines multiple fine-tuned models into a single model without access to the original training data. A central challenge is to preserve task-specific knowledge while reducing interference among task vectors.…</description>
+    </item>
+    <item>
+      <title>[Paper] OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos</title>
+      <link>https://arxiv.org/abs/2612.30684</link>
+      <guid isPermaLink="false">arxiv:2612.30684</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Unified omni-modal language models store dense audio streams and sparse video frames in a shared key-value (KV) cache. Existing training-free compressors only prune cached tokens and cannot recover missed visual details. Across three…</description>
+    </item>
+    <item>
+      <title>[Paper] Assessing Environmental and Sustainability-Related Responses in Large Language Models</title>
+      <link>https://arxiv.org/abs/2612.30718</link>
+      <guid isPermaLink="false">arxiv:2612.30718</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Large Language Models (LLMs) influence hundreds of millions of users weekly [1], providing advice on consumer purchases and lifestyle choices [1] that can significantly impact environmental outcomes. However, whether LLMs produce…</description>
+    </item>
+    <item>
+      <title>[Paper] IterUI: Learning DOM-Grounded Local Visual Code Editing for UI-to-Code</title>
+      <link>https://arxiv.org/abs/2612.30813</link>
+      <guid isPermaLink="false">arxiv:2612.30813</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Vision-language models (VLMs) can generate executable webpages from UI screenshots, yet correcting their remaining visual discrepancies remains challenging. Existing full-page refinement treats each correction as another page-generation…</description>
+    </item>
+    <item>
+      <title>[Paper] CorticAll: A Universal Intracortical Decoder For Communication BCIs</title>
+      <link>https://arxiv.org/abs/2612.30820</link>
+      <guid isPermaLink="false">arxiv:2612.30820</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>arxiv</category>
+      <description>Intracortical brain-computer interfaces (BCIs) for communication remain difficult to scale across participants because their input is heterogeneous: individuals differ in the number and placement of implanted arrays, and each channel…</description>
     </item>
   </channel>
 </rss>
